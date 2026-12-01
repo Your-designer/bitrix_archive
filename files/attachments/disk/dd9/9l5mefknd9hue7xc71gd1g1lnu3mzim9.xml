@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tns:RequestRegEmp xmlns:tns="urn://gosuslugi/reg-emp/1.0.1">
+    <res>Заявление принято</res>
+</tns:RequestRegEmp>
