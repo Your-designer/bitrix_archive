@@ -1,0 +1,350 @@
+{
+  "messages": [
+    {
+      "id": 13905,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:10:33",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/21/tasks/task/view/183/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10592,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13962,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:17:01",
+      "text": "[USER=10]Анастасия Ананьина[/USER] изменила крайний срок задачи на [TIMESTAMP=1788268200 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788268200 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10687,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20944,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-27 13:40:47",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5090,
+          "physicalFileId": 6840,
+          "referenceType": "DISK_OBJECT",
+          "name": "Табель август 16.08-31.08 цех пицца.pdf",
+          "storedName": "payz8xx0v6hxnouegff2xvd8arvz4qie.pdf",
+          "subdir": "disk/c6c",
+          "path": "files/attachments/disk/c6c/payz8xx0v6hxnouegff2xvd8arvz4qie.pdf",
+          "size": 252343,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 16745,
+          "name": "FILE_ID",
+          "value": "5090",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Табель август 16.08-31.08 цех пицца.pdf (246.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5090&exact=N&fileName=%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%2016.08-31.08%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%B8%D1%86%D1%86%D0%B0.pdf\nТабель август 16.08-31.08 цех пицца.pdf (246.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5090&exact=N&fileName=%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%2016.08-31.08%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%B8%D1%86%D1%86%D0%B0.pdf\nТабель август 16.08-31.08 цех пицца.pdf (246.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5090&exact=N&fileName=%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%2016.08-31.08%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%B8%D1%86%D1%86%D0%B0.pdf\nТабель август 16.08-31.08 цех пицца.pdf (246.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5090&exact=N&fileName=%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%2016.08-31.08%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%B8%D1%86%D1%86%D0%B0.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20945,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-27 13:41:26",
+      "text": "+ переработки Одинаев Собир",
+      "attachments": [
+        {
+          "fileId": 5095,
+          "physicalFileId": 6844,
+          "referenceType": "DISK_OBJECT",
+          "name": "Август 2026.xlsx",
+          "storedName": "jk5064wt5eb1ra7d7kjqhd0qqadj33r5.xlsx",
+          "subdir": "disk/b17",
+          "path": "files/attachments/disk/b17/jk5064wt5eb1ra7d7kjqhd0qqadj33r5.xlsx",
+          "size": 572298,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 16746,
+          "name": "FILE_ID",
+          "value": "5095",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "+ переработки Одинаев Собир\nАвгуст 2026.xlsx (558.88 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5095&exact=N&fileName=%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%202026.xlsx\nАвгуст 2026.xlsx (558.88 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5095&exact=N&fileName=%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%202026.xlsx\nАвгуст 2026.xlsx (558.88 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5095&exact=N&fileName=%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%202026.xlsx\nАвгуст 2026.xlsx (558.88 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5095&exact=N&fileName=%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%202026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20946,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-27 13:41:29",
+      "text": "[USER=17]Ирина Завьялова[/USER] начала выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 16747,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20947,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-27 13:41:30",
+      "text": "[USER=17]Ирина Завьялова[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 16748,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26471,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-09-10 18:03:15",
+      "text": "[USER=10]Анастасия Ананьина[/USER] [USER=27]Лариса Денисова[/USER] [USER=19]Анна Самойлова[/USER] по Одинаеву Собиру нет начислений по переработкам за август.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26472,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-09-10 18:03:42",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 6671,
+          "physicalFileId": 9191,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "zqn2cs5jss439cf47a52j1uzuibmtw24.png",
+          "subdir": "disk/3dc",
+          "path": "files/attachments/disk/3dc/zqn2cs5jss439cf47a52j1uzuibmtw24.png",
+          "size": 52790,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 21579,
+          "name": "FILE_ID",
+          "value": "6671",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "image.png (51.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6671&exact=N&fileName=image.png\nimage.png (51.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6671&exact=N&fileName=image.png\nimage.png (51.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6671&exact=N&fileName=image.png\nimage.png (51.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6671&exact=N&fileName=image.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26673,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-11 12:28:47",
+      "text": "[USER=27]Лариса Денисова[/USER] прошу доначислить переработки Одинаеву С. в соответствии с табелем в задаче.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 27942,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-15 10:09:47",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7125,
+          "physicalFileId": 9903,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Одинаев Зп.Авг.26.xls",
+          "storedName": "qi9it58111zn1rozr2q32fvfxc9dufq1.xls",
+          "subdir": "disk/0a5",
+          "path": "files/attachments/disk/0a5/qi9it58111zn1rozr2q32fvfxc9dufq1.xls",
+          "size": 31744,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 22707,
+          "name": "FILE_ID",
+          "value": "7125",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Одинаев Зп.Авг.26.xls (31 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7125&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9E%D0%B4%D0%B8%D0%BD%D0%B0%D0%B5%D0%B2%20%D0%97%D0%BF.%D0%90%D0%B2%D0%B3.26.xls\nКО Рлист Одинаев Зп.Авг.26.xls (31 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7125&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9E%D0%B4%D0%B8%D0%BD%D0%B0%D0%B5%D0%B2%20%D0%97%D0%BF.%D0%90%D0%B2%D0%B3.26.xls\nКО Рлист Одинаев Зп.Авг.26.xls (31 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7125&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9E%D0%B4%D0%B8%D0%BD%D0%B0%D0%B5%D0%B2%20%D0%97%D0%BF.%D0%90%D0%B2%D0%B3.26.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 27943,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-15 10:09:55",
+      "text": "Добавила переработку",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

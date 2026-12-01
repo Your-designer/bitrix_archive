@@ -1,0 +1,202 @@
+{
+  "messages": [
+    {
+      "id": 51762,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-13 15:21:07",
+      "text": "[USER=19]Анна Самойлова[/USER] создал [URL=/workgroups/group/16/tasks/task/view/450/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40893,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51767,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-13 15:21:35",
+      "text": "[USER=19]Анна Самойлова[/USER] установил крайний срок задачи на [TIMESTAMP=1795968000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1795968000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40902,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56691,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-25 16:44:14",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15668,
+          "physicalFileId": 22642,
+          "referenceType": "DISK_OBJECT",
+          "name": "Приказ об увольнении (Т-8) № ЗК-75 от 27.11.2026.pdf",
+          "storedName": "c3z34hoz1jl9rab7sd2p6z7b04w1mds7.pdf",
+          "subdir": "disk/c2a",
+          "path": "files/attachments/disk/c2a/c3z34hoz1jl9rab7sd2p6z7b04w1mds7.pdf",
+          "size": 69611,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 44521,
+          "name": "FILE_ID",
+          "value": "15668",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Приказ об увольнении (Т-8) № ЗК-75 от 27.11.2026.pdf (67.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15668&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D0%B1%20%D1%83%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8%20%28%D0%A2-8%29%20%E2%84%96%20%D0%97%D0%9A-75%20%D0%BE%D1%82%2027.11.2026.pdf\nПриказ об увольнении (Т-8) № ЗК-75 от 27.11.2026.pdf (67.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15668&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D0%B1%20%D1%83%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8%20%28%D0%A2-8%29%20%E2%84%96%20%D0%97%D0%9A-75%20%D0%BE%D1%82%2027.11.2026.pdf\nПриказ об увольнении (Т-8) № ЗК-75 от 27.11.2026.pdf (67.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15668&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D0%B1%20%D1%83%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8%20%28%D0%A2-8%29%20%E2%84%96%20%D0%97%D0%9A-75%20%D0%BE%D1%82%2027.11.2026.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56692,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:44:22",
+      "text": "[USER=19]Анна Самойлова[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44522,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56693,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:44:22",
+      "text": "[USER=19]Анна Самойлова[/USER] добавил наблюдателя(ей) [USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44523,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56708,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-25 16:56:03",
+      "text": "Заявление",
+      "attachments": [
+        {
+          "fileId": 15671,
+          "physicalFileId": 22645,
+          "referenceType": "DISK_OBJECT",
+          "name": "Scan22.pdf",
+          "storedName": "520fx81fox5sewq73tlgnj07weoqlmub.pdf",
+          "subdir": "disk/014",
+          "path": "files/attachments/disk/014/520fx81fox5sewq73tlgnj07weoqlmub.pdf",
+          "size": 121657,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 44542,
+          "name": "FILE_ID",
+          "value": "15671",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Заявление\nScan22.pdf (118.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15671&exact=N&fileName=Scan22.pdf\nScan22.pdf (118.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15671&exact=N&fileName=Scan22.pdf\nScan22.pdf (118.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15671&exact=N&fileName=Scan22.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

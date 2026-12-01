@@ -1,0 +1,120 @@
+{
+  "messages": [
+    {
+      "id": 13906,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:10:34",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/21/tasks/task/view/184/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10593,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13959,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:15:46",
+      "text": "[USER=10]Анастасия Ананьина[/USER] изменила крайний срок задачи на [TIMESTAMP=1788441000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788441000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10684,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15795,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-18 11:40:34",
+      "text": "[USER=19]Анна Самойлова[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12471,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15796,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-18 11:40:36",
+      "text": "[USER=19]Анна Самойлова[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12472,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

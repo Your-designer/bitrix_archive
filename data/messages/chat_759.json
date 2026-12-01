@@ -1,0 +1,149 @@
+{
+  "messages": [
+    {
+      "id": 13926,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:13:53",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/21/tasks/task/view/186/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10630,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13956,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:14:42",
+      "text": "[USER=10]Анастасия Ананьина[/USER] изменила крайний срок задачи на [TIMESTAMP=1788184800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788184800 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10681,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21950,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-30 17:08:25",
+      "text": "[USER=10]Анастасия Ананьина[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1788184800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788184800 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17570,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22287,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-31 17:00:09",
+      "text": "[USER=10]Анастасия Ананьина[/USER], задача просрочена [TIMESTAMP=1788184800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788184800 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18011,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22707,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-01 17:09:25",
+      "text": "[USER=10]Анастасия Ананьина[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18428,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

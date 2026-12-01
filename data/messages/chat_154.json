@@ -1,0 +1,593 @@
+{
+  "messages": [
+    {
+      "id": 212,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-16 17:35:49",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 201,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 260,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-07-16 17:41:57",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 249,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4086,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-07-27 10:27:42",
+      "text": "доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4088,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-07-27 10:27:56",
+      "text": "радостный самокат запрашивает",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4089,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-07-27 10:27:59",
+      "text": "Также прошу прислать:\n\n- Копии налоговых деклараций по налогу на прибыль за 1 кв. 2026г;\n- уведомление о начале осуществления отдельных видов предпринимательской деятельности, направленное в территориальный орган Роспотребнадзора - в случае осуществления Стороной-2 вида деятельности, предусмотренного п.п. 6, 11-14, 28-35 Правил формирования и ведения единого реестра уведомлений, представления и учета уведомлений о начале осуществления отдельных видов предпринимательской деятельности, утвержденных постановлением Правительства РФ от 27.05.2025 № 725.,  если вы не осуществляете указанные виды деятельности, прошу так и написать;",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3213,
+          "name": "DATE_TEXT",
+          "value": "27.05.2025",
+          "json": null
+        },
+        {
+          "id": 3214,
+          "name": "DATE_TS",
+          "value": "1748361600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4112,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-27 10:30:15",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4113,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-27 10:30:47",
+      "text": "А вот второе это о каких отдельных видах деятельности? Зна?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4188,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-07-27 11:39:18",
+      "text": "Слушай это кажется вообще номер регистрации ооо, у меня на аудите такое запрашивали, долго с гдавбухом искали о чем речь",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23609,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 13:05:09",
+      "text": "Лена, привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23610,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 13:05:16",
+      "text": "Финансирование поступило",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23662,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-03 14:06:23",
+      "text": "Вау",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23666,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-03 14:07:00",
+      "text": "Всего-то полголовы седые стали",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46796,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 15:16:35",
+      "text": "Дима отказал. Не промолчал, а прям отказал",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46797,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 15:17:24",
+      "text": "Решать тебе, но я б не советовала обсуждать с ним доп средства - очень сердится будет",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37099,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46814,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-02 15:34:53",
+      "text": "Прикольно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46816,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 15:35:46",
+      "text": "Это сообщение было удалено",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37111,
+          "name": "IS_DELETED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Сообщение от 02.11.2026 15:35:46 было удалено",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46821,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-02 15:39:53",
+      "text": "Он мне пишет сейчас,  предлагает завтра обсудить",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37106,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 37107,
+          "name": "DATE_TS",
+          "value": "1793721600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56195,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 18:52:29",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15574,
+          "physicalFileId": 22485,
+          "referenceType": "DISK_OBJECT",
+          "name": "ООО _БОНУМ ФУД__9731140169-773101001_Расчет_по_страховым_взносам_за 9 месяцев 2026 года.pdf",
+          "storedName": "d2z46mgzbhidwqrfh5ag0wmi3gwjk4rv.pdf",
+          "subdir": "disk/3d7",
+          "path": "files/attachments/disk/3d7/d2z46mgzbhidwqrfh5ag0wmi3gwjk4rv.pdf",
+          "size": 1234840,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 44092,
+          "name": "FILE_ID",
+          "value": "15574",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "ООО _БОНУМ ФУД__9731140169-773101001_Расчет_по_страховым_взносам_за 9 месяцев 2026 года.pdf (1.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15574&exact=N&fileName=%D0%9E%D0%9E%D0%9E%20_%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94__9731140169-773101001_%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D0%BF%D0%BE_%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%D1%8B%D0%BC_%D0%B2%D0%B7%D0%BD%D0%BE%D1%81%D0%B0%D0%BC_%D0%B7%D0%B0%209%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%202026%20%D0%B3%D0%BE%D0%B4%D0%B0.pdf\nООО _БОНУМ ФУД__9731140169-773101001_Расчет_по_страховым_взносам_за 9 месяцев 2026 года.pdf (1.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15574&exact=N&fileName=%D0%9E%D0%9E%D0%9E%20_%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94__9731140169-773101001_%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D0%BF%D0%BE_%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%D1%8B%D0%BC_%D0%B2%D0%B7%D0%BD%D0%BE%D1%81%D0%B0%D0%BC_%D0%B7%D0%B0%209%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%202026%20%D0%B3%D0%BE%D0%B4%D0%B0.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56196,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 18:52:39",
+      "text": "Это РСВ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56197,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 19:01:09",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15575,
+          "physicalFileId": 22486,
+          "referenceType": "DISK_OBJECT",
+          "name": "ul-1247700589751-20261124190048.pdf",
+          "storedName": "at7lrtsqmn117e4877lolhml820c7rqw.pdf",
+          "subdir": "disk/64e",
+          "path": "files/attachments/disk/64e/at7lrtsqmn117e4877lolhml820c7rqw.pdf",
+          "size": 195609,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 44093,
+          "name": "FILE_ID",
+          "value": "15575",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "ul-1247700589751-20261124190048.pdf (191.02 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15575&exact=N&fileName=ul-1247700589751-20261124190048.pdf\nul-1247700589751-20261124190048.pdf (191.02 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15575&exact=N&fileName=ul-1247700589751-20261124190048.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56198,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 19:01:22",
+      "text": "Это ЕГРЮЛ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56199,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 19:01:26",
+      "text": "на сегодня",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44094,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 44095,
+          "name": "DATE_TS",
+          "value": "1795536000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

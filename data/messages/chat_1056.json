@@ -1,0 +1,149 @@
+{
+  "messages": [
+    {
+      "id": 32872,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-26 01:06:04",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] создал [URL=/workgroups/group/29/tasks/task/view/376/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26848,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32878,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-26 01:07:17",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] добавил соисполнителя(ей) [USER=90]Валентин Нечаев[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26859,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34496,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-30 15:00:01",
+      "text": "[USER=12]Александр Цаголов[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1790856000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1790856000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28179,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34992,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-01 15:00:11",
+      "text": "[USER=12]Александр Цаголов[/USER], задача просрочена [TIMESTAMP=1790856000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1790856000 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28492,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39014,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-14 11:17:30",
+      "text": "[USER=33]Елена Становова[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31393,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

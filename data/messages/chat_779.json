@@ -1,0 +1,120 @@
+{
+  "messages": [
+    {
+      "id": 14867,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-17 08:00:03",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/21/tasks/task/view/203/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11574,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15632,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-18 08:00:03",
+      "text": "[USER=28]Анжелика Дзудцова[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1787115600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787115600 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12370,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16390,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 09:20:27",
+      "text": "[USER=28]Анжелика Дзудцова[/USER], задача просрочена [TIMESTAMP=1787115600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787115600 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12900,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22726,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-01 17:12:24",
+      "text": "[USER=10]Анастасия Ананьина[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18447,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

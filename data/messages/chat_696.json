@@ -1,0 +1,679 @@
+{
+  "messages": [
+    {
+      "id": 9274,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-04 15:09:33",
+      "text": "Чат создан из события \"[url=https://crm.bonumfood.ru/company/personal/user/12/calendar/?EVENT_ID=115]Регулярное Совещание менеджеров[/url]\" от 04.08.2026 15:00",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6861,
+          "name": "DATE_TEXT",
+          "value": "04.08.2026 15:00",
+          "json": null
+        },
+        {
+          "id": 6862,
+          "name": "DATE_TS",
+          "value": "1785844800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9275,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-04 15:09:36",
+      "text": "Начат звонок №47",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6863,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 6864,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 6865,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":47,\"MESSAGE_TEXT\":\"Начат звонок №47\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9305,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-08-04 15:54:56",
+      "text": "Звонок завершён (45 мин 20 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6868,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 6869,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 6870,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":47,\"INITIATOR_ID\":16,\"MESSAGE_TEXT\":\"Звонок завершён (45 мин 20 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9306,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-04 15:54:56",
+      "text": "BitrixGPT анализирует [url=/online/?IM_DIALOG=chat696&IM_MESSAGE=9275]звонок №47[/url]. Как только закончится обработка, анализ появится в чате",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6871,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"AI_START\",\"CALL_ID\":47}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9308,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-04 15:57:52",
+      "text": "BitrixGPT не смог подготовить анализ [url=/online/?IM_DIALOG=chat696&IM_MESSAGE=9275]звонка №47[/url].\nНе удалось выполнить запрос, повторите попытку ещё раз",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6872,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"AI_FAILED\",\"CALL_ID\":47}"
+        },
+        {
+          "id": 6873,
+          "name": "KEYBOARD",
+          "value": "",
+          "json": "[{\"BOT_ID\":3,\"TYPE\":\"BUTTON\",\"COMMAND\":\"continueFollowup\",\"COMMAND_PARAMS\":\"CALL_ID:47\",\"TEXT\":\"Повторить\",\"VOTE\":\"N\",\"BLOCK\":\"N\",\"WAIT\":\"N\",\"CONTEXT\":\"ALL\",\"DISABLED\":\"N\",\"DISPLAY\":\"BLOCK\",\"BG_COLOR_TOKEN\":\"base\"}]"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9343,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 16:38:59",
+      "text": "Это сообщение было удалено",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6892,
+          "name": "IS_DELETED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Сообщение от 04.08.2026 16:38:59 было удалено",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9344,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 16:39:15",
+      "text": "Это сообщение было удалено",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6888,
+          "name": "IS_DELETED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Сообщение от 04.08.2026 16:39:15 было удалено",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9346,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 16:39:32",
+      "text": "Это сообщение было удалено",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6887,
+          "name": "IS_DELETED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Сообщение от 04.08.2026 16:39:32 было удалено",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9356,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 16:40:53",
+      "text": "не смотрите) это было ошибкой)))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9711,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-05 03:58:02",
+      "text": "BitrixGPT не смог подготовить анализ [url=/online/?IM_DIALOG=chat696&IM_MESSAGE=9275]звонка №47[/url].\nОшибка при обработке транскрибации",
+      "attachments": [],
+      "params": [
+        {
+          "id": 7075,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"AI_FAILED\",\"CALL_ID\":47}"
+        },
+        {
+          "id": 7076,
+          "name": "KEYBOARD",
+          "value": "",
+          "json": "[{\"BOT_ID\":3,\"TYPE\":\"BUTTON\",\"COMMAND\":\"continueFollowup\",\"COMMAND_PARAMS\":\"CALL_ID:47\",\"TEXT\":\"Повторить\",\"VOTE\":\"N\",\"BLOCK\":\"N\",\"WAIT\":\"N\",\"CONTEXT\":\"ALL\",\"DISABLED\":\"N\",\"DISPLAY\":\"BLOCK\",\"BG_COLOR_TOKEN\":\"base\"}]"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9712,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-05 03:58:02",
+      "text": "Аудиозапись [url=/online/?IM_DIALOG=chat696&IM_MESSAGE=9275]звонка №47[/url]",
+      "attachments": [
+        {
+          "fileId": 2186,
+          "physicalFileId": 2959,
+          "referenceType": "DISK_OBJECT",
+          "name": "Запись звонка N47 от 2026-08-04.ogg",
+          "storedName": "Запись звонка N47 от 2026-08-04.ogg",
+          "subdir": "call/060/cvfbfwb262lz6wcjicj0kuxs8h25t7os",
+          "path": "files/attachments/call/060/cvfbfwb262lz6wcjicj0kuxs8h25t7os/Запись звонка N47 от 2026-08-04.ogg",
+          "size": 26444716,
+          "contentType": "audio/ogg"
+        }
+      ],
+      "params": [
+        {
+          "id": 7077,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"AUDIO_RECORD\",\"CALL_ID\":47}"
+        },
+        {
+          "id": 7078,
+          "name": "FILE_ID",
+          "value": "2186",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Аудиозапись [url=/online/?IM_DIALOG=chat696&IM_MESSAGE=9275]звонка №47[/url]\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg\nЗапись звонка N47 от 2026-08-04 (1).ogg (25.22 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2186&exact=N&fileName=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0%20N47%20%D0%BE%D1%82%202026-08-04%20%281%29.ogg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16012,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-18 15:04:50",
+      "text": "Начат звонок №99",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12597,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 12598,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 12599,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":99,\"MESSAGE_TEXT\":\"Начат звонок №99\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16018,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-08-18 15:07:16",
+      "text": "Коллеги, я побежала на вверх в магните",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16022,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-18 15:10:22",
+      "text": "[USER=12][/USER] пригласил в чат [USER=17][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12610,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 12611,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16070,
+      "authorId": 11,
+      "author": "Сергей Максимов",
+      "date": "2026-08-18 15:40:55",
+      "text": "Звонок завершён (36 мин 5 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12660,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 12661,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 12662,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":99,\"INITIATOR_ID\":11,\"MESSAGE_TEXT\":\"Звонок завершён (36 мин 5 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19786,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-25 15:01:24",
+      "text": "Начат звонок №137",
+      "attachments": [],
+      "params": [
+        {
+          "id": 15577,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 15578,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 15579,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":137,\"MESSAGE_TEXT\":\"Начат звонок №137\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19806,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-08-25 15:44:21",
+      "text": "Звонок завершён (42 мин 57 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 15597,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 15598,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 15599,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":137,\"INITIATOR_ID\":14,\"MESSAGE_TEXT\":\"Звонок завершён (42 мин 57 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22649,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-01 15:05:12",
+      "text": "Начат звонок №164",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18370,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 18371,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 18372,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":164,\"MESSAGE_TEXT\":\"Начат звонок №164\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22666,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-01 15:38:43",
+      "text": "Звонок завершён (33 мин 31 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18390,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 18391,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 18392,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":164,\"INITIATOR_ID\":13,\"MESSAGE_TEXT\":\"Звонок завершён (33 мин 31 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

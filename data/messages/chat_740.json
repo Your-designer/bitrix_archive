@@ -1,0 +1,91 @@
+{
+  "messages": [
+    {
+      "id": 13758,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 15:03:30",
+      "text": "[USER=12]Александр Цаголов[/USER] создал [URL=/company/personal/user/12/tasks/task/view/169/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10431,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17103,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 19:00:04",
+      "text": "[USER=11]Сергей Максимов[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1787241600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787241600 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13495,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17764,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-20 19:00:21",
+      "text": "[USER=11]Сергей Максимов[/USER], задача просрочена [TIMESTAMP=1787241600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787241600 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14024,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

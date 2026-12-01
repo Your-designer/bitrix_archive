@@ -1,0 +1,106 @@
+{
+  "messages": [
+    {
+      "id": 44275,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-10-26 20:05:05",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35404,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47026,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-11-03 10:11:46",
+      "text": "Вера, добрый день. Просьба уточнить - не предоставляли ли вы мои поручительства по займам, кредитам, лизингу и прочим обязательствам от моего имени или от имени моего ИП?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47037,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-03 10:30:39",
+      "text": "Доброе утро, Антон! У нас нет займов и кредитов, когда я подаю заявления на рассмотрение, я исключаю вас из перечня поручителей. Единственное что я даю от вашего имени - согласие на обработку персональных данных и согласие на доступ к БКИ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47220,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-11-03 15:21:26",
+      "text": "принято, спасибо",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37377,
+          "name": "REPLY_ID",
+          "value": "47037",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

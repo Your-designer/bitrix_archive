@@ -1,0 +1,264 @@
+{
+  "messages": [
+    {
+      "id": 21291,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 09:40:08",
+      "text": "[USER=12][/USER] создал(а) коллабу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17002,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21292,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 09:40:08",
+      "text": "[USER=12][/USER] добавил(а) сотрудников [USER=16][/USER], [USER=13][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17003,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21295,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-28 09:42:30",
+      "text": "Всем привет,\nЗдесь обсуждаем агентский факторинг от Александра Пузанова,\nвысылаю документы от Александра.",
+      "attachments": [
+        {
+          "fileId": 5183,
+          "physicalFileId": 6951,
+          "referenceType": "DISK_OBJECT",
+          "name": "Инструкция_по_регистрации_на_сервис_saypay_25_08.docx",
+          "storedName": "t229bx90dzew0pjs9u9wlwy1g2ohy4xx.docx",
+          "subdir": "disk/dde",
+          "path": "files/attachments/disk/dde/t229bx90dzew0pjs9u9wlwy1g2ohy4xx.docx",
+          "size": 410048,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "fileId": 5185,
+          "physicalFileId": 6953,
+          "referenceType": "DISK_OBJECT",
+          "name": "Оформление_Лимитов_Финансирования_25_08.docx",
+          "storedName": "cwvj1wwaxf7d11rdug40vxm8wcrb471t.docx",
+          "subdir": "disk/7ed",
+          "path": "files/attachments/disk/7ed/cwvj1wwaxf7d11rdug40vxm8wcrb471t.docx",
+          "size": 245099,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "fileId": 5184,
+          "physicalFileId": 6952,
+          "referenceType": "DISK_OBJECT",
+          "name": "Презентация saypay 07.08.26.pdf",
+          "storedName": "uklottp45klxcvnr7i0gppmlzrcfd7kk.pdf",
+          "subdir": "disk/f78",
+          "path": "files/attachments/disk/f78/uklottp45klxcvnr7i0gppmlzrcfd7kk.pdf",
+          "size": 331121,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 17012,
+          "name": "FILE_ID",
+          "value": "5183",
+          "json": null
+        },
+        {
+          "id": 17013,
+          "name": "FILE_ID",
+          "value": "5185",
+          "json": null
+        },
+        {
+          "id": 17014,
+          "name": "FILE_ID",
+          "value": "5184",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Всем привет,\nЗдесь обсуждаем агентский факторинг от Александра Пузанова,\nвысылаю документы от Александра.\nИнструкция_по_регистрации_на_сервис_saypay_25_08.docx (400.44 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5183&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%BF%D0%BE_%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8_%D0%BD%D0%B0_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81_saypay_25_08.docx\n\nОформление_Лимитов_Финансирования_25_08.docx (239.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5185&exact=N&fileName=%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D0%BE%D0%B2_%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_25_08.docx\n\nПрезентация saypay 07.08.26.pdf (323.36 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5184&exact=N&fileName=%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20saypay%2007.08.26.pdf\nИнструкция_по_регистрации_на_сервис_saypay_25_08.docx (400.44 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5183&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%BF%D0%BE_%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8_%D0%BD%D0%B0_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81_saypay_25_08.docx\n\nПрезентация saypay 07.08.26.pdf (323.36 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5184&exact=N&fileName=%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20saypay%2007.08.26.pdf\n\nОформление_Лимитов_Финансирования_25_08.docx (239.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5185&exact=N&fileName=%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D0%BE%D0%B2_%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_25_08.docx\nИнструкция_по_регистрации_на_сервис_saypay_25_08.docx (400.44 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5183&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%BF%D0%BE_%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8_%D0%BD%D0%B0_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81_saypay_25_08.docx\n\nПрезентация saypay 07.08.26.pdf (323.36 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5184&exact=N&fileName=%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20saypay%2007.08.26.pdf\n\nОформление_Лимитов_Финансирования_25_08.docx (239.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5185&exact=N&fileName=%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D0%BE%D0%B2_%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_25_08.docx\nИнструкция_по_регистрации_на_сервис_saypay_25_08.docx (400.44 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5183&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%BF%D0%BE_%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8_%D0%BD%D0%B0_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81_saypay_25_08.docx\n\nПрезентация saypay 07.08.26.pdf (323.36 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5184&exact=N&fileName=%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20saypay%2007.08.26.pdf\n\nОформление_Лимитов_Финансирования_25_08.docx (239.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5185&exact=N&fileName=%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D0%BE%D0%B2_%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_25_08.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21461,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 12:48:37",
+      "text": "[USER=12][/USER] добавил(а) сотрудника [USER=15][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17145,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23471,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-03 07:53:46",
+      "text": "Доброе утро!\n[USER=13]Вера Батиева[/USER]  предлагаю составить письмо-КП для наших крупных поставщиков с более понятным пояснением работы по данной системе и сделать рассылку.\nТакже, в тексте письма, кратко и понятно  описать условия и алгоритм нашего предложения по оплатам.\nЭтот вопрос в компаниях решается на уровне финансового руководства и СБ, вот и предлагаю сделать все красиво и цивилизованно.\nНе каждый менеджер понимает, что именно мы предлагаем и возникает куча вопросов…",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23474,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-03 08:13:01",
+      "text": "В данном направлении работа не только моя, но совместная с финансовым отделом.\nПредлагаю сегодня обсудить алгоритм действий и зону ответственности каждого из нас.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19164,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 19165,
+          "name": "DATE_TS",
+          "value": "1788451200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23494,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 08:56:18",
+      "text": "Привет! Безусловно не только и собственно, не столько твоя, сколько моя. Составлю сегодня письмо - проговорим  и отправим",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19175,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 19176,
+          "name": "DATE_TS",
+          "value": "1788451200",
+          "json": null
+        },
+        {
+          "id": 19192,
+          "name": "LIKE",
+          "value": "16",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "messages": [
+    {
+      "id": 34139,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-30 08:00:02",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/21/tasks/task/view/383/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27907,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34721,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-01 08:02:31",
+      "text": "[USER=13]Вера Батиева[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1790917200 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1790917200 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28298,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35159,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-02 08:00:57",
+      "text": "[USER=13]Вера Батиева[/USER], задача просрочена [TIMESTAMP=1790917200 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1790917200 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28627,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36475,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-06 15:38:02",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил стадию на Сделаны",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29612,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36476,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-06 15:38:06",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил стадию на Новые",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29613,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37676,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-09 12:21:41",
+      "text": "[USER=28]Анжелика Дзудцова[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30478,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37677,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-09 12:21:43",
+      "text": "[USER=28]Анжелика Дзудцова[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30480,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

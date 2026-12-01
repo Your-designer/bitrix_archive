@@ -1,0 +1,277 @@
+{
+  "messages": [
+    {
+      "id": 4978,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-28 14:04:15",
+      "text": "[USER=14]Виктория Салло[/USER] создал [URL=/company/personal/user/14/tasks/task/view/113/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3687,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4996,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-28 14:05:03",
+      "text": "[USER=14]Виктория Салло[/USER] изменил исполнителя с [USER=16]Ольга Панина[/USER] на [USER=14]Виктория Салло[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3722,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4997,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-28 14:05:09",
+      "text": "[USER=14]Виктория Салло[/USER] изменил исполнителя с [USER=14]Виктория Салло[/USER] на [USER=15]Инна Касьянчук[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3723,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4998,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-28 14:05:21",
+      "text": "[USER=14]Виктория Салло[/USER] изменил исполнителя с [USER=15]Инна Касьянчук[/USER] на [USER=14]Виктория Салло[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3724,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5016,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-28 14:08:18",
+      "text": "[USER=14]Виктория Салло[/USER] удалил соисполнителя(ей) [USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3758,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6264,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-07-30 13:15:44",
+      "text": "Приказ на проведение инвентаризации",
+      "attachments": [
+        {
+          "fileId": 1534,
+          "physicalFileId": 2049,
+          "referenceType": "DISK_OBJECT",
+          "name": "ПРИКАЗ о проведении инвентаризации 31 июля 2026.docx",
+          "storedName": "7ceu5jha9n4b2zpbwbi80mj4bmji4xc6.docx",
+          "subdir": "disk/6b1",
+          "path": "files/attachments/disk/6b1/7ceu5jha9n4b2zpbwbi80mj4bmji4xc6.docx",
+          "size": 22248,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 4563,
+          "name": "FILE_ID",
+          "value": "1534",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Приказ на проведение инвентаризации\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx\nПРИКАЗ о проведении инвентаризации 31 июля 2026.docx (21.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1534&exact=N&fileName=%D0%9F%D0%A0%D0%98%D0%9A%D0%90%D0%97%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2031%20%D0%B8%D1%8E%D0%BB%D1%8F%202026.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6270,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 13:18:51",
+      "text": "[USER=14]Виктория Салло[/USER] добавил соисполнителя(ей) [USER=20]Дмитрий Глобенко[/USER], [USER=30]Александр Стадников[/USER], [USER=31]Мадаминжон Жураев[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4565,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6410,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 15:04:26",
+      "text": "[USER=13]Вера Батиева[/USER] отложила выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4654,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6411,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 15:04:50",
+      "text": "[USER=13]Вера Батиева[/USER] изменила планируемую дату завершения на [TIMESTAMP=1786118400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786118400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4655,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

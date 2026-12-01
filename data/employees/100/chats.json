@@ -1,0 +1,2056 @@
+{
+  "chats": [
+    {
+      "id": 1,
+      "title": "Общий чат",
+      "type": "group",
+      "messageCount": 117,
+      "participants": [
+        {
+          "id": 1,
+          "name": "Admin BonumFood"
+        },
+        {
+          "id": 4,
+          "name": "Engineer SiridaGroup"
+        },
+        {
+          "id": 5,
+          "name": "Аккаунт менеджер Sirida Group"
+        },
+        {
+          "id": 11,
+          "name": "Сергей Максимов"
+        },
+        {
+          "id": 12,
+          "name": "Александр Цаголов"
+        },
+        {
+          "id": 13,
+          "name": "Вера Батиева"
+        },
+        {
+          "id": 14,
+          "name": "Виктория Салло"
+        },
+        {
+          "id": 15,
+          "name": "Инна Касьянчук"
+        },
+        {
+          "id": 16,
+          "name": "Ольга Панина"
+        },
+        {
+          "id": 17,
+          "name": "Ирина Завьялова"
+        },
+        {
+          "id": 18,
+          "name": "Елена Брослав"
+        },
+        {
+          "id": 19,
+          "name": "Анна Самойлова"
+        },
+        {
+          "id": 20,
+          "name": "Дмитрий Глобенко"
+        },
+        {
+          "id": 21,
+          "name": "Артур Хачиров"
+        },
+        {
+          "id": 22,
+          "name": "Артем Митрофанов"
+        },
+        {
+          "id": 23,
+          "name": "Евгений Руденко"
+        },
+        {
+          "id": 24,
+          "name": "Дмитрий Салынский"
+        },
+        {
+          "id": 25,
+          "name": "Екатерина Яковлева"
+        },
+        {
+          "id": 26,
+          "name": "Марина Петрова"
+        },
+        {
+          "id": 27,
+          "name": "Лариса Денисова"
+        },
+        {
+          "id": 28,
+          "name": "Анжелика Дзудцова"
+        },
+        {
+          "id": 29,
+          "name": "Виктория Моисеева"
+        },
+        {
+          "id": 30,
+          "name": "Александр Стадников"
+        },
+        {
+          "id": 31,
+          "name": "Мадаминжон Жураев"
+        },
+        {
+          "id": 32,
+          "name": "Кирилл Ивкин"
+        },
+        {
+          "id": 33,
+          "name": "Елена Становова"
+        },
+        {
+          "id": 90,
+          "name": "Валентин Нечаев"
+        },
+        {
+          "id": 99,
+          "name": "Anton  Leonenko"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 16:57:56",
+        "author": "Александр Цаголов",
+        "text": "Они просят оставить им одну общую учетку. Нужно просто переименовать её в Мастер Смены"
+      },
+      "messagesUrl": "data/messages/chat_1.json",
+      "bitrixType": "O",
+      "entityType": "GENERAL",
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": "Чат для быстрого общения с коллегами. Здесь можно обсудить идеи, получить ответ на вопрос",
+        "COLOR": "AZURE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 0,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": "GENERAL",
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": 771,
+        "MESSAGE_COUNT": 117,
+        "USER_COUNT": 29,
+        "PREV_MESSAGE_ID": 2743,
+        "LAST_MESSAGE_ID": 50722,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-07-10 16:01:02",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Новости компании",
+      "type": "group",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 1,
+          "name": "Admin BonumFood"
+        },
+        {
+          "id": 4,
+          "name": "Engineer SiridaGroup"
+        },
+        {
+          "id": 5,
+          "name": "Аккаунт менеджер Sirida Group"
+        },
+        {
+          "id": 10,
+          "name": "Анастасия Ананьина"
+        },
+        {
+          "id": 11,
+          "name": "Сергей Максимов"
+        },
+        {
+          "id": 12,
+          "name": "Александр Цаголов"
+        },
+        {
+          "id": 13,
+          "name": "Вера Батиева"
+        },
+        {
+          "id": 14,
+          "name": "Виктория Салло"
+        },
+        {
+          "id": 15,
+          "name": "Инна Касьянчук"
+        },
+        {
+          "id": 16,
+          "name": "Ольга Панина"
+        },
+        {
+          "id": 17,
+          "name": "Ирина Завьялова"
+        },
+        {
+          "id": 18,
+          "name": "Елена Брослав"
+        },
+        {
+          "id": 19,
+          "name": "Анна Самойлова"
+        },
+        {
+          "id": 20,
+          "name": "Дмитрий Глобенко"
+        },
+        {
+          "id": 21,
+          "name": "Артур Хачиров"
+        },
+        {
+          "id": 22,
+          "name": "Артем Митрофанов"
+        },
+        {
+          "id": 23,
+          "name": "Евгений Руденко"
+        },
+        {
+          "id": 24,
+          "name": "Дмитрий Салынский"
+        },
+        {
+          "id": 25,
+          "name": "Екатерина Яковлева"
+        },
+        {
+          "id": 26,
+          "name": "Марина Петрова"
+        },
+        {
+          "id": 27,
+          "name": "Лариса Денисова"
+        },
+        {
+          "id": 28,
+          "name": "Анжелика Дзудцова"
+        },
+        {
+          "id": 29,
+          "name": "Виктория Моисеева"
+        },
+        {
+          "id": 30,
+          "name": "Александр Стадников"
+        },
+        {
+          "id": 31,
+          "name": "Мадаминжон Жураев"
+        },
+        {
+          "id": 32,
+          "name": "Кирилл Ивкин"
+        },
+        {
+          "id": 33,
+          "name": "Елена Становова"
+        },
+        {
+          "id": 34,
+          "name": "Константин Сорокин"
+        },
+        {
+          "id": 90,
+          "name": "Валентин Нечаев"
+        },
+        {
+          "id": 99,
+          "name": "Anton  Leonenko"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-07-10 16:12:23",
+        "author": "Система",
+        "text": "Новости компании. Делитесь важными анонсами и новостями компании. Следите за актуальной информацией. Оставляйте реакции и обсуждайте публикации в комментариях"
+      },
+      "messagesUrl": "data/messages/chat_2.json",
+      "bitrixType": "J",
+      "entityType": "GENERAL_CHANNEL",
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": "Канал с важной информацией для сотрудников. Здесь можно следить за актуальными новостями",
+        "COLOR": "AZURE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 1,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": "GENERAL_CHANNEL",
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 29,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 2,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-07-10 16:12:23",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MANAGER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MANAGER"
+      }
+    },
+    {
+      "id": 440,
+      "title": "IT",
+      "type": "group",
+      "messageCount": 91,
+      "participants": [
+        {
+          "id": 12,
+          "name": "Александр Цаголов"
+        },
+        {
+          "id": 20,
+          "name": "Дмитрий Глобенко"
+        },
+        {
+          "id": 21,
+          "name": "Артур Хачиров"
+        },
+        {
+          "id": 24,
+          "name": "Дмитрий Салынский"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-24 14:22:32",
+        "author": "Alexander Andronov",
+        "text": "[USER=24]Дмитрий Салынский[/USER], предлагаю согласовать и тогда будем решать данный вопрос с Sirid'ой, о передаче доступов. В общении с ними я пока не инициировал процесс передачи. Сначала нам самим необходимо понять каким путем пойдем."
+      },
+      "messagesUrl": "data/messages/chat_440.json",
+      "bitrixType": "C",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "PINK",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 20,
+        "AVATAR": 1085,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": 510,
+        "MESSAGE_COUNT": 91,
+        "USER_COUNT": 5,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 55974,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-07-22 14:37:31",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1212,
+      "title": "Admin BonumFood",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 1,
+          "name": "Admin BonumFood"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1212.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "BROWN",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 1,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50652,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1213,
+      "title": "Аккаунт менеджер Sirida Group",
+      "type": "private",
+      "messageCount": 3,
+      "participants": [
+        {
+          "id": 5,
+          "name": "Аккаунт менеджер Sirida Group"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-20 13:48:33",
+        "author": "Alexander Andronov",
+        "text": "В связи с предстоящим переходом на самостоятельное техническое сопровождение коробочной версии Bitrix24 со стороны нашей компании хотел бы начать процесс передачи необходимых доступов и технической информации.\n\nНа данном этапе предлагаю начать с вопросов, касающихся административных доступов и организации авторизации пользователей.\n\nТакже отмечу, что в процессе передачи управления у меня возникнет ряд дополнительных вопросов, связанных с технической архитектурой системы, её настройками, интеграциями и особенностями текущей реализации. Буду направлять их постепенно, по мере получения ответов на предыдущие вопросы, чтобы последовательно разобраться в устройстве системы и обеспечить корректный переход на самостоятельное сопровождение.\n\nПрошу ответить на следующие вопросы (заранее благодарю):\n\n1. Доступы и учётные записи\n- Какие административные доступы к Bitrix24 сейчас существуют и какие из них необходимо передать нашей стороне?\n- Кто на текущий момент обладает полными административными правами в системе?\n- Есть ли отдельные учётные записи с расширенными правами, используемые специалистами SiridaGroup для технического обслуживания?\n- Какие доступы и учётные записи необходимо оформить или передать мне для полноценного администрирования системы?\n- Есть ли дополнительные технические учётные записи, сервисные пользователи или другие механизмы доступа, используемые для обслуживания Bitrix24?\n\n2. Архитектура авторизации пользователей\nХотелось бы отдельно разобраться, как организован процесс авторизации сотрудников в нашей коробочной версии Bitrix24.\n\nВ частности:\n- Используется ли стандартная внутренняя авторизация Bitrix24 или подключена внешняя система авторизации (LDAP / Active Directory, SSO и т. д.)?\n- Почему при создании учётной записи нового сотрудника необходимо обращаться к специалистам Sirida для получения логина и пароля?\n- Где фактически хранятся учётные данные пользователей и каким образом происходит проверка авторизации?\n- Кто отвечает за создание, изменение, блокировку и восстановление учётных записей сотрудников?\n- Каким образом после завершения нашего сотрудничества будет организовано самостоятельное управление пользователями и восстановление доступа без участия Sirida?\n\n3. Передача управления\nТакже прошу уточнить, какие действия необходимо выполнить с вашей стороны, чтобы после завершения сопровождения наша компания полностью контролировала административные доступы, управление пользователями и техническое обслуживание коробочной версии Bitrix24.\n\nБуду признателен за подробные пояснения по данным вопросам. При необходимости можем организовать отдельную техническую встречу с демонстрацией текущих настроек непосредственно в системе.\n\nНаша задача — обеспечить полноценный и беспроблемный переход на самостоятельное сопровождение без потери существующих возможностей и доступа к необходимым инструментам управления.\n\nЗаранее благодарю за сотрудничество!"
+      },
+      "messagesUrl": "data/messages/chat_1213.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "RED",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 5,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 3,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 54382,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1214,
+      "title": "Сергей Максимов",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 11,
+          "name": "Сергей Максимов"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1214.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "GREEN",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 11,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50654,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1215,
+      "title": "Александр Цаголов",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 12,
+          "name": "Александр Цаголов"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1215.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "MINT",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 12,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50655,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1216,
+      "title": "Вера Батиева",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 13,
+          "name": "Вера Батиева"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1216.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "LIGHT_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 13,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50656,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1217,
+      "title": "Виктория Салло",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 14,
+          "name": "Виктория Салло"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1217.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "DARK_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 14,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50657,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1218,
+      "title": "Инна Касьянчук",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 15,
+          "name": "Инна Касьянчук"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1218.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "PURPLE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 15,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50658,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1219,
+      "title": "Ольга Панина",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 16,
+          "name": "Ольга Панина"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1219.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "AQUA",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 16,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50659,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1220,
+      "title": "Елена Брослав",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 18,
+          "name": "Елена Брослав"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1220.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "PINK",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 18,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50660,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1221,
+      "title": "Анна Самойлова",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 19,
+          "name": "Анна Самойлова"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1221.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "LIME",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 19,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50661,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1222,
+      "title": "Дмитрий Глобенко",
+      "type": "private",
+      "messageCount": 25,
+      "participants": [
+        {
+          "id": 20,
+          "name": "Дмитрий Глобенко"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-26 11:02:27",
+        "author": "Дмитрий Глобенко",
+        "text": "Саша, доброе утро! Спасибо"
+      },
+      "messagesUrl": "data/messages/chat_1222.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "BROWN",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 20,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": 15278,
+        "MESSAGE_COUNT": 25,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 57093,
+        "LAST_MESSAGE_ID": 57094,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1223,
+      "title": "Артур Хачиров",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 21,
+          "name": "Артур Хачиров"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1223.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "RED",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 21,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50663,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1224,
+      "title": "Артем Митрофанов",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 22,
+          "name": "Артем Митрофанов"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1224.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "GREEN",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 22,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50664,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1225,
+      "title": "Евгений Руденко",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 23,
+          "name": "Евгений Руденко"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1225.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "MINT",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 23,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50665,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1226,
+      "title": "Дмитрий Салынский",
+      "type": "private",
+      "messageCount": 3,
+      "participants": [
+        {
+          "id": 24,
+          "name": "Дмитрий Салынский"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-27 10:09:04",
+        "author": "Alexander Andronov",
+        "text": "Дим, привет! Доброго утра в твою жизнь)))\n\nХочу собрать основную техническую информацию по серверу и получить локальные копии некоторых  данных, чтобы в дальнейшем иметь возможность самостоятельно разбираться в структуре и работе системы.\n\nМожешь, пожалуйста, помочь со следующим?\n\n1. Техническая информация о сервере и Bitrix24\n\n\t1)\tВерсия и дистрибутив Linux.\n\t2)\tВерсия коробочного Bitrix24.\n\t3)\tВерсии PHP и MySQL/MariaDB.\n\t4)\tВерсия Nginx/Apache.\n\t5)\tПуть к корневой директории Bitrix24.\n\n2. Файловое хранилище\n\n\t1)\tОпределить общий размер каталога /upload/ (он находится где-то внутри директории Bitrix24)\n\nЕсли размер позволяет, подготовить полный архив этого каталога с сохранением исходной структуры и наименований папок и файлов.\n\n3. База данных\n\n\t1)\tУточнить используемую СУБД и её версию.\n\t2)\tОпределить общий размер всей базы данных Bitrix24.\n\t3)\tПодготовить полный дамп базы в формате SQL со всеми таблицами, структурой и данными.\n\t4)\tУпаковать дамп в архив для передачи bitrix_database.sql.gz\n\n\nНа первом этапе хотелось бы получить техническую информацию и понять объём файлового хранилища и базы данных. Если размеры позволяют, можно сразу подготовить оба архива.\n\nСпасибо!\nПродублировал в whatsapp"
+      },
+      "messagesUrl": "data/messages/chat_1226.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "LIGHT_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 24,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 3,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 57593,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1227,
+      "title": "Екатерина Яковлева",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 25,
+          "name": "Екатерина Яковлева"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1227.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "DARK_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 25,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50667,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1228,
+      "title": "Марина Петрова",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 26,
+          "name": "Марина Петрова"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1228.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "PURPLE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 26,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50668,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1229,
+      "title": "Лариса Денисова",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 27,
+          "name": "Лариса Денисова"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1229.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "AQUA",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 27,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50669,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1230,
+      "title": "Анжелика Дзудцова",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 28,
+          "name": "Анжелика Дзудцова"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1230.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "PINK",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 28,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50670,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1231,
+      "title": "Виктория Моисеева",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 29,
+          "name": "Виктория Моисеева"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1231.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "LIME",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 29,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50671,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1232,
+      "title": "Александр Стадников",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 30,
+          "name": "Александр Стадников"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1232.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "BROWN",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 30,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50672,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1233,
+      "title": "Мадаминжон Жураев",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 31,
+          "name": "Мадаминжон Жураев"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1233.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "RED",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 31,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50673,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1234,
+      "title": "Кирилл Ивкин",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 32,
+          "name": "Кирилл Ивкин"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1234.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "GREEN",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 32,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50674,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1235,
+      "title": "Елена Становова",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 33,
+          "name": "Елена Становова"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1235.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "MINT",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 33,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50675,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1236,
+      "title": "Валентин Нечаев",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 90,
+          "name": "Валентин Нечаев"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1236.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "LIGHT_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 90,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50676,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1237,
+      "title": "Anton  Leonenko",
+      "type": "private",
+      "messageCount": 1,
+      "participants": [
+        {
+          "id": 99,
+          "name": "Anton  Leonenko"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-11 15:45:38",
+        "author": "Alexander Andronov",
+        "text": "Я с вами в команде!"
+      },
+      "messagesUrl": "data/messages/chat_1237.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "DARK_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 99,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 1,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 50677,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-11 15:45:38",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1256,
+      "title": "Чат #1256",
+      "type": "group",
+      "messageCount": 0,
+      "participants": [
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": null,
+      "messagesUrl": "data/messages/chat_1256.json",
+      "bitrixType": "S",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "LIGHT_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 100,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 0,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 54129,
+        "LAST_MESSAGE_ID": 54220,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-19 22:19:08",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1257,
+      "title": "Engineer SiridaGroup",
+      "type": "private",
+      "messageCount": 2,
+      "participants": [
+        {
+          "id": 4,
+          "name": "Engineer SiridaGroup"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-20 13:48:16",
+        "author": "Alexander Andronov",
+        "text": "В связи с предстоящим переходом на самостоятельное техническое сопровождение коробочной версии Bitrix24 со стороны нашей компании хотел бы начать процесс передачи необходимых доступов и технической информации.\n\nНа данном этапе предлагаю начать с вопросов, касающихся административных доступов и организации авторизации пользователей.\n\nТакже отмечу, что в процессе передачи управления у меня возникнет ряд дополнительных вопросов, связанных с технической архитектурой системы, её настройками, интеграциями и особенностями текущей реализации. Буду направлять их постепенно, по мере получения ответов на предыдущие вопросы, чтобы последовательно разобраться в устройстве системы и обеспечить корректный переход на самостоятельное сопровождение.\n\nПрошу ответить на следующие вопросы (заранее благодарю):\n\n1. Доступы и учётные записи\n- Какие административные доступы к Bitrix24 сейчас существуют и какие из них необходимо передать нашей стороне?\n- Кто на текущий момент обладает полными административными правами в системе?\n- Есть ли отдельные учётные записи с расширенными правами, используемые специалистами SiridaGroup для технического обслуживания?\n- Какие доступы и учётные записи необходимо оформить или передать мне для полноценного администрирования системы?\n- Есть ли дополнительные технические учётные записи, сервисные пользователи или другие механизмы доступа, используемые для обслуживания Bitrix24?\n\n2. Архитектура авторизации пользователей\nХотелось бы отдельно разобраться, как организован процесс авторизации сотрудников в нашей коробочной версии Bitrix24.\n\nВ частности:\n- Используется ли стандартная внутренняя авторизация Bitrix24 или подключена внешняя система авторизации (LDAP / Active Directory, SSO и т. д.)?\n- Почему при создании учётной записи нового сотрудника необходимо обращаться к специалистам Sirida для получения логина и пароля?\n- Где фактически хранятся учётные данные пользователей и каким образом происходит проверка авторизации?\n- Кто отвечает за создание, изменение, блокировку и восстановление учётных записей сотрудников?\n- Каким образом после завершения нашего сотрудничества будет организовано самостоятельное управление пользователями и восстановление доступа без участия Sirida?\n\n3. Передача управления\nТакже прошу уточнить, какие действия необходимо выполнить с вашей стороны, чтобы после завершения сопровождения наша компания полностью контролировала административные доступы, управление пользователями и техническое обслуживание коробочной версии Bitrix24.\n\nБуду признателен за подробные пояснения по данным вопросам. При необходимости можем организовать отдельную техническую встречу с демонстрацией текущих настроек непосредственно в системе.\n\nНаша задача — обеспечить полноценный и беспроблемный переход на самостоятельное сопровождение без потери существующих возможностей и доступа к необходимым инструментам управления.\n\nЗаранее благодарю за сотрудничество!"
+      },
+      "messagesUrl": "data/messages/chat_1257.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "DARK_BLUE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 4,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 2,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 54381,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-20 13:16:16",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    },
+    {
+      "id": 1258,
+      "title": "SiridaGroup: Техническая Поддержка",
+      "type": "private",
+      "messageCount": 43,
+      "participants": [
+        {
+          "id": 8,
+          "name": "SiridaGroup: Техническая Поддержка"
+        },
+        {
+          "id": 100,
+          "name": "Alexander Andronov"
+        }
+      ],
+      "lastMessage": {
+        "date": "2026-11-26 17:10:48",
+        "author": "SiridaGroup: Техническая Поддержка",
+        "text": "Будем ожидать ОС от вас"
+      },
+      "messagesUrl": "data/messages/chat_1258.json",
+      "bitrixType": "P",
+      "entityType": null,
+      "entityId": null,
+      "params": [],
+      "bitrix": {
+        "PARENT_ID": 0,
+        "PARENT_MID": 0,
+        "DESCRIPTION": null,
+        "COLOR": "PURPLE",
+        "EXTRANET": "N",
+        "AUTHOR_ID": 8,
+        "AVATAR": null,
+        "PIN_MESSAGE_ID": 0,
+        "CALL_TYPE": 0,
+        "CALL_NUMBER": null,
+        "ENTITY_TYPE": null,
+        "ENTITY_ID": null,
+        "ENTITY_DATA_1": null,
+        "ENTITY_DATA_2": null,
+        "ENTITY_DATA_3": null,
+        "DISK_FOLDER_ID": null,
+        "MESSAGE_COUNT": 43,
+        "USER_COUNT": 0,
+        "PREV_MESSAGE_ID": 0,
+        "LAST_MESSAGE_ID": 57371,
+        "LAST_MESSAGE_STATUS": "received",
+        "DATE_CREATE": "2026-11-20 15:33:02",
+        "MANAGE_USERS": "MEMBER",
+        "MANAGE_USERS_ADD": "MEMBER",
+        "MANAGE_USERS_DELETE": "MANAGER",
+        "MANAGE_UI": "MEMBER",
+        "MANAGE_SETTINGS": "OWNER",
+        "DISAPPEARING_TIME": 0,
+        "CAN_POST": "MEMBER"
+      }
+    }
+  ]
+}

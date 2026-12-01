@@ -1,0 +1,526 @@
+{
+  "messages": [
+    {
+      "id": 13679,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 14:08:06",
+      "text": "[USER=19]Анна Самойлова[/USER] создал [URL=/workgroups/group/16/tasks/task/view/165/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10328,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13683,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 14:08:50",
+      "text": "[USER=19]Анна Самойлова[/USER] установил крайний срок задачи на [TIMESTAMP=1786636800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786636800 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10335,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13700,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 14:17:45",
+      "text": "[USER=19]Анна Самойлова[/USER] добавил наблюдателя(ей) [USER=10]Анастасия Ананьина[/USER], [USER=12]Александр Цаголов[/USER], [USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10355,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13845,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 15:31:42",
+      "text": "[USER=19]Анна Самойлова[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10527,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14080,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 19:00:00",
+      "text": "[USER=19]Анна Самойлова[/USER], задача просрочена [TIMESTAMP=1786636800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786636800 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10798,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14114,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 19:20:57",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил крайний срок задачи на [TIMESTAMP=1786723200 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786723200 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10822,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14124,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 19:27:21",
+      "text": "[USER=13]Вера Батиева[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10839,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14126,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 19:28:24",
+      "text": "[USER=13]Вера Батиева[/USER] вернула выполненную задачу в работу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10843,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14444,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-14 19:00:32",
+      "text": "[USER=19]Анна Самойлова[/USER], задача просрочена [TIMESTAMP=1786723200 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786723200 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11103,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14445,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-14 19:06:38",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил крайний срок задачи на [TIMESTAMP=1787155200 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787155200 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11104,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15070,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-17 09:39:23",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил крайний срок задачи на [TIMESTAMP=1787241600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787241600 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11864,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15800,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-18 11:43:56",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил исполнителя с [USER=19]Анна Самойлова[/USER] на [USER=13]Вера Батиева[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12475,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15864,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-18 12:22:58",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил крайний срок задачи на [TIMESTAMP=1787328000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787328000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12513,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17762,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-20 19:00:21",
+      "text": "[USER=13]Вера Батиева[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1787328000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787328000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14022,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18567,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-21 19:00:21",
+      "text": "[USER=13]Вера Батиева[/USER], задача просрочена [TIMESTAMP=1787328000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787328000 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14572,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19780,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-25 14:53:17",
+      "text": "[USER=21]Артур Хачиров[/USER] продолжил выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 15572,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19781,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-25 14:53:22",
+      "text": "[USER=21]Артур Хачиров[/USER] завершил задачу и отправил еë на проверку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 15573,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43501,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-23 16:28:24",
+      "text": "[USER=19]Анна Самойлова[/USER] принял задачу и завершил еë",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34813,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

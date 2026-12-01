@@ -1,0 +1,449 @@
+{
+  "messages": [
+    {
+      "id": 22465,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-01 10:01:57",
+      "text": "[USER=18]Елена Брослав[/USER] создал [URL=/company/personal/user/18/tasks/task/view/317/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18199,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22467,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-01 10:02:25",
+      "text": "[USER=18]Елена Брослав[/USER] добавил соисполнителя(ей) [USER=13]Вера Батиева[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18202,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22469,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-01 10:02:40",
+      "text": "[USER=18]Елена Брослав[/USER] добавил наблюдателя(ей) [USER=12]Александр Цаголов[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18205,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22471,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-01 10:02:52",
+      "text": "[USER=18]Елена Брослав[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18208,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24023,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-03 19:00:03",
+      "text": "[USER=26]Марина Петрова[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1788537600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788537600 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19681,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24533,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-04 19:00:03",
+      "text": "[USER=26]Марина Петрова[/USER], задача просрочена [TIMESTAMP=1788537600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788537600 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 20051,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46630,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-02 11:48:22",
+      "text": "[USER=18]Елена Брослав[/USER] изменил крайний срок задачи на [TIMESTAMP=1793808000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1793808000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37006,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46633,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-02 11:51:27",
+      "text": "[USER=26]Марина Петрова[/USER] добрый день! Лента прислала пронумерованный договор на подписание, но он отличается от прошлой версии с сайта, прошу дать ОС. договор, разбор ИИ + мои комментарии прикладываю к остальным файлам.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46634,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-02 11:52:02",
+      "text": "[USER=18]Елена Брослав[/USER] добавил файлы",
+      "attachments": [
+        {
+          "fileId": 12730,
+          "physicalFileId": 18164,
+          "referenceType": "DISK_OBJECT",
+          "name": "136344, ООО БОНУМ ФУД ДС  ОСГ .pdf",
+          "storedName": "6r20n0a1mt3sehllvme4hco6m69ye93o.pdf",
+          "subdir": "disk/055",
+          "path": "files/attachments/disk/055/6r20n0a1mt3sehllvme4hco6m69ye93o.pdf",
+          "size": 59212,
+          "contentType": "application/pdf"
+        },
+        {
+          "fileId": 12731,
+          "physicalFileId": 18165,
+          "referenceType": "DISK_OBJECT",
+          "name": "(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf",
+          "storedName": "4bd6p0d568zzs4ayk5hvgslid86mezxl.pdf",
+          "subdir": "disk/e8e",
+          "path": "files/attachments/disk/e8e/4bd6p0d568zzs4ayk5hvgslid86mezxl.pdf",
+          "size": 1400412,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 37008,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 37009,
+          "name": "FILE_ID",
+          "value": "12730",
+          "json": null
+        },
+        {
+          "id": 37010,
+          "name": "FILE_ID",
+          "value": "12731",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=18]Елена Брослав[/USER] добавил файлы\n136344, ООО БОНУМ ФУД ДС  ОСГ .pdf (57.82 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12730&exact=N&fileName=136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%A1%20%20%D0%9E%D0%A1%D0%93%20.pdf\n\n(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12731&exact=N&fileName=%28%D0%93%D0%9180%29%20-%20136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%9F.pdf\n136344, ООО БОНУМ ФУД ДС  ОСГ .pdf (57.82 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12730&exact=N&fileName=136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%A1%20%20%D0%9E%D0%A1%D0%93%20.pdf\n\n(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12731&exact=N&fileName=%28%D0%93%D0%9180%29%20-%20136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%9F.pdf\n136344, ООО БОНУМ ФУД ДС  ОСГ .pdf (57.82 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12730&exact=N&fileName=136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%A1%20%20%D0%9E%D0%A1%D0%93%20.pdf\n\n(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12731&exact=N&fileName=%28%D0%93%D0%9180%29%20-%20136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%9F.pdf\n136344, ООО БОНУМ ФУД ДС  ОСГ .pdf (57.82 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12730&exact=N&fileName=136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%A1%20%20%D0%9E%D0%A1%D0%93%20.pdf\n\n(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12731&exact=N&fileName=%28%D0%93%D0%9180%29%20-%20136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%9F.pdf\n136344, ООО БОНУМ ФУД ДС  ОСГ .pdf (57.82 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12730&exact=N&fileName=136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%A1%20%20%D0%9E%D0%A1%D0%93%20.pdf\n\n(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12731&exact=N&fileName=%28%D0%93%D0%9180%29%20-%20136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%9F.pdf\n136344, ООО БОНУМ ФУД ДС  ОСГ .pdf (57.82 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12730&exact=N&fileName=136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%A1%20%20%D0%9E%D0%A1%D0%93%20.pdf\n\n(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12731&exact=N&fileName=%28%D0%93%D0%9180%29%20-%20136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%9F.pdf\n136344, ООО БОНУМ ФУД ДС  ОСГ .pdf (57.82 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12730&exact=N&fileName=136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%A1%20%20%D0%9E%D0%A1%D0%93%20.pdf\n\n(ГБ80) - 136344, ООО БОНУМ ФУД ДП.pdf (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12731&exact=N&fileName=%28%D0%93%D0%9180%29%20-%20136344%2C%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94%20%D0%94%D0%9F.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46635,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-02 11:52:20",
+      "text": "[USER=18]Елена Брослав[/USER] добавил файл",
+      "attachments": [
+        {
+          "fileId": 12733,
+          "physicalFileId": 18167,
+          "referenceType": "DISK_OBJECT",
+          "name": "Лента разбор договора O-32612.xlsx",
+          "storedName": "zlyajciogksmsxa6zgc6xspuek7aewjn.xlsx",
+          "subdir": "disk/428",
+          "path": "files/attachments/disk/428/zlyajciogksmsxa6zgc6xspuek7aewjn.xlsx",
+          "size": 195424,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 37011,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 37012,
+          "name": "FILE_ID",
+          "value": "12733",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=18]Елена Брослав[/USER] добавил файл\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx\nЛента разбор договора O-32612.xlsx (190.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12733&exact=N&fileName=%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%20O-32612.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46636,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-02 11:53:23",
+      "text": "[USER=18]Елена Брослав[/USER] добавил соисполнителя(ей) [USER=15]Инна Касьянчук[/USER], [USER=17]Ирина Завьялова[/USER], [USER=21]Артур Хачиров[/USER], [USER=90]Валентин Нечаев[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37013,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46641,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-02 11:54:43",
+      "text": "Коллеги, [USER=90]Валентин Нечаев[/USER] [USER=21]Артур Хачиров[/USER] [USER=17]Ирина Завьялова[/USER] [USER=15]Инна Касьянчук[/USER]  прошу дать комментарии по своим блока.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47364,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-03 19:00:29",
+      "text": "[USER=26]Марина Петрова[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1793808000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1793808000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37508,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47645,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-04 19:00:09",
+      "text": "[USER=26]Марина Петрова[/USER], задача просрочена [TIMESTAMP=1793808000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1793808000 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37735,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

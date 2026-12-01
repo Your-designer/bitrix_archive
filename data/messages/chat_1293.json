@@ -1,0 +1,33 @@
+{
+  "messages": [
+    {
+      "id": 56850,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 18:01:35",
+      "text": "[USER=12]Александр Цаголов[/USER] создал [URL=/workgroups/group/36/tasks/task/view/493/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44720,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

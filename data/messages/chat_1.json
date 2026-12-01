@@ -1,0 +1,3333 @@
+{
+  "messages": [
+    {
+      "id": 1,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-10 16:01:02",
+      "text": "Общий чат. Общайтесь с коллегами, обменивайтесь мнениями, делитесь эмоциями. Обсуждайте идеи и быстро находите решения. Будьте на одной волне с командой",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1,
+          "name": "COMPONENT_ID",
+          "value": "GeneralChatCreationMessage",
+          "json": null
+        },
+        {
+          "id": 2,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 16:03:37",
+      "text": "[USER=4][/USER] отправил приглашение [USER=9][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 16:43:39",
+      "text": "[USER=4][/USER] отправил приглашение [USER=10][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 16:47:11",
+      "text": "[USER=4][/USER] отправил приглашение [USER=11][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 17:03:33",
+      "text": "[USER=4][/USER] отправил приглашение [USER=12][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 17:08:14",
+      "text": "[USER=4][/USER] отправил приглашение [USER=13][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 17:10:37",
+      "text": "[USER=4][/USER] отправил приглашение [USER=14][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 42,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 17:12:23",
+      "text": "[USER=4][/USER] отправил приглашение [USER=15][/USER].",
+      "attachments": [],
+      "params": [
+        {
+          "id": 61,
+          "name": "LIKE",
+          "value": "15",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 17:17:02",
+      "text": "[USER=4][/USER] отправил приглашение [USER=16][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 17:18:51",
+      "text": "[USER=4][/USER] отправил приглашение [USER=17][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-15 17:45:37",
+      "text": "[USER=4][/USER] отправил приглашение [USER=18][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 81,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 11:23:37",
+      "text": "[USER=4][/USER] отправил приглашение [USER=19][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 82,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 11:25:29",
+      "text": "[USER=4][/USER] отправил приглашение [USER=20][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 83,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 11:30:08",
+      "text": "[USER=4][/USER] отправил приглашение [USER=21][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 84,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:02:47",
+      "text": "[USER=4][/USER] отправил приглашение [USER=22][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 85,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:05:40",
+      "text": "[USER=4][/USER] отправил приглашение [USER=23][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 86,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:08:51",
+      "text": "[USER=4][/USER] отправил приглашение [USER=24][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 87,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:11:37",
+      "text": "[USER=4][/USER] отправил приглашение [USER=25][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 88,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:14:16",
+      "text": "[USER=4][/USER] отправил приглашение [USER=26][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 89,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:17:12",
+      "text": "[USER=4][/USER] отправил приглашение [USER=27][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 90,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:21:02",
+      "text": "[USER=4][/USER] отправил приглашение [USER=28][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 91,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:24:40",
+      "text": "[USER=4][/USER] отправил приглашение [USER=29][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 92,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:26:35",
+      "text": "[USER=4][/USER] отправил приглашение [USER=30][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 93,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:34:22",
+      "text": "[USER=4][/USER] отправил приглашение [USER=31][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 94,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:35:14",
+      "text": "[USER=4][/USER] отправил приглашение [USER=32][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 95,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-16 12:39:18",
+      "text": "[USER=4][/USER] отправил приглашение [USER=33][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2658,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 10:04:22",
+      "text": "Уважаемые коллеги, убедительная просьба отметить в опросе результат авторизации на портале.  Мы таким образом сможем убедиться, что у Вас не возникло проблем при авторизации (или наоборот проблемы есть и мы Вам сможем помочь). \n\nСсылка на пост: https://crm.bonumfood.ru/company/personal/user/5/blog/6/",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2679,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-07-24 10:45:29",
+      "text": "Доброе утро! Подскажите, пожалуйста, кто мне сможет помочь привязать корпоративную почту к Битриксу? Сама не справлюсь, там какую-то техническую информацию нужно указывать",
+      "attachments": [
+        {
+          "fileId": 772,
+          "physicalFileId": 994,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_4356.PNG",
+          "storedName": "ryv8zcv7deach1wdgts6tkei853fghw2.PNG",
+          "subdir": "disk/241",
+          "path": "files/attachments/disk/241/ryv8zcv7deach1wdgts6tkei853fghw2.PNG",
+          "size": 193740,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 2157,
+          "name": "FILE_ID",
+          "value": "772",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Доброе утро! Подскажите, пожалуйста, кто мне сможет помочь привязать корпоративную почту к Битриксу? Сама не справлюсь, там какую-то техническую информацию нужно указывать\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG\nIMG_4356.PNG (189.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=772&exact=N&fileName=IMG_4356.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2680,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 10:48:33",
+      "text": "Скажите пожалуйста, Вы подключили мобильный номер к почтовому ящику? Если да, об этом нужно предупредить нас и мы Вам его подключим",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2158,
+          "name": "REPLY_ID",
+          "value": "2679",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2682,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 10:48:45",
+      "text": "Коллеги, у кого еще не подключена почта, кто то еще подключил мобильный номер к почте?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2687,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-07-24 10:55:38",
+      "text": "Сама я не подключала мобильный к ящику.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2160,
+          "name": "REPLY_ID",
+          "value": "2680",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2690,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 10:57:01",
+      "text": "Вам не отправляли от нас инструкцию как подключать мобильный номер?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2697,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 11:04:30",
+      "text": "Все была выслана инструкция",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2699,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-07-24 11:05:00",
+      "text": "Отправляли",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2700,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 11:05:20",
+      "text": "Александр Сергей Артур Olga Elena Broslav Артём Anjela Ирина Завьялова Екатерина Яковлева Вера Виктория \nДо 24 июля все должны закончить оформление своих аккаунтов в Битрикс. И со следующей неделе мы полностью ведем переписку в нашей экосистеме Битрикс. Все остальные месседжеры не будут являться рабочими, особенно Макс)\nВысылаю ссылку для привязки номера телефона к почте. \nhttps://help.mail.ru/mail/settings/phone-mail/\n\n\nСегодня хочу видеть заполненные аккаунты с фото.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2169,
+          "name": "DATE_TEXT",
+          "value": "следующей неделе",
+          "json": null
+        },
+        {
+          "id": 2170,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 2171,
+          "name": "DATE_TS",
+          "value": "1785686400",
+          "json": null
+        },
+        {
+          "id": 2172,
+          "name": "DATE_TS",
+          "value": "1784908800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2702,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 11:05:46",
+      "text": "20 июля всем было выслано",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2703,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 11:06:12",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 773,
+          "physicalFileId": 996,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6108.jpg",
+          "storedName": "0hlgdh5urqbe9ec5m9ybtqtoqjzbrcuk.jpg",
+          "subdir": "disk/f67",
+          "path": "files/attachments/disk/f67/0hlgdh5urqbe9ec5m9ybtqtoqjzbrcuk.jpg",
+          "size": 245808,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 2173,
+          "name": "FILE_ID",
+          "value": "773",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg\nIMG_6108.jpg (240.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=773&exact=N&fileName=IMG_6108.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2704,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-07-24 11:06:57",
+      "text": "Аккаунт оформлен, почта привязана.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2174,
+          "name": "REPLY_ID",
+          "value": "2700",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2705,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-07-24 11:08:42",
+      "text": "У меня тоже все работает.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2175,
+          "name": "REPLY_ID",
+          "value": "2700",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2714,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 11:13:37",
+      "text": "Коллеги, мы сейчас сюда продублируем текущий статус по почтам, и продублируем инструкции",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2741,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 11:21:29",
+      "text": "Уважаемые коллеги!\n\nСобрали актуальную ситуацию по почтам, чтобы вместе закрыть оставшиеся вопросы. Ниже — по каждому блоку отдельно.\n\n[b]1. У КОГО ЕЩЕ НЕ ПРИВЯЗАН ТЕЛЕФОН К ПОЧТЕ[/b]\n\nУ следующих сотрудников почта не привязана к номеру телефона (это нужно для двухфакторной защиты и корректной работы с внешними сервисами, включая Битрикс24):\n\n[s]1. Батиева Вера Константиновна — v.batieva@bonumfood.ru[/s]\n[s]2. Салло Виктория Александровна — v.sallo@bonumfood.ru[/s]\n[s]3. Самойлова Анна Юрьевна — ot@bonumfood.ru[/s]\n[s]4. Митрофанов Артем Васильевич — am@bonumfood.ru[/s]\n5. Руденко Евгений Викторович — rudenko@bonumfood.ru\n6. Салынский Дмитрий Алексеевич — it@bonumfood.ru\n[s]7. Дзудцова Анжелика Петровна — dzutsova@bonumfood.ru[/s]\n[s]8. Моисеева Виктория Борисовна — moiseeva@bonumfood.ru[/s]\n9. Жураев Мадаминжон Хонсаидович — zhuraev@bonumfood.ru\n10. Ивкин Кирилл Владимирович — ivkin@bonumfood.ru\n[s]11. Становова Елена — stanovova@bonumfood.ru[/s]\n\nПросим каждого из Вас привязать телефон к своей почте. Инструкция по привязке номера прилагается: https://help.mail.ru/mail/settings/phone-mail/\n\nЕсли что то не понятно, пожалуйста пишите нам, мы Вам поможем!\n\n[b]2. У КОГО НЕ ПОДХОДИТ ПАРОЛЬ[/b]\n\nУ Стадникова Александра Витальевича (nachsmeny@bonumfood.ru)  и Салло Виктории Александровны (v.sallo@bonumfood.ru) текущий пароль от почты не подходит. Просим уточнить и сообщить нам актуальный пароль от почты, что бы мы ее тоже подключили. Пароль можете выслать нам в личные сообщения.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2200,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2742,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-07-24 11:21:46",
+      "text": "Подключила номер мобильного по инструкции",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2199,
+          "name": "REPLY_ID",
+          "value": "2680",
+          "json": null
+        },
+        {
+          "id": 2201,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2743,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-24 11:21:59",
+      "text": "------------------------------------------------------\nАккаунт менеджер Sirida Group [сегодня в 11:21] #chat1/2741\nУважаемые коллеги!\n\nСобрали актуальную ситуацию по почтам, чтобы вместе закрыть оставшиеся вопросы. Ниже — по каждому блоку отдельно.\n\n[b]1. У КОГО ЕЩЕ НЕ ПРИВЯЗАН ТЕЛЕФОН К ПОЧТЕ[/b]\n\nУ следующих сотрудников почта не привязана к номеру телефона (это нужно для двухфакторной защиты и корректной работы с внешними сервисами, включая Битрикс24):\n\n1. Батиева Вера Константиновна — v.batieva@bonumfood.ru\n2. Салло Виктория Александровна — v.sallo@bonumfood.ru\n3. Самойлова Анна Юрьевна — ot@bonumfood.ru\n4. Митрофанов Артем Васильевич — am@bonumfood.ru\n5. Руденко Евгений Викторович — rudenko@bonumfood.ru\n6. Салынский Дмитрий Алексеевич — it@bonumfood.ru\n7. Дзудцова Анжелика Петровна — dzutsova@bonumfood.ru\n8. Моисеева Виктория Борисовна — moiseeva@bonumfood.ru\n9. Жураев Мадаминжон Хонсаидович — zhuraev@bonumfood.ru\n10. Ивкин Кирилл Владимирович — ivkin@bonumfood.ru\n11. Становова Елена — stanovova@bonumfood.ru\n\nПросим каждого из Вас привязать телефон к своей почте. Инструкция по привязке номера прилагается: [URL]https://help.mail.ru/mail/settings/phone-mail/[/URL]\n\nЕсли что то не понятно, пожалуйста пишите нам, мы Вам поможем!\n\n[b]2. У КОГО НЕ ПОДХОДИТ ПАРОЛЬ[/b]\n\nУ Стадникова Александра Витальевича (nachsmeny@bonumfood.ru) текущий пароль от почты не подходит. Просим уточнить и сообщить нам актуальный пароль от почты, что бы мы ее тоже подключили. Пароль можете выслать нам в личные сообщения.\n------------------------------------------------------\n[USER=5][/USER] закрепил [CONTEXT=chat1/2741]сообщение[/CONTEXT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2203,
+          "name": "CLASS",
+          "value": "bx-messenger-content-item-system",
+          "json": null
+        },
+        {
+          "id": 2204,
+          "name": "BETA",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2744,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 11:22:31",
+      "text": "Коллеги, просим каждого отписаться кто подключил номер, мы будем подключать почты.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2205,
+          "name": "REPLY_ID",
+          "value": "2741",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2822,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 11:49:23",
+      "text": "[USER=34]Константин Сорокин[/USER] [USER=32]Кирилл Ивкин[/USER] [USER=31]Мадаминжон Жураев[/USER] [USER=30]Александр Стадников[/USER] [USER=29]Виктория Моисеева[/USER] [USER=28]Анжелика Дзудцова[/USER] [USER=24]Дмитрий Салынский[/USER] [USER=22]Артем Митрофанов[/USER] [USER=19]Анна Самойлова[/USER] [USER=14]Виктория Салло[/USER] сегодня последний день настройки Битрикс!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2284,
+          "name": "DATE_TEXT",
+          "value": "сегодня последний",
+          "json": null
+        },
+        {
+          "id": 2285,
+          "name": "DATE_TS",
+          "value": "1784995200",
+          "json": null
+        },
+        {
+          "id": 2295,
+          "name": "LIKE",
+          "value": "19",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2830,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 11:54:49",
+      "text": "[USER=17]Ирина Завьялова[/USER] [USER=28]Анжелика Дзудцова[/USER] у нас еще вот такой чат есть. Азиза это кто?",
+      "attachments": [
+        {
+          "fileId": 800,
+          "physicalFileId": 1029,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6134.jpg",
+          "storedName": "b7ckxblkoxum274tzq01oc2fae9cmep6.jpg",
+          "subdir": "disk/92a",
+          "path": "files/attachments/disk/92a/b7ckxblkoxum274tzq01oc2fae9cmep6.jpg",
+          "size": 83790,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 2289,
+          "name": "FILE_ID",
+          "value": "800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=17]Ирина Завьялова[/USER] [USER=28]Анжелика Дзудцова[/USER] у нас еще вот такой чат есть. Азиза это кто?\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg\nIMG_6134.jpg (81.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=800&exact=N&fileName=IMG_6134.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2831,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-07-24 11:55:20",
+      "text": "Азиза, бригадир цеха Пиццы",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2833,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 11:55:37",
+      "text": "Значит ее тоже надо в Битрикс",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2836,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 11:59:46",
+      "text": "Нам по Азизе нужна почта, пароль к почте, и что бы почта была тоже подключена к номеру телефона. И обязательно ее заведем",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2841,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-07-24 12:02:25",
+      "text": "Написала в лс. Добрый день.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2299,
+          "name": "REPLY_ID",
+          "value": "2741",
+          "json": null
+        },
+        {
+          "id": 2303,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2851,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-07-24 12:06:28",
+      "text": "Подключила номер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2304,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2862,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 12:23:42",
+      "text": "Анна, почту Вам подключили. Спасибо",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2305,
+          "name": "REPLY_ID",
+          "value": "2851",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2882,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-24 13:01:31",
+      "text": "------------------------------------------------------\nАккаунт менеджер Sirida Group [сегодня, 11:21] #chat1/2741\n1. Батиева Вера Константиновна — v.batieva@bonumfood.ru\n2. Салло Виктория Александровна — v.sallo@bonumfood.ru\n3. Самойлова Анна Юрьевна — ot@bonumfood.ru\n4. Митрофанов Артем Васильевич — am@bonumfood.ru\n5. Руденко Евгений Викторович — rudenko@bonumfood.ru\n6. Салынский Дмитрий Алексеевич — it@bonumfood.ru\n7. Дзудцова Анжелика Петровна — dzutsova@bonumfood.ru\n8. Моисеева Виктория Борисовна — moiseeva@bonumfood.ru\n9. Жураев Мадаминжон Хонсаидович — zhuraev@bonumfood.ru\n10. Ивкин Кирилл Владимирович — ivkin@bonumfood.ru\n11. Становова Елена — stanovova@bonumfood.ru\n------------------------------------------------------\nЗачеркнули тех, по кому почты подключили.  Остальных ожидаем что бы подключили номер.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 3249,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-07-24 17:43:09",
+      "text": "Подключила номер !",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2660,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 3331,
+      "authorId": 29,
+      "author": "Виктория Моисеева",
+      "date": "2026-07-24 18:17:39",
+      "text": "Подключила номера",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2692,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        },
+        {
+          "id": 2705,
+          "name": "LIKE",
+          "value": "28",
+          "json": null
+        },
+        {
+          "id": 3120,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4061,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-27 10:15:22",
+      "text": "Уважаемые коллеги, напоминаем Вам, по кому мы еще ждем подключение мобильного номера к почте. \n\n\n------------------------------------------------------\nАккаунт менеджер Sirida Group [24 июля, 11:21] #chat1/2741\nУ следующих сотрудников почта не привязана к номеру телефона (это нужно для двухфакторной защиты и корректной работы с внешними сервисами, включая Битрикс24):\n\n\n4. Митрофанов Артем Васильевич — am@bonumfood.ru\n5. Руденко Евгений Викторович — rudenko@bonumfood.ru\n6. Салынский Дмитрий Алексеевич — it@bonumfood.ru\n\n9. Жураев Мадаминжон Хонсаидович — zhuraev@bonumfood.ru\n10. Ивкин Кирилл Владимирович — ivkin@bonumfood.ru\n\n\nПросим каждого из Вас привязать телефон к своей почте. Инструкция по привязке номера прилагается: https://help.mail.ru/mail/settings/phone-mail/\n------------------------------------------------------",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3226,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4075,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-27 10:24:06",
+      "text": "Коллеги, если у Вас есть сложности, пожалуйста напишите нам. Сам процесс подключения номера к почте займет у Вас не более 15-ти минут.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4116,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-07-27 10:33:16",
+      "text": "Доброе утро! Подскажите, пожалуйста, как отключить в почтовом ящике получение писем с уведомлением. Уведомления приходят по любому поводу. Боюсь, что пропущу какое-то важное письмо. Спасибо",
+      "attachments": [
+        {
+          "fileId": 1014,
+          "physicalFileId": 1313,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_4409.PNG",
+          "storedName": "8w6tzr1on6m052ivll1cht3s24tucq3d.PNG",
+          "subdir": "disk/2e4",
+          "path": "files/attachments/disk/2e4/8w6tzr1on6m052ivll1cht3s24tucq3d.PNG",
+          "size": 252830,
+          "contentType": "image/png"
+        },
+        {
+          "fileId": 1015,
+          "physicalFileId": 1315,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_4410.PNG",
+          "storedName": "1nuxyfgzpzzmivkzneopkufdp19j4rcl.PNG",
+          "subdir": "disk/4b1",
+          "path": "files/attachments/disk/4b1/1nuxyfgzpzzmivkzneopkufdp19j4rcl.PNG",
+          "size": 189650,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 3217,
+          "name": "FILE_ID",
+          "value": "1014",
+          "json": null
+        },
+        {
+          "id": 3218,
+          "name": "FILE_ID",
+          "value": "1015",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Доброе утро! Подскажите, пожалуйста, как отключить в почтовом ящике получение писем с уведомлением. Уведомления приходят по любому поводу. Боюсь, что пропущу какое-то важное письмо. Спасибо\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG\nIMG_4409.PNG (246.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1014&exact=N&fileName=IMG_4409.PNG\n\nIMG_4410.PNG (185.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1015&exact=N&fileName=IMG_4410.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4144,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-27 10:46:02",
+      "text": "Коллеги, настроить уведомления массово не возможно, только индивидуально каждый сотрудник.\nМы готовим инструкции, в одной из которых будет информация как самостоятельно настраивать уведомления.\nДополнительно отправляем ссылку на статью в которой указано как можно настроить гибко под себя уведомления.\nhttps://helpdesk.bitrix24.ru/open/26929068/\nПосмотрите, пожалуйста.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4146,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-07-27 10:46:26",
+      "text": "Добрый день, вопрос по мне, в списке мое имя не зачеркнуто. В пятницу был решен вопрос с подключением почты. Или что-то я не доделала?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3222,
+          "name": "REPLY_ID",
+          "value": "2882",
+          "json": null
+        },
+        {
+          "id": 3223,
+          "name": "DATE_TEXT",
+          "value": "пятницу",
+          "json": null
+        },
+        {
+          "id": 3224,
+          "name": "DATE_TS",
+          "value": "1785513600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4150,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-27 10:48:41",
+      "text": "прошу прощения, Вас сейчас вычеркнем) Спасибо)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3225,
+          "name": "REPLY_ID",
+          "value": "4146",
+          "json": null
+        },
+        {
+          "id": 3233,
+          "name": "LIKE",
+          "value": "14",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4160,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-27 11:08:13",
+      "text": "[USER=29]Виктория Моисеева[/USER] Ваш пароль от почты нам не подходит. Можете пожалуйста прислать нам в лс актуальный пароль?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3232,
+          "name": "REPLY_ID",
+          "value": "3331",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4165,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-27 11:12:10",
+      "text": "Анжелика, Вашу почту подключили, можете пользоваться.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3234,
+          "name": "REPLY_ID",
+          "value": "3249",
+          "json": null
+        },
+        {
+          "id": 3309,
+          "name": "LIKE",
+          "value": "28",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4215,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-27 12:13:49",
+      "text": "Коллеги, кто еще не прошел опрос, просим пожалуйста отметить авторизацию - https://crm.bonumfood.ru/company/personal/user/5/blog/6/",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4303,
+      "authorId": 22,
+      "author": "Артем Митрофанов",
+      "date": "2026-07-27 13:40:45",
+      "text": "Коллеги ,всем добрый день . Номер телефона к почте привязан.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3275,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4332,
+      "authorId": 22,
+      "author": "Артем Митрофанов",
+      "date": "2026-07-27 14:01:17",
+      "text": "Длинна  помещения в шоколадном цеху от окна до окна 10метров 80 см",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4334,
+      "authorId": 22,
+      "author": "Артем Митрофанов",
+      "date": "2026-07-27 14:01:54",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1051,
+          "physicalFileId": 1357,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_5360.jpg",
+          "storedName": "m6zblujqw6yytjac2u5z5mvlv6tyfh9y.jpg",
+          "subdir": "disk/f93",
+          "path": "files/attachments/disk/f93/m6zblujqw6yytjac2u5z5mvlv6tyfh9y.jpg",
+          "size": 197679,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 3295,
+          "name": "FILE_ID",
+          "value": "1051",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg\nIMG_5360.jpg (193.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1051&exact=N&fileName=IMG_5360.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4336,
+      "authorId": 22,
+      "author": "Артем Митрофанов",
+      "date": "2026-07-27 14:02:49",
+      "text": "Ширина от  стены до шоковой заморозки 5 метров ровно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4337,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-27 14:03:09",
+      "text": "Атрем, не пиши сюда)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4338,
+      "authorId": 22,
+      "author": "Артем Митрофанов",
+      "date": "2026-07-27 14:03:18",
+      "text": "Понял",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3296,
+          "name": "REPLY_ID",
+          "value": "4337",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5080,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-28 15:27:37",
+      "text": "Уважаемые коллеги!\n\nСобрали актуальную ситуацию по почтам, чтобы вместе закрыть оставшиеся вопросы. Ниже — по каждому блоку отдельно.\n\n1. У КОГО ЕЩЕ НЕ ПРИВЯЗАН ТЕЛЕФОН К ПОЧТЕ\n\nУ следующих сотрудников почта не привязана к номеру телефона (это нужно для двухфакторной защиты и корректной работы с внешними сервисами, включая Битрикс24):\n\n1. Руденко Евгений Викторович — rudenko@bonumfood.ru\n2. Салынский Дмитрий Алексеевич — it@bonumfood.ru\n3. Жураев Мадаминжон Хонсаидович — zhuraev@bonumfood.ru\n4. Ивкин Кирилл Владимирович — ivkin@bonumfood.ru\n\nПросим каждого из Вас привязать телефон к своей почте. Инструкция по привязке номера прилагается: https://help.mail.ru/mail/settings/phone-mail/\n\nЕсли что то не понятно, пожалуйста пишите нам, мы Вам поможем!\n\n\n2. У КОГО НЕ ПОДХОДИТ ПАРОЛЬ\n\nУ Стадникова Александра Витальевича/ Сорокина Константина Валерьевича (nachsmeny@bonumfood.ru) и Моисеевой Виктории Борисовны (moiseeva@bonumfood.ru) текущий пароль от почты не подходит. Просим уточнить и сообщить нам актуальный пароль от почты, что бы мы ее тоже подключили. Пароль можете выслать нам в личные сообщения. \nНа почте nachsmeny@bonumfood.ru просим сразу проверить, если не привязан телефон, привязать.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5082,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-28 15:27:54",
+      "text": "------------------------------------------------------\nАккаунт менеджер Sirida Group [сегодня, 15:27] #chat1/5080\n1. Руденко Евгений Викторович — rudenko@bonumfood.ru\n2. Салынский Дмитрий Алексеевич — it@bonumfood.ru\n3. Жураев Мадаминжон Хонсаидович — zhuraev@bonumfood.ru\n4. Ивкин Кирилл Владимирович — ivkin@bonumfood.ru\n------------------------------------------------------\nОчень просим Вас отозваться, пожалуйста",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5099,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-07-28 15:56:45",
+      "text": "по пользователям которым не подходит пароль -  с Салынским Дмитрием до конца дня решим данный вопрос путем генерации новых паролей. \n\n------------------------------------------------------\nАккаунт менеджер Sirida Group [сегодня, 15:27] #chat1/5080\nИвкин Кирилл Владимирович — ivkin@bonumfood.ru\n------------------------------------------------------\nВопрос решаем так как проблема с подвязкой номера телефона (нет возможности)\n\nПо другим пользователям - отпишемся мы или сами пользователи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3789,
+          "name": "REPLY_ID",
+          "value": "5082",
+          "json": null
+        },
+        {
+          "id": 3807,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5247,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-07-28 19:18:49",
+      "text": "Стадников и Сорокин пароль вышлю Вам в почте.\nРуденко, Жураев номера привязали, Ивкин по тех.причнам невозможно этого сделать \nОстался Салынский и Моисеева. Как будет результат- сообщу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3867,
+          "name": "REPLY_ID",
+          "value": "5080",
+          "json": null
+        },
+        {
+          "id": 3868,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        },
+        {
+          "id": 3957,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5383,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-29 09:01:43",
+      "text": "Доброе утро, спасибо",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3958,
+          "name": "REPLY_ID",
+          "value": "5247",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5405,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-29 09:30:04",
+      "text": "[USER=10]Анастасия Ананьина[/USER] \n\nРуденко и Жураев сменили пароль от почты, просим дать актуальный. Без него почты не подключим, к сожалению. \n\n\nМоисеева и Стадников - подключены. К почте Стадникова дали доступ и Сорокину, так как у них одна почта на двоих. \n\n\nИтого, 3 человека у нас осталось (За исключением Ивкина)\nРуденко rudenko@bonumfood.ru - телефон привязал, но сменил пароль, ждем актуальный\nСалынский it@bonumfood.ru - не привязан телефон\nЖураев zhuraev@bonumfood.ru - телефон привязал, но сменил пароль, ждем актуальный",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5408,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-07-29 09:31:29",
+      "text": "Доброе утро\nСейчас направлю актуальный пароль от 2 аккаунтов",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5411,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-29 09:32:44",
+      "text": "спасибо)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5412,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-29 09:32:51",
+      "text": "Можете прям в лс сюда мне написать, спасибо",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3972,
+          "name": "LIKE",
+          "value": "10",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5444,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-07-29 10:14:44",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1380,
+          "physicalFileId": 1748,
+          "referenceType": "DISK_OBJECT",
+          "name": "23c1da46d59cd6b96a85bda1b3d2b7f8.jpg",
+          "storedName": "gneorlj1v0vz0ciwxofwh347edqjejs8.jpg",
+          "subdir": "disk/415",
+          "path": "files/attachments/disk/415/gneorlj1v0vz0ciwxofwh347edqjejs8.jpg",
+          "size": 266197,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 3992,
+          "name": "FILE_ID",
+          "value": "1380",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg\n23c1da46d59cd6b96a85bda1b3d2b7f8.jpg (259.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1380&exact=N&fileName=23c1da46d59cd6b96a85bda1b3d2b7f8.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5447,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-07-29 10:14:56",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1381,
+          "physicalFileId": 1750,
+          "referenceType": "DISK_OBJECT",
+          "name": "d68dd8861c339bd831404e50d74b5b44.jpg",
+          "storedName": "rxum8k0v94436zad33xfppmomoljcrvy.jpg",
+          "subdir": "disk/5da",
+          "path": "files/attachments/disk/5da/rxum8k0v94436zad33xfppmomoljcrvy.jpg",
+          "size": 240806,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 3993,
+          "name": "FILE_ID",
+          "value": "1381",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "d68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg\nd68dd8861c339bd831404e50d74b5b44.jpg (235.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1381&exact=N&fileName=d68dd8861c339bd831404e50d74b5b44.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5449,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-07-29 10:15:27",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1382,
+          "physicalFileId": 1752,
+          "referenceType": "DISK_OBJECT",
+          "name": "6c137bc41ca7e0b978859dbfb6681ae6.jpg",
+          "storedName": "hllpcszqds6obmjgfcaotorc6l2oa1h9.jpg",
+          "subdir": "disk/746",
+          "path": "files/attachments/disk/746/hllpcszqds6obmjgfcaotorc6l2oa1h9.jpg",
+          "size": 191031,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 3994,
+          "name": "FILE_ID",
+          "value": "1382",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg\n6c137bc41ca7e0b978859dbfb6681ae6.jpg (186.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1382&exact=N&fileName=6c137bc41ca7e0b978859dbfb6681ae6.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5494,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-07-29 11:14:00",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1388,
+          "physicalFileId": 1757,
+          "referenceType": "DISK_OBJECT",
+          "name": "80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4",
+          "storedName": "ohq1x75x4ytk0xydzr6wlpm6p3t63x2b.mp4",
+          "subdir": "disk/3d0",
+          "path": "files/attachments/disk/3d0/ohq1x75x4ytk0xydzr6wlpm6p3t63x2b.mp4",
+          "size": 4323060,
+          "contentType": "video/mp4"
+        }
+      ],
+      "params": [
+        {
+          "id": 4032,
+          "name": "FILE_ID",
+          "value": "1388",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4\n80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4 (4.12 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1388&exact=N&fileName=80700562200__3D089112-CC56-4668-8828-7BB38F9F9741.mp4",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5495,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-07-29 11:15:11",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1389,
+          "physicalFileId": 1759,
+          "referenceType": "DISK_OBJECT",
+          "name": "80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4",
+          "storedName": "ot4t9xxvr57m9tlovsynu9d817a7lo0j.mp4",
+          "subdir": "disk/cf8",
+          "path": "files/attachments/disk/cf8/ot4t9xxvr57m9tlovsynu9d817a7lo0j.mp4",
+          "size": 7079663,
+          "contentType": "video/mp4"
+        }
+      ],
+      "params": [
+        {
+          "id": 4033,
+          "name": "FILE_ID",
+          "value": "1389",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4\n80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4 (6.75 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1389&exact=N&fileName=80700566835__E8F7314C-E6EC-4A83-AC4D-DC6594CF3397.mp4",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5502,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-29 11:16:53",
+      "text": "Анжела пиши в производство",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5510,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-07-29 11:27:48",
+      "text": ":f09f9988:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4039,
+          "name": "LARGE_FONT",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5562,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-29 12:40:47",
+      "text": "Коллеги, Сотрудникам Руденко и Жураев почту подключили!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6383,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-30 14:56:17",
+      "text": "Коллеги, добрый день!\nУточните, пожалуйста, портал Битрикс корректно работает, открываются страницы, мессенджер?\nНе возникает каких-либо ошибок?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6387,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-07-30 14:57:41",
+      "text": "Не всегда документы открываются и иногда как будто сервер теряется и страница не загружается. Буквально минут 20 назад так было",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6392,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-30 14:59:52",
+      "text": "Екатерина, спасибо!\nМы имеете ввиду документы онлайн, верно?\nТакое поведение может наблюдаться, обычно помогает перезагрузка документа.\n\nКак мы понимаем сам портал с утра работает без нареканий?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4650,
+          "name": "REPLY_ID",
+          "value": "6387",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7416,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-31 13:04:45",
+      "text": "Внимание! Сегодня с 14 до 15 будут перебои с интернет. Этот связано с переключением канала на другое юр.лицо.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 5730,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 5731,
+          "name": "DATE_TS",
+          "value": "1785513600",
+          "json": null
+        },
+        {
+          "id": 5769,
+          "name": "LIKE",
+          "value": "16",
+          "json": null
+        },
+        {
+          "id": 5789,
+          "name": "LIKE",
+          "value": "13",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7735,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-31 18:06:56",
+      "text": "Уважаемые коллеги, разместили очень важный пост о том, как обращаться к нам в поддержку - https://crm.bonumfood.ru/company/personal/user/5/blog/12/\n\nПросим пожалуйста ознакомиться.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12576,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-08-11 11:06:30",
+      "text": "Уважаемые коллеги, добрый день всем. Скажите пожалуйста, требуется ли кому то помощь в Битриксе? Может быть есть у кого вопросы, в которых мы можем помочь Вам. \n\nВы пожалуйста пишите нам, мы готовы помочь. \n\nПодробная информация как найти наш чат поддержки тут - https://crm.bonumfood.ru/company/personal/user/5/blog/12/",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9377,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12592,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-11 11:11:02",
+      "text": "Доброе утро! Я уже как-то писала, что не нужна помощь в настройках почты. Мне предложили воспользоваться мануалом и настроить самостоятельно, но я не справилась. Могу я свой вопрос вновь адресовать технической службе?:f09f998f:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12602,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-11 11:13:26",
+      "text": "Хочу сказать что и у меня не получается посмотреть почту из битрикса: приходят уведомления, но попытка открыть письмо приводит раз за разом выход на стартовую страницу битрикса с предложением войти",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12604,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-08-11 11:14:44",
+      "text": "Коллеги, мы с удовольствием поможем Вам с настройками почты.\nДля того чтобы обратиться в чат технической поддержки в строке поиска в месседжере найдите пользователя (показали на скрине) и напишите что именно не получается, наши интеграторы помогут с решением вопроса.",
+      "attachments": [
+        {
+          "fileId": 2750,
+          "physicalFileId": 3719,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "4jz6vbrrzkb2l4bj72k87ia9bbgqb784.png",
+          "subdir": "disk/808",
+          "path": "files/attachments/disk/808/4jz6vbrrzkb2l4bj72k87ia9bbgqb784.png",
+          "size": 25816,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 9411,
+          "name": "FILE_ID",
+          "value": "2750",
+          "json": null
+        },
+        {
+          "id": 9413,
+          "name": "LIKE",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Коллеги, мы с удовольствием поможем Вам с настройками почты.\nДля того чтобы обратиться в чат технической поддержки в строке поиска в месседжере найдите пользователя (показали на скрине) и напишите что именно не получается, наши интеграторы помогут с решением вопроса.\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png\nimage.png (25.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2750&exact=N&fileName=image.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12605,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-11 11:15:02",
+      "text": "У меня почтовый ящик просто забит уведомлениями о любом «чихе» любого человека по любому поводу. Я боюсь среди этих уведомлений пропустить что-то важное :f09faba3:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9412,
+          "name": "REPLY_ID",
+          "value": "12592",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12653,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-08-11 12:10:45",
+      "text": "Это надо зайти в настройки и отключить...я все сделала и живу спокойно  :f09f9889:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9470,
+          "name": "REPLY_ID",
+          "value": "12605",
+          "json": null
+        },
+        {
+          "id": 9888,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12662,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-08-11 12:19:53",
+      "text": "[USER=33]Елена Становова[/USER] \nЕлена, отвечали на Ваш этот вопрос выше.\nПытались отключить уведомления в настройках?\nЕсли нет, напишите, пожалуйста в чат поддержки, интгератор поможет.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9479,
+          "name": "REPLY_ID",
+          "value": "4144",
+          "json": null
+        },
+        {
+          "id": 9480,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13084,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-08-12 10:34:52",
+      "text": "Елена, прошу Вас пожалуйста продублировать вопрос в чат поддержки. Получится у Вас?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9886,
+          "name": "REPLY_ID",
+          "value": "12592",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13085,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-08-12 10:35:08",
+      "text": "Вера, Вас тоже очень прошу пожалуйста продублировать вопрос в чат поддержки. Получится у Вас?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9887,
+          "name": "REPLY_ID",
+          "value": "12602",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13086,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-08-12 10:35:26",
+      "text": "очень просим Вас написать в чат, мы возьмем в работу задачу.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13132,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-12 11:23:33",
+      "text": "Доброе утро! Я сначала по мануалу не поняла, а потом как поняла вчера и все сама сделала. Даже сама себя за это зауважала чуточку больше ☺️",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9913,
+          "name": "REPLY_ID",
+          "value": "13084",
+          "json": null
+        },
+        {
+          "id": 9914,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 9915,
+          "name": "DATE_TS",
+          "value": "1786464000",
+          "json": null
+        },
+        {
+          "id": 9916,
+          "name": "LIKE",
+          "value": "5",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28986,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-16 19:56:09",
+      "text": "[USER=12][/USER] отправил приглашение [USER=90][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30533,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-09-19 18:48:08",
+      "text": "Добрый вечер! У меня сегодня на мобильном телефоне приложение Битрикс работает очень плохо - висит, грузится. Подскажите, источник проблемы где-то у меня или это какие-то сложности в целом?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25139,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 25140,
+          "name": "DATE_TS",
+          "value": "1789833600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30537,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-19 19:48:46",
+      "text": "У всех не работал утром",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39141,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-10-14 14:34:01",
+      "text": "Коллеги, добрый день!\n\nНапоминаем, что техническую поддержку вашего портала Битрикс24 оказывает компания Sirida Group. \n\nМы всегда на связи и готовы помочь. Если что-то не работает, нужна настройка, появился вопрос по функционалу или есть идея, как упростить работу на портале, просто напишите нам.\n\nКак с нами связаться:\n\n1. В поиске чатов введите «Sirida Group». В результатах появится наш чат «SiridaGroup: Техническая Поддержка» (скриншот 1).\n\n2. Откройте чат и напишите свой вопрос в поле ввода внизу (скриншот 2). Все обращения из этого чата сразу попадают к нам на портал, и наши специалисты поддержки берут их в работу.\n\nЧем подробнее вы опишете ситуацию (что делали, что ожидали, что получилось, по возможности со скриншотом), тем быстрее мы сможем помочь.\n\nБудем рады вашим обращениям!\n\nКоманда Sirida Group",
+      "attachments": [
+        {
+          "fileId": 10133,
+          "physicalFileId": 14432,
+          "referenceType": "DISK_OBJECT",
+          "name": "screenshot_1_search.png",
+          "storedName": "8qqur48011escvdthcrlk5fp96hf9kf2.png",
+          "subdir": "disk/96e",
+          "path": "files/attachments/disk/96e/8qqur48011escvdthcrlk5fp96hf9kf2.png",
+          "size": 158228,
+          "contentType": "image/png"
+        },
+        {
+          "fileId": 10134,
+          "physicalFileId": 14433,
+          "referenceType": "DISK_OBJECT",
+          "name": "screenshot_2_chat.png",
+          "storedName": "grfarveyglnrenczuq18joazt9es7awk.png",
+          "subdir": "disk/7a1",
+          "path": "files/attachments/disk/7a1/grfarveyglnrenczuq18joazt9es7awk.png",
+          "size": 324654,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 31468,
+          "name": "FILE_ID",
+          "value": "10133",
+          "json": null
+        },
+        {
+          "id": 31469,
+          "name": "FILE_ID",
+          "value": "10134",
+          "json": null
+        },
+        {
+          "id": 31470,
+          "name": "LIKE",
+          "value": "16",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Коллеги, добрый день!\n\nНапоминаем, что техническую поддержку вашего портала Битрикс24 оказывает компания Sirida Group. \n\nМы всегда на связи и готовы помочь. Если что-то не работает, нужна настройка, появился вопрос по функционалу или есть идея, как упростить работу на портале, просто напишите нам.\n\nКак с нами связаться:\n\n1. В поиске чатов введите «Sirida Group». В результатах появится наш чат «SiridaGroup: Техническая Поддержка» (скриншот 1).\n\n2. Откройте чат и напишите свой вопрос в поле ввода внизу (скриншот 2). Все обращения из этого чата сразу попадают к нам на портал, и наши специалисты поддержки берут их в работу.\n\nЧем подробнее вы опишете ситуацию (что делали, что ожидали, что получилось, по возможности со скриншотом), тем быстрее мы сможем помочь.\n\nБудем рады вашим обращениям!\n\nКоманда Sirida Group\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png\nscreenshot_1_search.png (154.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10133&exact=N&fileName=screenshot_1_search.png\n\nscreenshot_2_chat.png (317.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10134&exact=N&fileName=screenshot_2_chat.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39263,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-10-14 17:18:10",
+      "text": "Здравствуйте!\nСделали калабу с внешним подрядчиком. Ссылку на почту внешний подрядчик не получил.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31583,
+          "name": "REPLY_ID",
+          "value": "39141",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39406,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-10-15 09:56:08",
+      "text": "------------------------------------------------------\nДмитрий Глобенко [вчера, 17:18] #chat1/39263\nЗдравствуйте!\nСделали калабу с внешним подрядчиком. Ссылку на почту внешний подрядчик не получил.\n------------------------------------------------------\nДмитрий, добрый день. Напишем Вам в чат поддержки с уточняющими вопросами, что бы тут не спамить в общем чате.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 42270,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-21 14:42:56",
+      "text": "[USER=4][/USER] отправил приглашение [USER=97][/USER].",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49287,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-09 09:05:33",
+      "text": "Добрый день , не могу подключиться к общему звонку, выдает ошибку..",
+      "attachments": [
+        {
+          "fileId": 13543,
+          "physicalFileId": 19460,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8851.PNG",
+          "storedName": "pem3y31gl4tc37c3nv81bb5mzkw66er5.PNG",
+          "subdir": "disk/79a",
+          "path": "files/attachments/disk/79a/pem3y31gl4tc37c3nv81bb5mzkw66er5.PNG",
+          "size": 316358,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 39103,
+          "name": "FILE_ID",
+          "value": "13543",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Добрый день , не могу подключиться к общему звонку, выдает ошибку..\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG\nIMG_8851.PNG (308.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13543&exact=N&fileName=IMG_8851.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50700,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-11 16:22:24",
+      "text": "Добрый день всем!\nОба мастера производства и Снежана (этикетки) пишут  в Б24 от лица Александра Стадникова.\nКак можно организовать учётки для Снежанны и Сергея мастера? Вроде этот вопрос уже поднимали, и по разбивке электронных адресов e-mail тоже…напоминаю\n[USER=12]Александр Цаголов[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40148,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50709,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-11 16:37:43",
+      "text": "Водитель Швеков тоже никак не подключится.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50711,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-11 16:38:18",
+      "text": "и как удалить уволенных сотрудников ?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50712,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-11 16:38:58",
+      "text": "Напишите каких сотрудников надо удалить",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50714,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-11 16:40:03",
+      "text": "Урмонов Хумоюн с транспортного чата",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50722,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-11 16:57:56",
+      "text": "Они просят оставить им одну общую учетку. Нужно просто переименовать её в Мастер Смены",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40172,
+          "name": "REPLY_ID",
+          "value": "50700",
+          "json": null
+        },
+        {
+          "id": 40196,
+          "name": "LIKE",
+          "value": "16",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

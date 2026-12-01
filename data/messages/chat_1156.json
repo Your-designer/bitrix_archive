@@ -1,0 +1,1269 @@
+{
+  "messages": [
+    {
+      "id": 43079,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-22 19:40:13",
+      "text": "[USER=17][/USER] создала чат",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34453,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43080,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-22 19:40:13",
+      "text": "Групповой чат. Общайтесь, делитесь файлами, комментируйте сообщения коллег и ставьте лайки",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34454,
+          "name": "COMPONENT_ID",
+          "value": "ChatCreationMessage",
+          "json": null
+        },
+        {
+          "id": 34455,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43081,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-22 19:40:13",
+      "text": "[USER=17][/USER] пригласила в чат [USER=25][/USER], [USER=16][/USER], [USER=33][/USER], [USER=11][/USER], [USER=18][/USER], [USER=21][/USER], [USER=13][/USER], [USER=14][/USER], [USER=15][/USER], [USER=19][/USER], [USER=23][/USER], [USER=28][/USER], [USER=90][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34456,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 34457,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43082,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-22 19:40:38",
+      "text": "Коллеги, всем доброго вечера.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43083,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-22 19:42:19",
+      "text": "В октябре у нас др у Александра и Фиалы.\nКто хочет присоединиться к поздравлениям прошу скидывать на карту Ирина\n\n+7 (965) 6166427 на Т-банк",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43084,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-22 19:43:17",
+      "text": "В личном сообщении написать за кого перевод",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43086,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-22 20:01:10",
+      "text": "✅",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34458,
+          "name": "REPLY_ID",
+          "value": "43083",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43102,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-10-22 21:00:22",
+      "text": "✅",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43607,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-24 08:49:53",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34885,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":13,\"PACK_ID\":2,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43636,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-24 11:03:22",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34900,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":2,\"PACK_ID\":1,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44160,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-26 15:25:31",
+      "text": "[USER=23]Евгений Руденко[/USER] [USER=19]Анна Самойлова[/USER] [USER=14]Виктория Салло[/USER] [USER=13]Вера Батиева[/USER] [USER=25]Екатерина Яковлева[/USER], будете присоединяться к поздравлению Александра? Поздравлять будем завтра.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35326,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 35327,
+          "name": "DATE_TS",
+          "value": "1793116800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44164,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-26 15:27:52",
+      "text": "Да-да. Конечно :f09f998c::f09f8fbb:\nВыпало из головы \nСпасибо, что напомнила",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35335,
+          "name": "LIKE",
+          "value": "17",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44172,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-26 16:00:32",
+      "text": "Товарищи, может календарь какой-то прикрепим, кто-то да вспомнит",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44181,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-26 16:18:50",
+      "text": "Я бы наличными присоединилась - ты ж будешь снимать? я доложу в конверт",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35345,
+          "name": "REPLY_ID",
+          "value": "44164",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44182,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-26 16:19:31",
+      "text": "К Ире, конечно вопрос, не к Катерине))))",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35346,
+          "name": "REPLY_ID",
+          "value": "44181",
+          "json": null
+        },
+        {
+          "id": 35347,
+          "name": "LIKE",
+          "value": "25",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44184,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-26 16:20:00",
+      "text": "Ок, забегу к тебе)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35348,
+          "name": "REPLY_ID",
+          "value": "44181",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44185,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-26 16:20:14",
+      "text": "спасибо! :f09f9898:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44186,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-26 16:20:19",
+      "text": "Ира теперь и за HR трудится)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44438,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-10-27 11:27:48",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35509,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":13,\"PACK_ID\":2,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44564,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-27 14:34:09",
+      "text": "через 15 минут поздравляем",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46923,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-11-03 07:46:06",
+      "text": "Всем доброго утра. Сегодня поздравляем с прошедшим др Фиалу. Задержались с поздравлением, так как вчера часть коллектива была в разъездах. [USER=25]Екатерина Яковлева[/USER] [USER=13]Вера Батиева[/USER] [USER=23]Евгений Руденко[/USER] [USER=19]Анна Самойлова[/USER] будете присоединяться к поздравлению?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37165,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 37166,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 37167,
+          "name": "DATE_TS",
+          "value": "1793721600",
+          "json": null
+        },
+        {
+          "id": 37168,
+          "name": "DATE_TS",
+          "value": "1793635200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46925,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-03 07:48:16",
+      "text": "А я отправляла за двоих же)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37171,
+          "name": "REPLY_ID",
+          "value": "46923",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46926,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-03 07:48:16",
+      "text": "[USER=17][/USER] пригласила в чат [USER=12][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37172,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 37173,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46928,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-11-03 07:48:57",
+      "text": "Да:f09faba3:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47137,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-11-03 12:48:53",
+      "text": "Через 10 минут поздравляем фиалу в офисе",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37334,
+          "name": "LIKE",
+          "value": "28",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53794,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-19 10:01:32",
+      "text": "[USER=12][/USER] исключил [USER=17][/USER] из чата",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42289,
+          "name": "CODE",
+          "value": "CHAT_LEAVE",
+          "json": null
+        },
+        {
+          "id": 42290,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53796,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-19 10:03:05",
+      "text": "[USER=12][/USER] пригласил в чат [USER=20][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42291,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 42292,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53797,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-19 10:03:31",
+      "text": "[USER=12][/USER] пригласил в чат [USER=29][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42293,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 42294,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53801,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-19 10:07:56",
+      "text": "Коллеги!  :f09f9690:\nВ воскресенье др у Иры!\nОткрываю сбор средств на подарок.\nЖелающие поучаствовать - скидывайте мне на карту +79253290203 (ТОЛЬКО СБЕР!)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42297,
+          "name": "DATE_TEXT",
+          "value": "воскресенье",
+          "json": null
+        },
+        {
+          "id": 42298,
+          "name": "DATE_TS",
+          "value": "1795363200",
+          "json": null
+        },
+        {
+          "id": 42303,
+          "name": "LIKE",
+          "value": "25",
+          "json": null
+        },
+        {
+          "id": 42360,
+          "name": "LIKE",
+          "value": "28",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54335,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-20 13:15:05",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42674,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":13,\"PACK_ID\":2,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54337,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-20 13:16:39",
+      "text": "Интересно кто Ира по гороскопу, у нее уникальная дата :f09f9385:  когда в один день переход знака из скорпиона в стрельца.\nДо обеда один человек, после обеда другой.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54338,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-20 13:17:02",
+      "text": "2в1)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42676,
+          "name": "REPLY_ID",
+          "value": "54337",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54339,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-20 13:17:25",
+      "text": "Поэтому работает в режиме многозадачности :f09f92aa::f09f8fbc:))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54340,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-20 13:17:45",
+      "text": "А мы в понедельник поздравляем?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42677,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 42678,
+          "name": "DATE_TS",
+          "value": "1795449600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54355,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-20 13:25:18",
+      "text": "Синергия. Думаю, все лучшее от каждого знака)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42686,
+          "name": "REPLY_ID",
+          "value": "54337",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54466,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-11-20 15:03:53",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42781,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":13,\"PACK_ID\":2,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54469,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-20 15:05:16",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42782,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":13,\"PACK_ID\":2,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55045,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-22 16:50:53",
+      "text": "Привет, коллеги, \nсегодня заканчивается сбор средств на др Иры. Завтра - поздравляем. Можно букет+конверт. Но! \nВ последнее время Ира несколько раз мечтательно в офисе произносила слово \"Спа\". Что если вместо конверта с руб - подарочный сертификат на Спа в хороший салон рядом с её домом? Нет возражений?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43233,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 43234,
+          "name": "DATE_TEXT",
+          "value": "Завтра",
+          "json": null
+        },
+        {
+          "id": 43235,
+          "name": "DATE_TS",
+          "value": "1795363200",
+          "json": null
+        },
+        {
+          "id": 43236,
+          "name": "DATE_TS",
+          "value": "1795449600",
+          "json": null
+        },
+        {
+          "id": 43237,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        },
+        {
+          "id": 43239,
+          "name": "LIKE",
+          "value": "25",
+          "json": null
+        },
+        {
+          "id": 43275,
+          "name": "LIKE",
+          "value": "15",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55047,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-22 16:52:29",
+      "text": "Добрый день! Я-за!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43238,
+          "name": "REPLY_ID",
+          "value": "55045",
+          "json": null
+        },
+        {
+          "id": 43243,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55048,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-22 16:54:09",
+      "text": "Я тоже поддерживаю) просто деньги уйдут на семью, а сертификат на себя :f09fa497:\nТем более если очень хочет",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43240,
+          "name": "REPLY_ID",
+          "value": "55045",
+          "json": null
+        },
+        {
+          "id": 43242,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55074,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-22 18:16:46",
+      "text": "✅",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55373,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-11-23 13:16:31",
+      "text": "Во сколько хотите поздравить нашу девочку :f09fa5b0:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

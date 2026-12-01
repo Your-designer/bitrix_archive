@@ -1,0 +1,11 @@
+{
+  "employees": [
+    {
+      "id": 13,
+      "name": "Вера Батиева",
+      "position": "Финансовый директор",
+      "avatar": "files/attachments/main/7c3/56g4t4x6xowvw07ddmp0gny01jhqbgkp/avatar.png",
+      "chatsUrl": "data/employees/13/chats.json"
+    }
+  ]
+}

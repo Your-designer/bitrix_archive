@@ -1,0 +1,312 @@
+{
+  "messages": [
+    {
+      "id": 56611,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:08:15",
+      "text": "[USER=12]Александр Цаголов[/USER] создал [URL=/company/personal/user/12/tasks/task/view/469/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44428,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56621,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:12:10",
+      "text": "[USER=12]Александр Цаголов[/USER] добавил файл",
+      "attachments": [
+        {
+          "fileId": 15660,
+          "physicalFileId": 22633,
+          "referenceType": "DISK_OBJECT",
+          "name": "форма мой функционал.xlsx",
+          "storedName": "qndvfir6ut4kb5umydn5v49mp1stme17.xlsx",
+          "subdir": "disk/a74",
+          "path": "files/attachments/disk/a74/qndvfir6ut4kb5umydn5v49mp1stme17.xlsx",
+          "size": 11205,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 44435,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 44436,
+          "name": "FILE_ID",
+          "value": "15660",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=12]Александр Цаголов[/USER] добавил файл\nформа мой функционал.xlsx (10.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15660&exact=N&fileName=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%20%D0%BC%D0%BE%D0%B9%20%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB.xlsx\nформа мой функционал.xlsx (10.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15660&exact=N&fileName=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%20%D0%BC%D0%BE%D0%B9%20%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB.xlsx\nформа мой функционал.xlsx (10.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15660&exact=N&fileName=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%20%D0%BC%D0%BE%D0%B9%20%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56622,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:12:14",
+      "text": "[USER=12]Александр Цаголов[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44437,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56625,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:13:07",
+      "text": "[USER=12]Александр Цаголов[/USER] изменил крайний срок задачи на [TIMESTAMP=1796140800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1796140800 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44438,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56626,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:13:08",
+      "text": "[USER=12]Александр Цаголов[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44439,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56627,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:13:12",
+      "text": "[USER=12]Александр Цаголов[/USER] вернул выполненную задачу в работу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44440,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56633,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:14:31",
+      "text": "[USER=12]Александр Цаголов[/USER] изменил исполнителя с [USER=12]Александр Цаголов[/USER] на [USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44453,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56637,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:15:43",
+      "text": "[USER=12]Александр Цаголов[/USER] изменил исполнителя с [USER=20]Дмитрий Глобенко[/USER] на [USER=12]Александр Цаголов[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44456,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56638,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:16:23",
+      "text": "[USER=12]Александр Цаголов[/USER] добавил соисполнителя(ей) [USER=20]Дмитрий Глобенко[/USER], [USER=11]Сергей Максимов[/USER], [USER=13]Вера Батиева[/USER], [USER=14]Виктория Салло[/USER], [USER=15]Инна Касьянчук[/USER], [USER=16]Ольга Панина[/USER], [USER=17]Ирина Завьялова[/USER], [USER=18]Елена Брослав[/USER], [USER=21]Артур Хачиров[/USER], [USER=25]Екатерина Яковлева[/USER], [USER=28]Анжелика Дзудцова[/USER], [USER=33]Елена Становова[/USER], [USER=90]Валентин Нечаев[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44457,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56649,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 16:16:44",
+      "text": "[USER=12]Александр Цаголов[/USER] продолжил выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44478,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

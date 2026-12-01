@@ -1,0 +1,91 @@
+{
+  "messages": [
+    {
+      "id": 11041,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-06 14:50:37",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/company/personal/user/10/tasks/task/view/152/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 7942,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13449,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-12 19:00:48",
+      "text": "[USER=19]Анна Самойлова[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1786636800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786636800 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10187,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13965,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:18:19",
+      "text": "[USER=10]Анастасия Ананьина[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10690,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

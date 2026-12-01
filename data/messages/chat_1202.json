@@ -1,0 +1,275 @@
+{
+  "messages": [
+    {
+      "id": 47815,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-05 11:03:22",
+      "text": "[USER=19]Анна Самойлова[/USER] создал [URL=/workgroups/group/21/tasks/task/view/440/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37877,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48438,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-06 11:02:14",
+      "text": "[USER=21]Артур Хачиров[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1794038520 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1794038520 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 38452,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48757,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-06 16:22:38",
+      "text": "Артур пришлите табель за октябрь",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49031,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-07 11:02:04",
+      "text": "[USER=21]Артур Хачиров[/USER], задача просрочена [TIMESTAMP=1794038520 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1794038520 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 38891,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49140,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-07 17:20:36",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 13477,
+          "physicalFileId": 19345,
+          "referenceType": "DISK_OBJECT",
+          "name": "Копия KPI Водителя-экспедитора  октябрь.xlsx",
+          "storedName": "7hq5ittz9764w03hzgrczzxx8d2oqpcu.xlsx",
+          "subdir": "disk/a2e",
+          "path": "files/attachments/disk/a2e/7hq5ittz9764w03hzgrczzxx8d2oqpcu.xlsx",
+          "size": 29417,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 39007,
+          "name": "FILE_ID",
+          "value": "13477",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Копия KPI Водителя-экспедитора  октябрь.xlsx (28.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13477&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20KPI%20%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B0%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C.xlsx\nКопия KPI Водителя-экспедитора  октябрь.xlsx (28.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13477&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20KPI%20%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B0%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C.xlsx\nКопия KPI Водителя-экспедитора  октябрь.xlsx (28.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13477&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20KPI%20%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B0%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C.xlsx\nКопия KPI Водителя-экспедитора  октябрь.xlsx (28.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13477&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20KPI%20%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B0%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C.xlsx\nКопия KPI Водителя-экспедитора  октябрь.xlsx (28.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13477&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20KPI%20%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B0%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49141,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-07 17:21:00",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 13478,
+          "physicalFileId": 19346,
+          "referenceType": "DISK_OBJECT",
+          "name": "Копия Табель УРВ  октябрь   01 -31 .  26  водители.xlsx",
+          "storedName": "cnnn99hum9vjmeb0zlwo2e3prkem5296.xlsx",
+          "subdir": "disk/75e",
+          "path": "files/attachments/disk/75e/cnnn99hum9vjmeb0zlwo2e3prkem5296.xlsx",
+          "size": 52744,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 39008,
+          "name": "FILE_ID",
+          "value": "13478",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Копия Табель УРВ  октябрь   01 -31 .  26  водители.xlsx (51.51 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13478&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%20%20%2001%20-31%20.%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx\nКопия Табель УРВ  октябрь   01 -31 .  26  водители.xlsx (51.51 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13478&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%20%20%2001%20-31%20.%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx\nКопия Табель УРВ  октябрь   01 -31 .  26  водители.xlsx (51.51 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13478&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%20%20%2001%20-31%20.%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx\nКопия Табель УРВ  октябрь   01 -31 .  26  водители.xlsx (51.51 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13478&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%20%20%2001%20-31%20.%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx\nКопия Табель УРВ  октябрь   01 -31 .  26  водители.xlsx (51.51 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13478&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%20%20%2001%20-31%20.%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49142,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-07 17:22:12",
+      "text": "табель и KPI Транспортный отдел",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49148,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-07 17:55:40",
+      "text": "[USER=28]Анжелика Дзудцова[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39013,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49149,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-07 17:55:41",
+      "text": "[USER=28]Анжелика Дзудцова[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39014,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

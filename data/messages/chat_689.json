@@ -1,0 +1,33 @@
+{
+  "messages": [
+    {
+      "id": 7809,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-31 20:04:49",
+      "text": "[b]Мои заметки[/b]\nСохраняйте здесь важные сообщения, файлы и ссылки",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6000,
+          "name": "COMPONENT_ID",
+          "value": "OwnChatCreationMessage",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

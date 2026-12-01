@@ -1,0 +1,173 @@
+{
+  "messages": [
+    {
+      "id": 21455,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 12:40:44",
+      "text": "[USER=12]Александр Цаголов[/USER] создал [URL=/company/personal/user/12/tasks/task/view/307/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17139,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21457,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 12:41:16",
+      "text": "[USER=12]Александр Цаголов[/USER] добавил соисполнителя(ей) [USER=18]Елена Брослав[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17142,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21754,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 19:00:09",
+      "text": "[USER=13]Вера Батиева[/USER], задача просрочена [TIMESTAMP=1787932800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787932800 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17400,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22055,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-08-31 09:23:09",
+      "text": "[USER=13]Вера Батиева[/USER] жду вводные по банку сегодня",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17722,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 17723,
+          "name": "DATE_TS",
+          "value": "1788192000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22230,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-08-31 14:40:23",
+      "text": "Прошитые , со штампом документы в Да.\nДальше они сами подписывают и отправляют в банк.\nИнна(прошу добавить в подзадачу) бдит в почте за процессом.",
+      "attachments": [
+        {
+          "fileId": 5440,
+          "physicalFileId": 7363,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_20260831_122700_954.jpg",
+          "storedName": "5sxgr6gq4vsvu1f7o2gd89zneodb9owz.jpg",
+          "subdir": "disk/1ac",
+          "path": "files/attachments/disk/1ac/5sxgr6gq4vsvu1f7o2gd89zneodb9owz.jpg",
+          "size": 151017,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 17943,
+          "name": "FILE_ID",
+          "value": "5440",
+          "json": null
+        },
+        {
+          "id": 18009,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Прошитые , со штампом документы в Да.\nДальше они сами подписывают и отправляют в банк.\nИнна(прошу добавить в подзадачу) бдит в почте за процессом.\nIMG_20260831_122700_954.jpg (147.48 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5440&exact=N&fileName=IMG_20260831_122700_954.jpg\nIMG_20260831_122700_954.jpg (147.48 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5440&exact=N&fileName=IMG_20260831_122700_954.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "messages": [
+    {
+      "id": 37035,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-07 16:37:29",
+      "text": "[USER=12]Александр Цаголов[/USER] создал [URL=/company/personal/user/12/tasks/task/view/402/]Аудио Задачу AI[/URL] при помощи BitrixGPT",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29968,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37036,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-07 16:37:30",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9545,
+          "physicalFileId": 13469,
+          "referenceType": "DISK_OBJECT",
+          "name": "mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a",
+          "storedName": "ccp06beunk3zpyr0su8ytbhlfz6b4p1v.m4a",
+          "subdir": "disk/808",
+          "path": "files/attachments/disk/808/ccp06beunk3zpyr0su8ytbhlfz6b4p1v.m4a",
+          "size": 371656,
+          "contentType": "audio/mp4"
+        }
+      ],
+      "params": [
+        {
+          "id": 29969,
+          "name": "FORWARD_ID",
+          "value": "37034",
+          "json": null
+        },
+        {
+          "id": 29970,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat437/37034",
+          "json": null
+        },
+        {
+          "id": 29971,
+          "name": "FORWARD_USER_ID",
+          "value": "12",
+          "json": null
+        },
+        {
+          "id": 29972,
+          "name": "FILE_ID",
+          "value": "9545",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a\nmobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a\nmobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a\nmobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a\nmobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a\nmobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a\nmobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a\nmobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a (362.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9545&exact=N&fileName=mobile_audio_2026-10-07_16-37-11_d0126987-e41e-4508-80b1-75e4b107217b.m4a",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37532,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-08 19:00:06",
+      "text": "[USER=15]Инна Касьянчук[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1791561600 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1791561600 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30361,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37534,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-08 19:05:12",
+      "text": "[USER=15]Инна Касьянчук[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30363,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37535,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-08 19:05:16",
+      "text": "[USER=15]Инна Касьянчук[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30364,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38425,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-10-12 14:29:47",
+      "text": "Взял себе 1 пирог с мясом , 1 пирог с сыром по 1,2 кг",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "messages": [
+    {
+      "id": 47881,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-05 11:49:04",
+      "text": "[USER=19]Анна Самойлова[/USER] создал [URL=/workgroups/group/16/tasks/task/view/445/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37994,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47883,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-05 11:49:04",
+      "text": "[USER=19]Анна Самойлова[/USER] добавил соисполнителя(ей) [USER=21]Артур Хачиров[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37995,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47887,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-05 11:54:02",
+      "text": "направляю документы на работника о прием на работу",
+      "attachments": [
+        {
+          "fileId": 13158,
+          "physicalFileId": 18794,
+          "referenceType": "DISK_OBJECT",
+          "name": "доки на работнтка.zip",
+          "storedName": "bif736mfol6x9teh2wt2ey0y4nvhf47q.zip",
+          "subdir": "disk/d32",
+          "path": "files/attachments/disk/d32/bif736mfol6x9teh2wt2ey0y4nvhf47q.zip",
+          "size": 127846,
+          "contentType": "application/x-zip-compressed"
+        }
+      ],
+      "params": [
+        {
+          "id": 38003,
+          "name": "FILE_ID",
+          "value": "13158",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "направляю документы на работника о прием на работу\nдоки на работнтка.zip (124.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13158&exact=N&fileName=%D0%B4%D0%BE%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D1%82%D0%BA%D0%B0.zip\nдоки на работнтка.zip (124.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13158&exact=N&fileName=%D0%B4%D0%BE%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D1%82%D0%BA%D0%B0.zip\nдоки на работнтка.zip (124.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13158&exact=N&fileName=%D0%B4%D0%BE%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D1%82%D0%BA%D0%B0.zip",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52375,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-16 11:22:18",
+      "text": "[USER=19]Анна Самойлова[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41285,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53829,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-19 11:10:59",
+      "text": "[USER=17]Ирина Завьялова[/USER] выполнила чек-лист Чек-лист 1",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42319,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 42328,
+          "name": "LIKE",
+          "value": "19",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

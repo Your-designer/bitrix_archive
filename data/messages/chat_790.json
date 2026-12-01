@@ -1,0 +1,224 @@
+{
+  "messages": [
+    {
+      "id": 14878,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-17 08:00:06",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/21/tasks/task/view/214/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11585,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14879,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-17 08:00:06",
+      "text": "[USER=10]Анастасия Ананьина[/USER] добавила соисполнителя(ей) [USER=17]Ирина Завьялова[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11586,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15163,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-17 12:08:47",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 3643,
+          "physicalFileId": 4853,
+          "referenceType": "DISK_OBJECT",
+          "name": "PDF Gallery_20260817_110435.pdf",
+          "storedName": "834mi8bgfhr8f9h7oaw2eu4nsz8u0e1k.pdf",
+          "subdir": "disk/256",
+          "path": "files/attachments/disk/256/834mi8bgfhr8f9h7oaw2eu4nsz8u0e1k.pdf",
+          "size": 70265,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 11985,
+          "name": "FILE_ID",
+          "value": "3643",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "PDF Gallery_20260817_110435.pdf (68.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3643&exact=N&fileName=PDF%20Gallery_20260817_110435.pdf\nPDF Gallery_20260817_110435.pdf (68.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3643&exact=N&fileName=PDF%20Gallery_20260817_110435.pdf\nPDF Gallery_20260817_110435.pdf (68.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3643&exact=N&fileName=PDF%20Gallery_20260817_110435.pdf\nPDF Gallery_20260817_110435.pdf (68.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3643&exact=N&fileName=PDF%20Gallery_20260817_110435.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15165,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-17 12:09:03",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 3644,
+          "physicalFileId": 4854,
+          "referenceType": "DISK_OBJECT",
+          "name": "Копия Табель УРВ  август  01 -15  26  водители.xlsx",
+          "storedName": "m3tye5xt01whgy7aaz6srherjnv5iheq.xlsx",
+          "subdir": "disk/fcc",
+          "path": "files/attachments/disk/fcc/m3tye5xt01whgy7aaz6srherjnv5iheq.xlsx",
+          "size": 52757,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 11986,
+          "name": "FILE_ID",
+          "value": "3644",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Копия Табель УРВ  август  01 -15  26  водители.xlsx (51.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3644&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%20%2001%20-15%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx\nКопия Табель УРВ  август  01 -15  26  водители.xlsx (51.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3644&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%20%2001%20-15%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx\nКопия Табель УРВ  август  01 -15  26  водители.xlsx (51.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3644&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%20%2001%20-15%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx\nКопия Табель УРВ  август  01 -15  26  водители.xlsx (51.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3644&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%A2%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A3%D0%A0%D0%92%20%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%20%2001%20-15%20%2026%20%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15166,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-17 12:09:30",
+      "text": "Табель на водителей",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15442,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-17 17:25:28",
+      "text": "[USER=19]Анна Самойлова[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12197,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15470,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-17 17:25:36",
+      "text": "[USER=19]Анна Самойлова[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12225,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,2672 @@
+{
+  "messages": [
+    {
+      "id": 1349,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-22 14:37:31",
+      "text": "[USER=20][/USER] создал чат",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1084,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1350,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-22 14:37:31",
+      "text": "Групповой чат. Общайтесь, делитесь файлами, комментируйте сообщения коллег и ставьте лайки",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1085,
+          "name": "COMPONENT_ID",
+          "value": "ChatCreationMessage",
+          "json": null
+        },
+        {
+          "id": 1086,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1351,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-22 14:37:31",
+      "text": "[USER=20][/USER] пригласил в чат [USER=12][/USER], [USER=24][/USER], [USER=21][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1087,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 1088,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1354,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-22 14:40:43",
+      "text": "[USER=21]Артур Хачиров[/USER] [USER=24]Дмитрий Салынский[/USER] коллеги, добрый день!\nЗадачи срочные:\n1. Настроить текущие камеры. \n2. Начать работу с Билайн. Определить сроки установки камер. Получить КП на новый цех. \n3. Настроить СКУД, чтобы работал в полный функционал: Face ID и синхронизация с 1С. \n4. Определиться с местом где будут установлены мониторы на которые мы выводим камеры.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1415,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-07-22 17:07:56",
+      "text": "[USER=24]Дмитрий Салынский[/USER]  необходимо на этих сотрудников завести почтовые ящики",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1416,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-07-22 17:07:56",
+      "text": "[USER=12]Александр Цаголов[/USER] [USER=21]Артур Хачиров[/USER] [USER=28]Анжелика Дзудцова[/USER] необходимо, чтобы эти сотрудники настроили свои аккаунты в Битрикс до конца недели.",
+      "attachments": [
+        {
+          "fileId": 511,
+          "physicalFileId": 688,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6100.PNG",
+          "storedName": "5ot916h6199xpqy1f9l0j85phxu11efl.PNG",
+          "subdir": "disk/95a",
+          "path": "files/attachments/disk/95a/5ot916h6199xpqy1f9l0j85phxu11efl.PNG",
+          "size": 75216,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 1123,
+          "name": "FORWARD_ID",
+          "value": "1407",
+          "json": null
+        },
+        {
+          "id": 1124,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat428/1407",
+          "json": null
+        },
+        {
+          "id": 1125,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        },
+        {
+          "id": 1126,
+          "name": "FILE_ID",
+          "value": "511",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=12]Александр Цаголов[/USER] [USER=21]Артур Хачиров[/USER] [USER=28]Анжелика Дзудцова[/USER] необходимо, чтобы эти сотрудники настроили свои аккаунты в Битрикс до конца недели.\nIMG_6100.PNG (73.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=511&exact=N&fileName=IMG_6100.PNG\nIMG_6100.PNG (73.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=511&exact=N&fileName=IMG_6100.PNG\nIMG_6100.PNG (73.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=511&exact=N&fileName=IMG_6100.PNG\nIMG_6100.PNG (73.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=511&exact=N&fileName=IMG_6100.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1570,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-22 18:59:10",
+      "text": "1. На текущих камерах (где закончился тариф) включен т.н. пробный тариф. Он на неделю. Поэтому после переофрмления договора с ИП Глобенко на Бонумфуд, нужно оплатить тариф хотя бы на месяц. Сейчас вижу 10 неработающих камер - скоррее всего отключено питание. Артур, можешь проверить? 4,6,8,13,16,18,19,29,30,32",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1220,
+          "name": "DATE_TEXT",
+          "value": "неделю",
+          "json": null
+        },
+        {
+          "id": 1221,
+          "name": "DATE_TEXT",
+          "value": "месяц",
+          "json": null
+        },
+        {
+          "id": 1222,
+          "name": "DATE_TS",
+          "value": "1784908800",
+          "json": null
+        },
+        {
+          "id": 1223,
+          "name": "DATE_TS",
+          "value": "1785513600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1572,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-22 19:00:14",
+      "text": "2. С билайн работат ведется на сл неделе начнут монтаж. По оптике - ждем либо ответ от их фин. отдела, либо ваше решение о методе оплаты.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1225,
+          "name": "DATE_TEXT",
+          "value": "неделе",
+          "json": null
+        },
+        {
+          "id": 1226,
+          "name": "DATE_TS",
+          "value": "1784908800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1573,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-22 19:01:39",
+      "text": "А деньги вернули?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1227,
+          "name": "REPLY_ID",
+          "value": "1570",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1574,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-22 19:02:09",
+      "text": "3. Мне необходимы контакты СКУД поддержки. синхронизация с 1с возможна только при переезде всех баз 1с. сейчас боевые базы трогать нельзя - оказалось, что у бухов сейчас отчетность :(\nпока буду создавать базу Комплексная автоматизация. контакт 1с- поддержки есть.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1575,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-22 19:02:24",
+      "text": "Напиши их предложение",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1228,
+          "name": "REPLY_ID",
+          "value": "1572",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1576,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-22 19:02:39",
+      "text": "деньги еще не вернули. Вера должна была сегодня  подписать заявление и отправить им",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1229,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 1230,
+          "name": "DATE_TS",
+          "value": "1784736000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1578,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-22 19:03:02",
+      "text": "У нас под вопросом будем ли мы внедрять КА",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1232,
+          "name": "REPLY_ID",
+          "value": "1574",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1579,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-22 19:03:20",
+      "text": "150т.р. платим сейчас и получаем скидку в 2.т.р. в мес на инет",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1233,
+          "name": "REPLY_ID",
+          "value": "1575",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1580,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-22 19:03:53",
+      "text": "4. мониторы будут установлены там, где вы укажете. я так понимаю офис и комнатенка на 2эт.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1584,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-22 19:05:39",
+      "text": "Почему цена выросла с 97 тыс до 150 тыс ?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1236,
+          "name": "REPLY_ID",
+          "value": "1579",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1623,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-07-22 19:46:19",
+      "text": "Имя : Алексей поддержка Ай Пи Решения\nТелефон : +79265308072",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1625,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-07-22 19:47:06",
+      "text": "Имя : Иван Ай Пи Решения\nТелефон : +79998576817",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1626,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-07-22 19:49:23",
+      "text": "Алексей помогал нашему 1-С настраивать интеграцию \nИван - инженер , кажется главный",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1842,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-23 08:01:44",
+      "text": "Оптика в шоколадницу:\nПри предварительном обследовании трассы была озвучена сумма 97т.р. \nПри выезде инженеров на место сумма увеличилась до 150т.р. Т.к. проект с Билайном комплексный, на эти работы будет скидка, размер которой будет известен после ответа их фин отдела. Второй вариант - мы оплачивает названную сумму, но получаем постоянную скидку на интернет 2т.р. в мес.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1849,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-23 08:49:28",
+      "text": "Постоянная скидка на какой срок?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1499,
+          "name": "REPLY_ID",
+          "value": "1842",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1906,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-23 11:00:07",
+      "text": "на весь срок",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 3152,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-07-24 16:59:30",
+      "text": "Привет! \nЕсть ответ от Билайн?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2503,
+          "name": "REPLY_ID",
+          "value": "1842",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 3225,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-24 17:28:47",
+      "text": "Дмитрий Глобенко изменил иконку чата",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2595,
+          "name": "CODE",
+          "value": "CHAT_LEAVE",
+          "json": null
+        },
+        {
+          "id": 2596,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4306,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-27 13:48:39",
+      "text": "Информация от Билайн будет сегодня после 14",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3276,
+          "name": "DATE_TEXT",
+          "value": "сегодня после",
+          "json": null
+        },
+        {
+          "id": 3277,
+          "name": "DATE_TS",
+          "value": "1785254400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7417,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-07-31 13:04:52",
+      "text": "Внимание! Сегодня с 14 до 15 будут перебои с интернет. Этот связано с переключением канала на другое юр.лицо.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 5732,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 5733,
+          "name": "DATE_TS",
+          "value": "1785513600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7877,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-01 07:12:00",
+      "text": "[USER=24]Дмитрий Салынский[/USER] доброе утро!\nНужно срочно настроить камеры!!!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7878,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-01 07:12:13",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1860,
+          "physicalFileId": 2473,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6381.jpg",
+          "storedName": "4rlwldoinwiw0xo8yy3hyoheb4tc7xlc.jpg",
+          "subdir": "disk/965",
+          "path": "files/attachments/disk/965/4rlwldoinwiw0xo8yy3hyoheb4tc7xlc.jpg",
+          "size": 62418,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 1861,
+          "physicalFileId": 2475,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6380.jpg",
+          "storedName": "wgzgy905beuvkkd8hyd841h6m6d5cf8c.jpg",
+          "subdir": "disk/cb4",
+          "path": "files/attachments/disk/cb4/wgzgy905beuvkkd8hyd841h6m6d5cf8c.jpg",
+          "size": 60263,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 1862,
+          "physicalFileId": 2477,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6379.jpg",
+          "storedName": "p9i8d4s6lzotld6w1az2fdywxpcmil4h.jpg",
+          "subdir": "disk/d67",
+          "path": "files/attachments/disk/d67/p9i8d4s6lzotld6w1az2fdywxpcmil4h.jpg",
+          "size": 87035,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 1863,
+          "physicalFileId": 2479,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6378.jpg",
+          "storedName": "7gk4degnnnw0hoe52yofgc617z9bth0d.jpg",
+          "subdir": "disk/e71",
+          "path": "files/attachments/disk/e71/7gk4degnnnw0hoe52yofgc617z9bth0d.jpg",
+          "size": 84626,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 6036,
+          "name": "FILE_ID",
+          "value": "1860",
+          "json": null
+        },
+        {
+          "id": 6037,
+          "name": "FILE_ID",
+          "value": "1861",
+          "json": null
+        },
+        {
+          "id": 6038,
+          "name": "FILE_ID",
+          "value": "1862",
+          "json": null
+        },
+        {
+          "id": 6039,
+          "name": "FILE_ID",
+          "value": "1863",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_6381.jpg (60.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1860&exact=N&fileName=IMG_6381.jpg\n\nIMG_6380.jpg (58.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1861&exact=N&fileName=IMG_6380.jpg\n\nIMG_6379.jpg (85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1862&exact=N&fileName=IMG_6379.jpg\n\nIMG_6378.jpg (82.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1863&exact=N&fileName=IMG_6378.jpg\nIMG_6381.jpg (60.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1860&exact=N&fileName=IMG_6381.jpg\n\nIMG_6380.jpg (58.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1861&exact=N&fileName=IMG_6380.jpg\n\nIMG_6379.jpg (85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1862&exact=N&fileName=IMG_6379.jpg\n\nIMG_6378.jpg (82.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1863&exact=N&fileName=IMG_6378.jpg\nIMG_6381.jpg (60.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1860&exact=N&fileName=IMG_6381.jpg\n\nIMG_6380.jpg (58.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1861&exact=N&fileName=IMG_6380.jpg\n\nIMG_6379.jpg (85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1862&exact=N&fileName=IMG_6379.jpg\n\nIMG_6378.jpg (82.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1863&exact=N&fileName=IMG_6378.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7880,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-01 07:17:33",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1866,
+          "physicalFileId": 2483,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6382.jpg",
+          "storedName": "cdflqg7c3z39ed4g0smqozw28mwtzh2u.jpg",
+          "subdir": "disk/5a3",
+          "path": "files/attachments/disk/5a3/cdflqg7c3z39ed4g0smqozw28mwtzh2u.jpg",
+          "size": 80090,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 6041,
+          "name": "FILE_ID",
+          "value": "1866",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_6382.jpg (78.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1866&exact=N&fileName=IMG_6382.jpg\nIMG_6382.jpg (78.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1866&exact=N&fileName=IMG_6382.jpg\nIMG_6382.jpg (78.21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1866&exact=N&fileName=IMG_6382.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7881,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-01 07:18:14",
+      "text": "[USER=24]Дмитрий Салынский[/USER] 9 июля мы оплатили счет. Камеры до сих пор не работают. Пиши претензию.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 7882,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-01 07:20:37",
+      "text": "[USER=all]Все[/USER] почему я должен этим заниматься??? Ваша прямая обязанность, чтобы все работало! Сделайте чтобы сегодня все работало.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6042,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 6043,
+          "name": "DATE_TS",
+          "value": "1785600000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8019,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-01 13:59:42",
+      "text": "Дмитрий, насчет Битрикса - опять проблема с доменом bonumfood.ru. Саша сказал, что-то у хостера случилось. Я думаю, нужно переносить хостинг самого домена обратно в Руцентр - там проблем никогда не было, во всяком случае я не припомню... По видеонаблюдению - последнюю неделю камеры работали в так называемом \"пробном периоде\". Т.к. мы ни разу им не пользовались, его удалось подключить бесплатно. Но он закончился. Переоформление с ИП на Бонум вчера завершилось и я смог выписать счет на оплату за один месяц. Сейчас Вера выясняет у Инны был ли счет вчера оплачен, но пока денег на счет в личном кабинете нет.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6144,
+          "name": "DATE_TEXT",
+          "value": "последнюю неделю",
+          "json": null
+        },
+        {
+          "id": 6145,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 6146,
+          "name": "DATE_TEXT",
+          "value": "месяц",
+          "json": null
+        },
+        {
+          "id": 6147,
+          "name": "DATE_TS",
+          "value": "1786291200",
+          "json": null
+        },
+        {
+          "id": 6148,
+          "name": "DATE_TS",
+          "value": "1785513600",
+          "json": null
+        },
+        {
+          "id": 6149,
+          "name": "DATE_TS",
+          "value": "1786809600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8031,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-01 14:30:40",
+      "text": "Мы оплатили им от Бонум 9 июля. И я просил, чтобы они вернули деньги и оставили себе денег на один месяц.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6165,
+          "name": "REPLY_ID",
+          "value": "8019",
+          "json": null
+        },
+        {
+          "id": 6166,
+          "name": "DATE_TEXT",
+          "value": "месяц",
+          "json": null
+        },
+        {
+          "id": 6167,
+          "name": "DATE_TS",
+          "value": "1786809600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8350,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 11:00:52",
+      "text": "Дмитрий, так не получится. они должны вернуть полную сумму, т.к. на момент оплаты мы платили с Бонум, а договор был на ИП. В пятницу я повторно выслал им заявление о возврате. Нам сейчас нужно оплатить счет на бонум, тогда я смогу возобновить тарифы на камерах.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6371,
+          "name": "DATE_TEXT",
+          "value": "пятницу",
+          "json": null
+        },
+        {
+          "id": 6372,
+          "name": "DATE_TS",
+          "value": "1786118400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8363,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-03 11:17:26",
+      "text": "Почему они не возвращают деньги?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6379,
+          "name": "REPLY_ID",
+          "value": "8350",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8369,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 11:26:31",
+      "text": "Я думаю, это какая-то внутренняя бюрократия. Наберу им еще раз, попробую поругаться",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8370,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-03 11:26:44",
+      "text": "Поругайся",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8373,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-03 11:27:27",
+      "text": "Позвони Марине и напишите письмо претензию",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8392,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 11:52:44",
+      "text": "пока ответили, что вся сумма переходит преемнику. но на счете суммы пока нет. я думаю, что как только появится - оставить там только 2500 (что нужно прямо сейчас), а на остальное возврат потребовать. либо вернуть всю сумму и оплатить столько, сколько нужно. мне кажется второй вариант лучше.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8393,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 11:55:36",
+      "text": "По билайну:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8394,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 11:56:16",
+      "text": "а) Оптика в шоколадницу - ждут допуска от хозяев. как только допуск будет - приступят к работам.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8395,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 11:56:40",
+      "text": "б) по камерам - завтра должны назвать дату начала монтажа",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6392,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 6393,
+          "name": "DATE_TS",
+          "value": "1785859200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8397,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 11:57:25",
+      "text": "в) интернет - инет-канал переведен на Бонум. второй этап (расширение до 200Мбит) запустили в работу.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8400,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-03 12:01:50",
+      "text": "Дай контакт",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6395,
+          "name": "REPLY_ID",
+          "value": "8392",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8402,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-03 12:02:31",
+      "text": "Каких хозяев? Кто ждёт?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6396,
+          "name": "REPLY_ID",
+          "value": "8394",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8479,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-03 12:59:09",
+      "text": "Мы сейчас организовываем рабочее место в 1С и Битрикс для кладовщиков. Отдаем им старый ноут, который сейчас использует Сергей Максимов.\n[USER=24]Дмитрий Салынский[/USER] просьба приобрести для Сергея Максимова новый ноутбук (Типа Леново) и купить смартфон для кладовщиков, \n[USER=20]Дмитрий Глобенко[/USER] просьба согласовать.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8508,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 13:39:25",
+      "text": "Ивидеон: 8 800 301 31 28 - Общий, +7 (925) 720-10-28 - менеджер Анастасия.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8510,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 13:41:18",
+      "text": "По оптике ждем согласования допуска от руководства Института. Монтажники должны как-то попасть на территорию и иметь возможность прокладывать кабель, ставить столбы, если нужно.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8512,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-08-03 13:41:46",
+      "text": "какие-то особые требования имеются?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6460,
+          "name": "REPLY_ID",
+          "value": "8479",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8517,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-03 13:51:16",
+      "text": "Нет, такой как покупали Артуру, Ирине, инне",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8613,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-03 16:07:22",
+      "text": "Кто согласовывает с нашей стороны?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6521,
+          "name": "REPLY_ID",
+          "value": "8510",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8667,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-03 16:50:12",
+      "text": "Подрядчики Билайн сами должны согласовать работы , они уже это делали .  Сказали наше содействие им не нужно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11328,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-07 01:39:43",
+      "text": "[USER=21]Артур Хачиров[/USER] [USER=24]Дмитрий Салынский[/USER] так и не работают камеры. Если на этой неделе не заработают камеры, всю недостачу запишем на вас. Не понимаю как еще до вас достучаться. Больше двух месяцев не работают камеры.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8218,
+          "name": "DATE_TEXT",
+          "value": "неделе",
+          "json": null
+        },
+        {
+          "id": 8219,
+          "name": "DATE_TEXT",
+          "value": "месяцев",
+          "json": null
+        },
+        {
+          "id": 8220,
+          "name": "DATE_TS",
+          "value": "1786291200",
+          "json": null
+        },
+        {
+          "id": 8221,
+          "name": "DATE_TS",
+          "value": "1786809600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21650,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-28 15:41:02",
+      "text": "[USER=21]Артур Хачиров[/USER] [USER=24]Дмитрий Салынский[/USER] киньте ссылку на ЛК новых камер",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21666,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-28 15:48:44",
+      "text": "4iJ0ecWPavGnNZT",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17274,
+          "name": "FORWARD_ID",
+          "value": "17084",
+          "json": null
+        },
+        {
+          "id": 17275,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "12:21/17084",
+          "json": null
+        },
+        {
+          "id": 17276,
+          "name": "FORWARD_USER_ID",
+          "value": "21",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21667,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-28 15:48:44",
+      "text": "пароль",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17277,
+          "name": "FORWARD_ID",
+          "value": "17085",
+          "json": null
+        },
+        {
+          "id": 17278,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "12:21/17085",
+          "json": null
+        },
+        {
+          "id": 17279,
+          "name": "FORWARD_USER_ID",
+          "value": "21",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21668,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-28 15:48:44",
+      "text": "it@bonumfood.ru",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17280,
+          "name": "FORWARD_ID",
+          "value": "17086",
+          "json": null
+        },
+        {
+          "id": 17281,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "12:21/17086",
+          "json": null
+        },
+        {
+          "id": 17282,
+          "name": "FORWARD_USER_ID",
+          "value": "21",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21669,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-28 15:48:44",
+      "text": "логин",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17283,
+          "name": "FORWARD_ID",
+          "value": "17087",
+          "json": null
+        },
+        {
+          "id": 17284,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "12:21/17087",
+          "json": null
+        },
+        {
+          "id": 17285,
+          "name": "FORWARD_USER_ID",
+          "value": "21",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21670,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-28 15:48:44",
+      "text": "https://beevideo.beeline.ru/service/login",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17286,
+          "name": "FORWARD_ID",
+          "value": "17089",
+          "json": null
+        },
+        {
+          "id": 17287,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "12:21/17089",
+          "json": null
+        },
+        {
+          "id": 17288,
+          "name": "FORWARD_USER_ID",
+          "value": "21",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21671,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-28 15:48:44",
+      "text": "сайт",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17289,
+          "name": "FORWARD_ID",
+          "value": "17090",
+          "json": null
+        },
+        {
+          "id": 17290,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "12:21/17090",
+          "json": null
+        },
+        {
+          "id": 17291,
+          "name": "FORWARD_USER_ID",
+          "value": "21",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21673,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-08-28 15:49:15",
+      "text": "Пока на сайте смотрим , потом в приложении",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22156,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-31 12:34:13",
+      "text": "[USER=24]Дмитрий Салынский[/USER] привет Вам,\nпожалуйста сделайте учетку в Битриксе для Сергея, мастера смены.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22308,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-31 18:36:59",
+      "text": "[USER=24]Дмитрий Салынский[/USER] \nКучма Сергей Владимирович - его имя",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18037,
+          "name": "REPLY_ID",
+          "value": "22156",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22553,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-01 12:26:32",
+      "text": "Александр, добрый день. Мне кажется, что будет лучше если оба НачСмены будут работать под одной учеткой Битрикс. Они выполняют одну и ту же работу и если дать задачу одному, то задача будет висеть пока не начнется его смена и он не увидит эту задачу. Если же кто-то накосячит, то по сообщениям всегда можно увидеть кто именно, посмотрев чья была смена. Если же делать отдельные учетки, то сначала нужно создать два именных почтовых ящика и привязать к ним две именные учетки в битрикс (причем одну существующую общую учетку nachsmeny@bonumfood.ru переименовать в чью-то личную чтобы избежать путаницы). Также в дальнейшем могут быть проблемы из за текучки кадров - каждый раз учетки нужно будет переименовывать или создавать новые, непременно теряя какие-то наработки - если же учетка одна общая, такой проблемы можно избежать.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23511,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-03 09:28:07",
+      "text": "Добрый день!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23512,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-03 09:29:07",
+      "text": "[USER=24]Дмитрий Салынский[/USER]  закончили монтаж оптики и камер . Надо проверить и принять работы . \nКогда сможешь приехать ?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24995,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-07 15:33:30",
+      "text": "[USER=24]Дмитрий Салынский[/USER] [USER=21]Артур Хачиров[/USER] [USER=12]Александр Цаголов[/USER] ссылка на ТЗ по камерам\nhttps://docs.google.com/spreadsheets/d/1y32M3yN_FDQ-HvXrXDzLlh0ptIhdztUl3C-A_J2dpkI/edit?gid=0#gid=0",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24999,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-07 15:37:40",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 6255,
+          "physicalFileId": 8558,
+          "referenceType": "DISK_OBJECT",
+          "name": "Камеры видеонаблюдения.xlsx",
+          "storedName": "mwzc0bnl0z6iv66xmxi3fckkrnfo713f.xlsx",
+          "subdir": "disk/440",
+          "path": "files/attachments/disk/440/mwzc0bnl0z6iv66xmxi3fckkrnfo713f.xlsx",
+          "size": 6656,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 20461,
+          "name": "FILE_ID",
+          "value": "6255",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Камеры видеонаблюдения.xlsx (6.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6255&exact=N&fileName=%D0%9A%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F.xlsx\nКамеры видеонаблюдения.xlsx (6.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6255&exact=N&fileName=%D0%9A%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F.xlsx\nКамеры видеонаблюдения.xlsx (6.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6255&exact=N&fileName=%D0%9A%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F.xlsx\nКамеры видеонаблюдения.xlsx (6.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6255&exact=N&fileName=%D0%9A%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25005,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-07 15:39:13",
+      "text": "[USER=all]Все[/USER] какие на завтра задачи на площадках?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 20463,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 20464,
+          "name": "DATE_TS",
+          "value": "1788883200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25010,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-07 15:42:31",
+      "text": "переслал в билайн",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25375,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-08 11:06:22",
+      "text": "По ТЗ у Билайна есть комментарии. Они просят по каждой камере, где нужна аналитика, фотки того что должно быть в кадре (человек в спецодежде, перчатках и т.д.). Таким образом они будут обучать свою систему, что именно нужно контролировать. Фотки можно делать непосредственно с камеры, откуда ведется обзор.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25377,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-08 11:21:10",
+      "text": "По выводу камер на монитор в офисе - ответили, что это должно решаться после введения аналитики, т.к. пока неясно откуда будет подаваться изображение - с какого-то локального рекордера, установленного у нас или же из их облака.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25378,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-08 11:24:28",
+      "text": "Это понятно.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 20767,
+          "name": "REPLY_ID",
+          "value": "25375",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25379,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-08 11:24:48",
+      "text": "Зачем ждать аналитику для вывода на монитор?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 20768,
+          "name": "REPLY_ID",
+          "value": "25377",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25408,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-08 12:47:40",
+      "text": "как они сказали, после введения в строй аналитики станет понятно с какой стороны мы будем получать изображение - из офиса или из их облака. отсюда станет понятно, какое именно оборудование использовать (обычный рекордер или что-то из их оборудования)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28227,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-15 18:05:51",
+      "text": "[USER=24]Дмитрий Салынский[/USER] здравствуйте!\nНовый сотрудник, Валентин Нечаев,\nдиректор Производства, нужно сделать учётку на компьютер pz 08, учетку в Битриксе, почту bonumfood, доступ на сетевой диск...\nv.nechaev@bonumfood.ru\nЕго телефон +7 9771150312\nПожалуйста оперативно.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28281,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-15 23:42:54",
+      "text": "[USER=24]Дмитрий Салынский[/USER] привет!\n1. Сделай все необходимое для Нечаева. \n2. Возьми срочно в работу запуск СКУД в полном объеме с Face ID и настройкой доступов. \n3. Вывод камер на мониторы. \n4. Камеры в новый цех. \n5. Аналитика камер.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 22924,
+          "name": "REPLY_ID",
+          "value": "28227",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28482,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-16 08:54:48",
+      "text": "Нечаев:\nv.nechaev@bonumfood.ru - TJyt!erYuE14\nПароль на комп - F93Dnzq72 (необходимо включить комп, чтобы произвести первичные настройки).\n\nСКУД:\nДля запуска СКУД в полном объеме, нужны фотки сотрудников и табличка excel с перечнем прав.\n\nКамеры:\nВ Билайн просили изображения с примерами для тех камер, на которых будет аналитика - скриншоты сотрудников в спецодежде. Т.е. к текстовому ТЗ нужно приложить скриншоты того, что должна контролировать камера. \nДля установки камер в новый цех и холодильники нужна схема расстановки камер - куда они должны смотреть.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28903,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-16 17:38:44",
+      "text": "[USER=24]Дмитрий Салынский[/USER]  учетку в Битрикс Вы создадите ему, или в Битрикс (Сириде) писать?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28950,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-16 18:46:09",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7304,
+          "physicalFileId": 10181,
+          "referenceType": "DISK_OBJECT",
+          "name": "Снимок экрана 2026-09-16 184452.png",
+          "storedName": "hudaa560uj1u0ishrgtv1jbuz5f2v4c1.png",
+          "subdir": "disk/2eb",
+          "path": "files/attachments/disk/2eb/hudaa560uj1u0ishrgtv1jbuz5f2v4c1.png",
+          "size": 97033,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 23563,
+          "name": "FILE_ID",
+          "value": "7304",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Снимок экрана 2026-09-16 184452.png (94.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7304&exact=N&fileName=%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-09-16%20184452.png\nСнимок экрана 2026-09-16 184452.png (94.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7304&exact=N&fileName=%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-09-16%20184452.png\nСнимок экрана 2026-09-16 184452.png (94.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7304&exact=N&fileName=%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-09-16%20184452.png\nСнимок экрана 2026-09-16 184452.png (94.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7304&exact=N&fileName=%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-09-16%20184452.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28951,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-16 18:47:57",
+      "text": "Здесь расположение камер из КП Ай-Пи решений . пусть возьмут за основу . Но логично им самим выехать на площадку и посмотреть на месте .",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28952,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-16 18:48:39",
+      "text": "Фото сотрудников в спецодежде выслал в личку",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 29552,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-17 17:21:10",
+      "text": "[USER=24]Дмитрий Салынский[/USER] \nВалентину даю тот же доступ к камерам, что и у меня?\nit@bonumfood.ru\n4iJ0ecWPavGnNZT\nУ всех будет один вход?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 29625,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-17 18:33:59",
+      "text": "нет-нет. доступы будут разными. у каждого должен быть свой доступ.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 29630,
+      "authorId": 24,
+      "author": "Дмитрий Салынский",
+      "date": "2026-09-17 18:34:09",
+      "text": "Артур, а куда ты выслал?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30485,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-18 19:26:07",
+      "text": "[USER=24]Дмитрий Салынский[/USER]  когда сможем дать доступ Валентину?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30995,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-22 09:29:21",
+      "text": "[USER=24]Дмитрий Салынский[/USER]  доброе утро! Пока не решен вопрос с разными доступами, я могу ему дать этот?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25437,
+          "name": "REPLY_ID",
+          "value": "29552",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54228,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-20 10:02:32",
+      "text": "[USER=20][/USER] пригласил в чат [USER=100][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42600,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 42601,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55652,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-23 20:11:58",
+      "text": "[USER=24]Дмитрий Салынский[/USER] когда будут мониторы с видеонаблюдением на стене в офисе?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55971,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 14:19:13",
+      "text": "Коллеги, хочу обозначить текущую ситуацию с передачей технического управления Bitrix24 от Sirida.\n\nВ процессе общения с Sirida и Дмтрием Салынским выяснилось, что у Димы  сейчас нет административного доступа к серверу. Как выяснилось, первоначальную настройку сервера и программной среды выполняла Sirida, поэтому необходимые технические доступы и управление серверной частью пока остаются на их стороне (это критично, когда доступ к  есть только у тех поддержки)\n\nПри этом важно разделить два направления:\n\n1. Серверная часть – Дима Салынский\n\nНам необходимо передать Диме С. полноценный административный доступ к серверу, операционной системе и базе данных.\n\nЗдесь есть два варианта:\n\nПервый: Sirida передаёт все необходимые данные для подключения: IP-адрес, SSH-порт, учётные записи, пароли, SSH-ключи и информацию о правах доступа. Техническую и конфиденциальную информацию можно оформить отдельным документом (pdf, dox) и передать в одном из чатов Crm Bitrix24 в рамках нашей коробки.\n\nВторой: Дима самостоятельно генерирует SSH-ключ и передаёт Sirida его публичную часть. Sirida создаёт для него отдельную учётную запись с необходимыми административными правами (root / sudo). После проверки подключения и полномочий можно будет согласовать отключение старых доступов специалистов Sirida.\n\nНа мой взгляд, второй вариант предпочтительнее: у нас будет собственная учётная запись системного администратора, а не переданные чужие доступы.\n\n2. Администрирование Bitrix24 – с моей стороны. С этим все легче на данный момент.\n\nМне необходимо получить административный доступ непосредственно к порталу и всю информацию, которая нужна для его самостоятельного сопровождения: настройки, технические особенности, используемые учётные записи и интеграции.\n\nАдминистративные права на самом портале у нашей компании уже есть (Дмитрий Глобенко один из администраторов и у кого-то еще одна учетка с правами администратора). Дмитрий Глобенко просто назначит меня как администратора, а если мне нужен будет в какие-либо моменты доступ к серверной части, то буду обращаться к Диме С. по мере необходимости, для предоставления каких-либо прав и доступов без root/sudo естественно.\n\n\n\n\n\n\n\n\nP.S. Для тех, кто не очень знаком с технической стороной, поясню разницу на простом примере и важностью обладать полными правами доступа в обоих аспектах.\nПредставьте, что Bitrix24 – это автомобиль.\nАдминистративный доступ к порталу – это возможность пользоваться автомобилем и управлять его функциями: настраивать сиденья, мультимедиа, климат-контроль, открывать двери и т. д.\nА доступ к серверу – это уже доступ к самому автомобилю на техническом уровне: открыть капот, добраться до двигателя, электроники, блока управления, проводить диагностику и ремонт.\nТо есть я могу быть администратором Bitrix24 и управлять всеми доступными функциями портала, но это не означает, что у меня есть доступ к серверу, на котором он установлен.\nИ наоборот: Дима может иметь полный доступ к серверу и его настройкам, но это само по себе не делает его администратором пользователей и настроек внутри Bitrix24.\nНам нужны оба уровня доступа, просто каждый отвечает за свою часть работы.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55974,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 14:22:32",
+      "text": "[USER=24]Дмитрий Салынский[/USER], предлагаю согласовать и тогда будем решать данный вопрос с Sirid'ой, о передаче доступов. В общении с ними я пока не инициировал процесс передачи. Сначала нам самим необходимо понять каким путем пойдем.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

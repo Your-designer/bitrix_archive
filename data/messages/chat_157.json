@@ -1,0 +1,103 @@
+{
+  "messages": [
+    {
+      "id": 217,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-16 17:35:49",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 206,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 338,
+      "authorId": 23,
+      "author": "Евгений Руденко",
+      "date": "2026-07-16 17:48:19",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 327,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23148,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-02 13:18:05",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5670,
+          "physicalFileId": 7709,
+          "referenceType": "DISK_OBJECT",
+          "name": "0A4D8DD2-9BF2-4AA0-9CB1-32231D9F92DF.pdf",
+          "storedName": "jnrezznb94tsskml3s5k6zo49bwaxjz8",
+          "subdir": "disk/1ca",
+          "path": "files/attachments/disk/1ca/jnrezznb94tsskml3s5k6zo49bwaxjz8",
+          "size": 38780,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 18831,
+          "name": "FILE_ID",
+          "value": "5670",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "0A4D8DD2-9BF2-4AA0-9CB1-32231D9F92DF.pdf (37.87 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5670&exact=N&fileName=0A4D8DD2-9BF2-4AA0-9CB1-32231D9F92DF.pdf\n0A4D8DD2-9BF2-4AA0-9CB1-32231D9F92DF.pdf (37.87 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5670&exact=N&fileName=0A4D8DD2-9BF2-4AA0-9CB1-32231D9F92DF.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

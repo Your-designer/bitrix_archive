@@ -1,0 +1,1559 @@
+{
+  "messages": [
+    {
+      "id": 29276,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-09-17 12:48:53",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23845,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30685,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-21 11:55:16",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] [USER=12]Александр Цаголов[/USER] [USER=13]Вера Батиева[/USER] Добрый день, таблица по браку Цех Пироги (информация с производства).",
+      "attachments": [
+        {
+          "fileId": 7702,
+          "physicalFileId": 10807,
+          "referenceType": "DISK_OBJECT",
+          "name": "Брак цех пироги.xlsx",
+          "storedName": "rd4vzs0zzb6scsqo1gjxnd9lrj0oz8wg.xlsx",
+          "subdir": "disk/2c0",
+          "path": "files/attachments/disk/2c0/rd4vzs0zzb6scsqo1gjxnd9lrj0oz8wg.xlsx",
+          "size": 21511,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 25267,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat424/25907",
+          "json": null
+        },
+        {
+          "id": 25268,
+          "name": "FORWARD_ID",
+          "value": "25907",
+          "json": null
+        },
+        {
+          "id": 25269,
+          "name": "FORWARD_USER_ID",
+          "value": "14",
+          "json": null
+        },
+        {
+          "id": 25270,
+          "name": "FILE_ID",
+          "value": "7702",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=20]Дмитрий Глобенко[/USER] [USER=12]Александр Цаголов[/USER] [USER=13]Вера Батиева[/USER] Добрый день, таблица по браку Цех Пироги (информация с производства).\nБрак цех пироги.xlsx (21.01 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7702&exact=N&fileName=%D0%91%D1%80%D0%B0%D0%BA%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%B8%D1%80%D0%BE%D0%B3%D0%B8.xlsx\nБрак цех пироги.xlsx (21.01 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7702&exact=N&fileName=%D0%91%D1%80%D0%B0%D0%BA%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%B8%D1%80%D0%BE%D0%B3%D0%B8.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35095,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-01 18:10:28",
+      "text": "Валентин",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36793,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-10-07 12:42:04",
+      "text": "Вера добрый день. График по уволенным сотрудникам",
+      "attachments": [
+        {
+          "fileId": 9483,
+          "physicalFileId": 13393,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "5vx0k4v9eucf2yy28xv4wu16xn04r6gk.png",
+          "subdir": "disk/162",
+          "path": "files/attachments/disk/162/5vx0k4v9eucf2yy28xv4wu16xn04r6gk.png",
+          "size": 79797,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 29827,
+          "name": "FILE_ID",
+          "value": "9483",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Вера добрый день. График по уволенным сотрудникам\nimage.png (77.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9483&exact=N&fileName=image.png\nimage.png (77.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9483&exact=N&fileName=image.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36849,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-07 13:34:25",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37336,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-08 12:16:25",
+      "text": "Расчет увольнения по БФ",
+      "attachments": [
+        {
+          "fileId": 9597,
+          "physicalFileId": 13566,
+          "referenceType": "DISK_OBJECT",
+          "name": "БФ Рлист Абдурахмонова Д. Ув.08.10.26.xls",
+          "storedName": "hp1j35b6fdt6yg0oyafcqyo92bpslls7.xls",
+          "subdir": "disk/187",
+          "path": "files/attachments/disk/187/hp1j35b6fdt6yg0oyafcqyo92bpslls7.xls",
+          "size": 21504,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 30185,
+          "name": "FORWARD_ID",
+          "value": "37114",
+          "json": null
+        },
+        {
+          "id": 30186,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat683/37114",
+          "json": null
+        },
+        {
+          "id": 30187,
+          "name": "FORWARD_USER_ID",
+          "value": "27",
+          "json": null
+        },
+        {
+          "id": 30188,
+          "name": "FILE_ID",
+          "value": "9597",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Расчет увольнения по БФ\nБФ Рлист Абдурахмонова Д. Ув.08.10.26.xls (21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9597&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%94.%20%D0%A3%D0%B2.08.10.26.xls\nБФ Рлист Абдурахмонова Д. Ув.08.10.26.xls (21 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9597&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%94.%20%D0%A3%D0%B2.08.10.26.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37337,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-08 12:16:40",
+      "text": "Расчет увольнения по кассе",
+      "attachments": [
+        {
+          "fileId": 9598,
+          "physicalFileId": 13567,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Абдурахмонова Д. Ув.08.10.26.xls",
+          "storedName": "aatd5q9nw5mudul6zgv06ay2r0pjxh39.xls",
+          "subdir": "disk/eb0",
+          "path": "files/attachments/disk/eb0/aatd5q9nw5mudul6zgv06ay2r0pjxh39.xls",
+          "size": 22016,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 30189,
+          "name": "FORWARD_ID",
+          "value": "37115",
+          "json": null
+        },
+        {
+          "id": 30190,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat683/37115",
+          "json": null
+        },
+        {
+          "id": 30191,
+          "name": "FORWARD_USER_ID",
+          "value": "27",
+          "json": null
+        },
+        {
+          "id": 30192,
+          "name": "FILE_ID",
+          "value": "9598",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Расчет увольнения по кассе\nКО Рлист Абдурахмонова Д. Ув.08.10.26.xls (21.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9598&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%94.%20%D0%A3%D0%B2.08.10.26.xls\nКО Рлист Абдурахмонова Д. Ув.08.10.26.xls (21.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9598&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%94.%20%D0%A3%D0%B2.08.10.26.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37339,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-08 12:17:10",
+      "text": "Ведомости по зарплате за Сентябрь и Октябрь",
+      "attachments": [
+        {
+          "fileId": 9599,
+          "physicalFileId": 13568,
+          "referenceType": "DISK_OBJECT",
+          "name": "Ув.Абдурахмонова Д. Зп.Окт.Платежная ведомость (Т-53) № ЗК-144 от 08.10.2026.xls",
+          "storedName": "vkzhw9jjwgd2ced2ys63wmenrumkmtjc.xls",
+          "subdir": "disk/98c",
+          "path": "files/attachments/disk/98c/vkzhw9jjwgd2ced2ys63wmenrumkmtjc.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 9600,
+          "physicalFileId": 13569,
+          "referenceType": "DISK_OBJECT",
+          "name": "Ув.Абдурахмонова Зп.Сен.Платежная ведомость (Т-53) № ЗК-143 от 08.10.2026.xls",
+          "storedName": "8bz1zim48nbff7sne4vw1w8t0merk8em.xls",
+          "subdir": "disk/af3",
+          "path": "files/attachments/disk/af3/8bz1zim48nbff7sne4vw1w8t0merk8em.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 30193,
+          "name": "FORWARD_ID",
+          "value": "37116",
+          "json": null
+        },
+        {
+          "id": 30194,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat683/37116",
+          "json": null
+        },
+        {
+          "id": 30195,
+          "name": "FORWARD_USER_ID",
+          "value": "27",
+          "json": null
+        },
+        {
+          "id": 30196,
+          "name": "FILE_ID",
+          "value": "9599",
+          "json": null
+        },
+        {
+          "id": 30197,
+          "name": "FILE_ID",
+          "value": "9600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Ведомости по зарплате за Сентябрь и Октябрь\nУв.Абдурахмонова Д. Зп.Окт.Платежная ведомость (Т-53) № ЗК-144 от 08.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9599&exact=N&fileName=%D0%A3%D0%B2.%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%94.%20%D0%97%D0%BF.%D0%9E%D0%BA%D1%82.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-144%20%D0%BE%D1%82%2008.10.2026.xls\n\nУв.Абдурахмонова Зп.Сен.Платежная ведомость (Т-53) № ЗК-143 от 08.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9600&exact=N&fileName=%D0%A3%D0%B2.%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%97%D0%BF.%D0%A1%D0%B5%D0%BD.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-143%20%D0%BE%D1%82%2008.10.2026.xls\nУв.Абдурахмонова Д. Зп.Окт.Платежная ведомость (Т-53) № ЗК-144 от 08.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9599&exact=N&fileName=%D0%A3%D0%B2.%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%94.%20%D0%97%D0%BF.%D0%9E%D0%BA%D1%82.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-144%20%D0%BE%D1%82%2008.10.2026.xls\n\nУв.Абдурахмонова Зп.Сен.Платежная ведомость (Т-53) № ЗК-143 от 08.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9600&exact=N&fileName=%D0%A3%D0%B2.%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%97%D0%BF.%D0%A1%D0%B5%D0%BD.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-143%20%D0%BE%D1%82%2008.10.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38814,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-10-13 16:53:54",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 10071,
+          "physicalFileId": 14314,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261013_162908.jpg",
+          "storedName": "an7lu24478s8pn51rekly7fyigm1k9oa.jpg",
+          "subdir": "disk/815",
+          "path": "files/attachments/disk/815/an7lu24478s8pn51rekly7fyigm1k9oa.jpg",
+          "size": 50329,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 10072,
+          "physicalFileId": 14316,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261013_162903.jpg",
+          "storedName": "2vhp2rj45gbdvoe0afir55licfsp875p.jpg",
+          "subdir": "disk/b42",
+          "path": "files/attachments/disk/b42/2vhp2rj45gbdvoe0afir55licfsp875p.jpg",
+          "size": 67867,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 31256,
+          "name": "FORWARD_ID",
+          "value": "38809",
+          "json": null
+        },
+        {
+          "id": 31257,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "27:90/38809",
+          "json": null
+        },
+        {
+          "id": 31258,
+          "name": "FORWARD_USER_ID",
+          "value": "90",
+          "json": null
+        },
+        {
+          "id": 31259,
+          "name": "FILE_ID",
+          "value": "10071",
+          "json": null
+        },
+        {
+          "id": 31260,
+          "name": "FILE_ID",
+          "value": "10072",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "20261013_162908.jpg (49.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10071&exact=N&fileName=20261013_162908.jpg\n\n20261013_162903.jpg (66.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10072&exact=N&fileName=20261013_162903.jpg\n20261013_162908.jpg (49.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10071&exact=N&fileName=20261013_162908.jpg\n\n20261013_162903.jpg (66.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10072&exact=N&fileName=20261013_162903.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43089,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:25:57",
+      "text": "Добрый день коллеги, Продаем Новый пароконвектомат 20 уровней GN 2/1 (40 уровней GN 1/1)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43090,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:26:12",
+      "text": "Это нам интересно? Запрашивать цену?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43091,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:26:22",
+      "text": "Начат звонок №294",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34466,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 34467,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 34468,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":294,\"MESSAGE_TEXT\":\"Начат звонок №294\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43092,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:26:53",
+      "text": "Валентин Нечаев не отвечает",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34469,
+          "name": "NOTIFY",
+          "value": "Y",
+          "json": null
+        },
+        {
+          "id": 34470,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 34471,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"MISSED\",\"CALL_ID\":294,\"INITIATOR_ID\":13,\"MESSAGE_TEXT\":\"Валентин Нечаев не отвечает\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43094,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:27:29",
+      "text": "Саша сказал только ты знаешь надо нам это или нет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43095,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-10-22 20:28:50",
+      "text": "Запроси КП, нужно понять что за модел, и по чём прадают",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43096,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:29:03",
+      "text": "Хорошо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43097,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:31:04",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 11238,
+          "physicalFileId": 16075,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_Image9589_1080_1920_80.jpg",
+          "storedName": "nn02fed2kxmsnvsxeit2ersmsha5rtod",
+          "subdir": "disk/fc3",
+          "path": "files/attachments/disk/fc3/nn02fed2kxmsnvsxeit2ersmsha5rtod",
+          "size": 81713,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 34472,
+          "name": "FILE_ID",
+          "value": "11238",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "handled_Image9589_1080_1920_80.jpg (79.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11238&exact=N&fileName=handled_Image9589_1080_1920_80.jpg\nhandled_Image9589_1080_1920_80.jpg (79.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11238&exact=N&fileName=handled_Image9589_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43098,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:31:59",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 11239,
+          "physicalFileId": 16076,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_Image2610_1080_1920_80.jpg",
+          "storedName": "dsu1sb4j5f8u7k2kfx3drgb0y6ze4mmt",
+          "subdir": "disk/127",
+          "path": "files/attachments/disk/127/dsu1sb4j5f8u7k2kfx3drgb0y6ze4mmt",
+          "size": 92465,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 34473,
+          "name": "FILE_ID",
+          "value": "11239",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "handled_Image2610_1080_1920_80.jpg (90.3 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11239&exact=N&fileName=handled_Image2610_1080_1920_80.jpg\nhandled_Image2610_1080_1920_80.jpg (90.3 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11239&exact=N&fileName=handled_Image2610_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43099,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 20:33:01",
+      "text": "Запросила цену",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43105,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 21:28:37",
+      "text": "3.2 просят",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43106,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 21:28:59",
+      "text": "Кажется, нам не надо)))))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43107,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-10-22 21:29:30",
+      "text": "Рациональ хорошая фирма но нам не надо))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43108,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-22 21:30:06",
+      "text": "Да, нам Хуалянь, я помню",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43109,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-10-22 21:30:59",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34474,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":5,\"PACK_ID\":12,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44084,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-10-26 14:46:11",
+      "text": "https://crm.bonumfood.ru/sheet/N0PbOcsssYaXHCibHPbV",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45679,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-10-29 16:16:55",
+      "text": "https://www.moysklad.ru/ab/subscription/?exp=var2",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36344,
+          "name": "FORWARD_ID",
+          "value": "45480",
+          "json": null
+        },
+        {
+          "id": 36345,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "17:90/45480",
+          "json": null
+        },
+        {
+          "id": 36346,
+          "name": "FORWARD_USER_ID",
+          "value": "90",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48000,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-05 13:29:57",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 13186,
+          "physicalFileId": 18826,
+          "referenceType": "DISK_OBJECT",
+          "name": "штраф.pdf",
+          "storedName": "mx1c51ll8ghvk15kbisbf3btnvvzbjpb.pdf",
+          "subdir": "disk/3b7",
+          "path": "files/attachments/disk/3b7/mx1c51ll8ghvk15kbisbf3btnvvzbjpb.pdf",
+          "size": 213441,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 38092,
+          "name": "FILE_ID",
+          "value": "13186",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "штраф.pdf (208.44 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13186&exact=N&fileName=%D1%88%D1%82%D1%80%D0%B0%D1%84.pdf\nштраф.pdf (208.44 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13186&exact=N&fileName=%D1%88%D1%82%D1%80%D0%B0%D1%84.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53369,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-18 12:49:01",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14773,
+          "physicalFileId": 21256,
+          "referenceType": "DISK_OBJECT",
+          "name": "выпуски сент 26.xls",
+          "storedName": "2efmcmpxopw9tb3p3mboaf2eg7bykpza.xls",
+          "subdir": "disk/65b",
+          "path": "files/attachments/disk/65b/2efmcmpxopw9tb3p3mboaf2eg7bykpza.xls",
+          "size": 29696,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 14774,
+          "physicalFileId": 21257,
+          "referenceType": "DISK_OBJECT",
+          "name": "выпуски окт 26.xls",
+          "storedName": "qv1psgcsg9zn3eix0q0e4n7a69o0905o.xls",
+          "subdir": "disk/e91",
+          "path": "files/attachments/disk/e91/qv1psgcsg9zn3eix0q0e4n7a69o0905o.xls",
+          "size": 31232,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 41977,
+          "name": "FILE_ID",
+          "value": "14773",
+          "json": null
+        },
+        {
+          "id": 41978,
+          "name": "FILE_ID",
+          "value": "14774",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "выпуски сент 26.xls (29 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14773&exact=N&fileName=%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B8%20%D1%81%D0%B5%D0%BD%D1%82%2026.xls\n\nвыпуски окт 26.xls (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14774&exact=N&fileName=%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B8%20%D0%BE%D0%BA%D1%82%2026.xls\nвыпуски сент 26.xls (29 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14773&exact=N&fileName=%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B8%20%D1%81%D0%B5%D0%BD%D1%82%2026.xls\n\nвыпуски окт 26.xls (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14774&exact=N&fileName=%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B8%20%D0%BE%D0%BA%D1%82%2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53370,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-18 12:49:15",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14775,
+          "physicalFileId": 21258,
+          "referenceType": "DISK_OBJECT",
+          "name": "Анализ начисленной зп октябрь 2026 с налогами.xls",
+          "storedName": "1vkciqwwf2xc5xeurymttl9xymh5dap9.xls",
+          "subdir": "disk/6b1",
+          "path": "files/attachments/disk/6b1/1vkciqwwf2xc5xeurymttl9xymh5dap9.xls",
+          "size": 73728,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 41979,
+          "name": "FILE_ID",
+          "value": "14775",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Анализ начисленной зп октябрь 2026 с налогами.xls (72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14775&exact=N&fileName=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%20%D0%BD%D0%B0%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B7%D0%BF%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026%20%D1%81%20%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0%D0%BC%D0%B8.xls\nАнализ начисленной зп октябрь 2026 с налогами.xls (72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14775&exact=N&fileName=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%20%D0%BD%D0%B0%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B7%D0%BF%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026%20%D1%81%20%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0%D0%BC%D0%B8.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53371,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-18 12:49:20",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14776,
+          "physicalFileId": 21259,
+          "referenceType": "DISK_OBJECT",
+          "name": "Анализ начисленной зп сентябрь 2026 с налогами.xls",
+          "storedName": "bpnan2i431oxj6n0d1rf0caq9kdtsasr.xls",
+          "subdir": "disk/ddb",
+          "path": "files/attachments/disk/ddb/bpnan2i431oxj6n0d1rf0caq9kdtsasr.xls",
+          "size": 76288,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 41980,
+          "name": "FILE_ID",
+          "value": "14776",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Анализ начисленной зп сентябрь 2026 с налогами.xls (74.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14776&exact=N&fileName=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%20%D0%BD%D0%B0%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B7%D0%BF%20%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026%20%D1%81%20%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0%D0%BC%D0%B8.xls\nАнализ начисленной зп сентябрь 2026 с налогами.xls (74.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14776&exact=N&fileName=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%20%D0%BD%D0%B0%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B7%D0%BF%20%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026%20%D1%81%20%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0%D0%BC%D0%B8.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55329,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-23 12:30:52",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15358,
+          "physicalFileId": 22150,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261123_123008.jpg",
+          "storedName": "cmn2ua9gbbaz1d3vg513aq509lsw35ce.jpg",
+          "subdir": "disk/51a",
+          "path": "files/attachments/disk/51a/cmn2ua9gbbaz1d3vg513aq509lsw35ce.jpg",
+          "size": 141097,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 15359,
+          "physicalFileId": 22152,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261123_122957.jpg",
+          "storedName": "c4xhu3c5nsh4f7qigi3ovsmhrwbxsn3p.jpg",
+          "subdir": "disk/7ac",
+          "path": "files/attachments/disk/7ac/c4xhu3c5nsh4f7qigi3ovsmhrwbxsn3p.jpg",
+          "size": 128054,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 15360,
+          "physicalFileId": 22154,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261123_123001.jpg",
+          "storedName": "6d88bj2c0usuymuhoy53kwq9tcxhqij0.jpg",
+          "subdir": "disk/f83",
+          "path": "files/attachments/disk/f83/6d88bj2c0usuymuhoy53kwq9tcxhqij0.jpg",
+          "size": 134655,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 43432,
+          "name": "FILE_ID",
+          "value": "15358",
+          "json": null
+        },
+        {
+          "id": 43433,
+          "name": "FILE_ID",
+          "value": "15359",
+          "json": null
+        },
+        {
+          "id": 43434,
+          "name": "FILE_ID",
+          "value": "15360",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "20261123_123008.jpg (137.79 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15358&exact=N&fileName=20261123_123008.jpg\n\n20261123_122957.jpg (125.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15359&exact=N&fileName=20261123_122957.jpg\n\n20261123_123001.jpg (131.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15360&exact=N&fileName=20261123_123001.jpg\n20261123_123008.jpg (137.79 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15358&exact=N&fileName=20261123_123008.jpg\n\n20261123_122957.jpg (125.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15359&exact=N&fileName=20261123_122957.jpg\n\n20261123_123001.jpg (131.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15360&exact=N&fileName=20261123_123001.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55910,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-24 12:51:34",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15506,
+          "physicalFileId": 22373,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261124_124314.jpg",
+          "storedName": "haeb2tpfo55mfelzpno4nxtkw92zjqlx.jpg",
+          "subdir": "disk/f4f",
+          "path": "files/attachments/disk/f4f/haeb2tpfo55mfelzpno4nxtkw92zjqlx.jpg",
+          "size": 131756,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 15507,
+          "physicalFileId": 22375,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261124_124308.jpg",
+          "storedName": "pg0d7f17z2aq24pibc6bpcmmry2azbmy.jpg",
+          "subdir": "disk/405",
+          "path": "files/attachments/disk/405/pg0d7f17z2aq24pibc6bpcmmry2azbmy.jpg",
+          "size": 116434,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 15508,
+          "physicalFileId": 22377,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261124_124242.jpg",
+          "storedName": "x2qbu27w3awgvjpnh0gmnybmusjuyh0l.jpg",
+          "subdir": "disk/a57",
+          "path": "files/attachments/disk/a57/x2qbu27w3awgvjpnh0gmnybmusjuyh0l.jpg",
+          "size": 129452,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 43881,
+          "name": "FILE_ID",
+          "value": "15506",
+          "json": null
+        },
+        {
+          "id": 43882,
+          "name": "FILE_ID",
+          "value": "15507",
+          "json": null
+        },
+        {
+          "id": 43883,
+          "name": "FILE_ID",
+          "value": "15508",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "20261124_124314.jpg (128.67 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15506&exact=N&fileName=20261124_124314.jpg\n\n20261124_124308.jpg (113.71 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15507&exact=N&fileName=20261124_124308.jpg\n\n20261124_124242.jpg (126.42 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15508&exact=N&fileName=20261124_124242.jpg\n20261124_124314.jpg (128.67 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15506&exact=N&fileName=20261124_124314.jpg\n\n20261124_124308.jpg (113.71 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15507&exact=N&fileName=20261124_124308.jpg\n\n20261124_124242.jpg (126.42 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15508&exact=N&fileName=20261124_124242.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56153,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 17:46:20",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15569,
+          "physicalFileId": 22473,
+          "referenceType": "DISK_OBJECT",
+          "name": "Штатное расписание на ноябрь 26.xls",
+          "storedName": "hu4buvog52rwxozehp3wmpake378mqvk.xls",
+          "subdir": "disk/3e4",
+          "path": "files/attachments/disk/3e4/hu4buvog52rwxozehp3wmpake378mqvk.xls",
+          "size": 39424,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 44071,
+          "name": "FILE_ID",
+          "value": "15569",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Штатное расписание на ноябрь 26.xls (38.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15569&exact=N&fileName=%D0%A8%D1%82%D0%B0%D1%82%D0%BD%D0%BE%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%2026.xls\nШтатное расписание на ноябрь 26.xls (38.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15569&exact=N&fileName=%D0%A8%D1%82%D0%B0%D1%82%D0%BD%D0%BE%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56475,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-25 13:17:33",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15630,
+          "physicalFileId": 22584,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261125_131426.jpg",
+          "storedName": "mnsz9yc30pvtzbu3mprfgsuxm91820ql.jpg",
+          "subdir": "disk/3f7",
+          "path": "files/attachments/disk/3f7/mnsz9yc30pvtzbu3mprfgsuxm91820ql.jpg",
+          "size": 119139,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 15631,
+          "physicalFileId": 22586,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261125_131419.jpg",
+          "storedName": "j9xuxce1hw3bkrcbrlmvhzd2u96s5cuw.jpg",
+          "subdir": "disk/cf6",
+          "path": "files/attachments/disk/cf6/j9xuxce1hw3bkrcbrlmvhzd2u96s5cuw.jpg",
+          "size": 98722,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 44315,
+          "name": "FILE_ID",
+          "value": "15630",
+          "json": null
+        },
+        {
+          "id": 44316,
+          "name": "FILE_ID",
+          "value": "15631",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "20261125_131426.jpg (116.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15630&exact=N&fileName=20261125_131426.jpg\n\n20261125_131419.jpg (96.41 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15631&exact=N&fileName=20261125_131419.jpg\n20261125_131426.jpg (116.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15630&exact=N&fileName=20261125_131426.jpg\n\n20261125_131419.jpg (96.41 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15631&exact=N&fileName=20261125_131419.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56514,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 14:30:43",
+      "text": "Валя, зайди, пожалуйста",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56617,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-25 16:09:49",
+      "text": "Вера, прошу подготовить приказ о проведение инвентаризации 27.11.2026",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56619,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-25 16:09:56",
+      "text": "Состав комиссии \n1 группа \nИнна Касьянчук\nКучугурова Снежана\nАвлохов Георгий\n2 группа\nНечаев Валентин\nМадаминжон Жураев\nАлександр Стадников",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56883,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-25 18:03:33",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15702,
+          "physicalFileId": 22691,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261125_180252.jpg",
+          "storedName": "yozir06cip3mp5w1w0qh9aybmc5nfgge.jpg",
+          "subdir": "disk/e7b",
+          "path": "files/attachments/disk/e7b/yozir06cip3mp5w1w0qh9aybmc5nfgge.jpg",
+          "size": 80329,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 44771,
+          "name": "FILE_ID",
+          "value": "15702",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "20261125_180252.jpg (78.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15702&exact=N&fileName=20261125_180252.jpg\n20261125_180252.jpg (78.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15702&exact=N&fileName=20261125_180252.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57605,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-27 10:41:17",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15955,
+          "physicalFileId": 23020,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261127_104035.jpg",
+          "storedName": "lferqlfz0absnct0swmg48ku12zjxw1o.jpg",
+          "subdir": "disk/2e7",
+          "path": "files/attachments/disk/2e7/lferqlfz0absnct0swmg48ku12zjxw1o.jpg",
+          "size": 169644,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 15956,
+          "physicalFileId": 23022,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261127_104020.jpg",
+          "storedName": "7m7d4y5vcr7uwmb84kx8xxlnlnoph4yk.jpg",
+          "subdir": "disk/82b",
+          "path": "files/attachments/disk/82b/7m7d4y5vcr7uwmb84kx8xxlnlnoph4yk.jpg",
+          "size": 145990,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 45302,
+          "name": "FILE_ID",
+          "value": "15955",
+          "json": null
+        },
+        {
+          "id": 45303,
+          "name": "FILE_ID",
+          "value": "15956",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "20261127_104035.jpg (165.67 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15955&exact=N&fileName=20261127_104035.jpg\n\n20261127_104020.jpg (142.57 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15956&exact=N&fileName=20261127_104020.jpg\n20261127_104035.jpg (165.67 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15955&exact=N&fileName=20261127_104035.jpg\n\n20261127_104020.jpg (142.57 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15956&exact=N&fileName=20261127_104020.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57664,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-27 12:55:54",
+      "text": "Пицца",
+      "attachments": [
+        {
+          "fileId": 15973,
+          "physicalFileId": 23041,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261127_125520.jpg",
+          "storedName": "2023t2tnx02mp3ylga2d3l4llk4dk2ii.jpg",
+          "subdir": "disk/070",
+          "path": "files/attachments/disk/070/2023t2tnx02mp3ylga2d3l4llk4dk2ii.jpg",
+          "size": 134053,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 45345,
+          "name": "FILE_ID",
+          "value": "15973",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Пицца\n20261127_125520.jpg (130.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15973&exact=N&fileName=20261127_125520.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

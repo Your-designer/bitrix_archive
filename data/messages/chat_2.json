@@ -1,0 +1,39 @@
+{
+  "messages": [
+    {
+      "id": 2,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-10 16:12:23",
+      "text": "Новости компании. Делитесь важными анонсами и новостями компании. Следите за актуальной информацией. Оставляйте реакции и обсуждайте публикации в комментариях",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3,
+          "name": "COMPONENT_ID",
+          "value": "GeneralChannelCreationMessage",
+          "json": null
+        },
+        {
+          "id": 4,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

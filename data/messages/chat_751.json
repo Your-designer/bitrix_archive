@@ -1,0 +1,178 @@
+{
+  "messages": [
+    {
+      "id": 13855,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 15:34:40",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/21/tasks/task/view/178/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10539,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17018,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 17:00:00",
+      "text": "[USER=17]Ирина Завьялова[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1787234400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1787234400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13441,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17029,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-19 17:06:01",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 4044,
+          "physicalFileId": 5452,
+          "referenceType": "DISK_OBJECT",
+          "name": "Копия Август 2026 корректировка (1).xlsx",
+          "storedName": "zmlqj15yztjjarr1iv80t24031ss11s2.xlsx",
+          "subdir": "disk/17b",
+          "path": "files/attachments/disk/17b/zmlqj15yztjjarr1iv80t24031ss11s2.xlsx",
+          "size": 571940,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        },
+        {
+          "fileId": 4043,
+          "physicalFileId": 5451,
+          "referenceType": "DISK_OBJECT",
+          "name": "Скан табеля август корректировка (1).pdf",
+          "storedName": "kuiempkdjaiy2purciv0k27hzr032ld9.pdf",
+          "subdir": "disk/fcf",
+          "path": "files/attachments/disk/fcf/kuiempkdjaiy2purciv0k27hzr032ld9.pdf",
+          "size": 229460,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 13448,
+          "name": "FILE_ID",
+          "value": "4044",
+          "json": null
+        },
+        {
+          "id": 13449,
+          "name": "FILE_ID",
+          "value": "4043",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Копия Август 2026 корректировка (1).xlsx (558.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4044&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%202026%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%281%29.xlsx\n\nСкан табеля август корректировка (1).pdf (224.08 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4043&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8F%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%281%29.pdf\nСкан табеля август корректировка (1).pdf (224.08 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4043&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8F%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%281%29.pdf\n\nКопия Август 2026 корректировка (1).xlsx (558.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4044&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%202026%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%281%29.xlsx\nСкан табеля август корректировка (1).pdf (224.08 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4043&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8F%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%281%29.pdf\n\nКопия Август 2026 корректировка (1).xlsx (558.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4044&exact=N&fileName=%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%202026%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%281%29.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17030,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 17:06:02",
+      "text": "[USER=17]Ирина Завьялова[/USER] начала выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13450,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17031,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 17:06:03",
+      "text": "[USER=17]Ирина Завьялова[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13451,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

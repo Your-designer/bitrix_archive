@@ -1,0 +1,106 @@
+
+{
+    "employeeId": 2,
+    "chats": [
+        {
+            "id": 101,
+            "type": "private",
+            "title": "Александр Петров",
+            "participants": [
+                {"id": 1, "name": "Александр Петров"},
+                {"id": 2, "name": "Дмитрий Иванов"}
+            ],
+            "messageCount": 4,
+            "lastMessage": {
+                "author": "Дмитрий Иванов",
+                "text": "Посмотрел документы. Есть несколько замечаний.",
+                "date": "2026-11-13T09:20:00"
+            },
+            "messagesUrl": "data/messages/chat_101.json"
+        },
+        {
+            "id": 102,
+            "type": "group",
+            "title": "Рабочая группа",
+            "participants": [
+                {"id": 1, "name": "Александр Петров"},
+                {"id": 2, "name": "Дмитрий Иванов"},
+                {"id": 3, "name": "Елена Смирнова"},
+                {"id": 4, "name": "Сергей Козлов"}
+            ],
+            "messageCount": 3,
+            "lastMessage": {
+                "author": "Сергей Козлов",
+                "text": "Отправил обновлённую таблицу.",
+                "date": "2026-11-14T10:05:00"
+            },
+            "messagesUrl": "data/messages/chat_102.json"
+        },
+        {
+            "id": 103,
+            "type": "private",
+            "title": "Дмитрий Иванов",
+            "participants": [
+                {"id": 1, "name": "Александр Петров"},
+                {"id": 2, "name": "Дмитрий Иванов"}
+            ],
+            "messageCount": 2,
+            "lastMessage": {
+                "author": "Александр Петров",
+                "text": "Хорошо, тогда вернёмся к этому вопросу завтра.",
+                "date": "2026-11-20T14:45:00"
+            },
+            "messagesUrl": "data/messages/chat_103.json"
+        },
+        {
+            "id": 104,
+            "type": "group",
+            "title": "Обсуждение проекта",
+            "participants": [
+                {"id": 1, "name": "Александр Петров"},
+                {"id": 2, "name": "Дмитрий Иванов"},
+                {"id": 3, "name": "Елена Смирнова"}
+            ],
+            "messageCount": 2,
+            "lastMessage": {
+                "author": "Елена Смирнова",
+                "text": "Со своей стороны подготовила все необходимые материалы.",
+                "date": "2026-11-24T16:35:00"
+            },
+            "messagesUrl": "data/messages/chat_104.json"
+        },
+        {
+            "id": 105,
+            "type": "private",
+            "title": "Елена Смирнова",
+            "participants": [
+                {"id": 2, "name": "Дмитрий Иванов"},
+                {"id": 3, "name": "Елена Смирнова"}
+            ],
+            "messageCount": 12,
+            "lastMessage": {
+                "author": "Елена Смирнова",
+                "text": "Отлично, тогда завтра передам финальную версию.",
+                "date": "2026-11-26T16:40:00"
+            },
+            "messagesUrl": "data/messages/chat_105.json"
+        },
+        {
+            "id": 106,
+            "type": "group",
+            "title": "Запуск нового направления",
+            "participants": [
+                {"id": 2, "name": "Дмитрий Иванов"},
+                {"id": 3, "name": "Елена Смирнова"},
+                {"id": 4, "name": "Сергей Козлов"}
+            ],
+            "messageCount": 16,
+            "lastMessage": {
+                "author": "Дмитрий Иванов",
+                "text": "Хорошо, зафиксировал. На следующей неделе начинаем.",
+                "date": "2026-11-27T17:15:00"
+            },
+            "messagesUrl": "data/messages/chat_106.json"
+        }
+    ]
+}

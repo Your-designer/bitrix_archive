@@ -1,0 +1,40 @@
+
+{
+    "employeeId": 1,
+    "chats": [
+        {
+            "id": 101,
+            "type": "private",
+            "title": "Александр Петров",
+            "participants": [
+                {"id": 1, "name": "Александр Петров"},
+                {"id": 2, "name": "Дмитрий Иванов"}
+            ],
+            "messageCount": 4,
+            "lastMessage": {
+                "author": "Дмитрий Иванов",
+                "text": "Посмотрел документы. Есть несколько замечаний.",
+                "date": "2026-11-13T09:20:00"
+            },
+            "messagesUrl": "data/messages/chat_101.json"
+        },
+        {
+            "id": 102,
+            "type": "group",
+            "title": "Рабочая группа",
+            "participants": [
+                {"id": 1, "name": "Александр Петров"},
+                {"id": 2, "name": "Дмитрий Иванов"},
+                {"id": 3, "name": "Елена Смирнова"},
+                {"id": 4, "name": "Сергей Козлов"}
+            ],
+            "messageCount": 3,
+            "lastMessage": {
+                "author": "Сергей Козлов",
+                "text": "Отправил обновлённую таблицу.",
+                "date": "2026-11-14T10:05:00"
+            },
+            "messagesUrl": "data/messages/chat_102.json"
+        }
+    ]
+}

@@ -1,0 +1,222 @@
+{
+  "messages": [
+    {
+      "id": 31126,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-22 13:38:16",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/16/tasks/task/view/369/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25561,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31128,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-22 13:38:16",
+      "text": "[USER=10]Анастасия Ананьина[/USER] добавила соисполнителя(ей) [USER=21]Артур Хачиров[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25564,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31134,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-22 13:38:51",
+      "text": "Док-ты в отдел кадров предоставлен.  Направление в МО выдано.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31135,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-22 13:39:23",
+      "text": "[USER=19]Анна Самойлова[/USER] прошу приступить к оформлению сотрудника на работу. Заявление и док-ты во вложении",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31136,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-22 13:39:26",
+      "text": "[USER=10]Анастасия Ананьина[/USER] начала выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25575,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32127,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-24 13:35:48",
+      "text": "[USER=19]Анна Самойлова[/USER] завершил задачу и отправил еë на проверку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26271,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32128,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-24 13:35:49",
+      "text": "[USER=19]Анна Самойлова[/USER] выполнил чек-лист Чек-лист 1",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26272,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33448,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-28 14:47:52",
+      "text": "[USER=19]Анна Самойлова[/USER] принял задачу и завершил еë",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27357,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

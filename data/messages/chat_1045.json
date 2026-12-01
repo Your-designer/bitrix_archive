@@ -1,0 +1,1701 @@
+{
+  "messages": [
+    {
+      "id": 31854,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-23 23:25:44",
+      "text": "[USER=12][/USER] создал(а) коллабу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26100,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31855,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-23 23:26:34",
+      "text": "[USER=12][/USER] добавил(а) сотрудников [USER=13][/USER], [USER=20][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26101,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31859,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-23 23:27:00",
+      "text": "[USER=12][/USER] отправил(а) приглашение гостю leonenko@bonumfood.ru",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26110,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31862,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-23 23:30:46",
+      "text": "Запись и решения по совещанию сегодня",
+      "attachments": [
+        {
+          "fileId": 8059,
+          "physicalFileId": 11326,
+          "referenceType": "DISK_OBJECT",
+          "name": "совещание финансы 23 09 2026.docx",
+          "storedName": "8y1utbolo6gf4egti1gn4ylusngrlyjv.docx",
+          "subdir": "disk/ea1",
+          "path": "files/attachments/disk/ea1/8y1utbolo6gf4egti1gn4ylusngrlyjv.docx",
+          "size": 20401,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 26117,
+          "name": "FILE_ID",
+          "value": "8059",
+          "json": null
+        },
+        {
+          "id": 26118,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 26119,
+          "name": "DATE_TS",
+          "value": "1790179200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Запись и решения по совещанию сегодня\nсовещание финансы 23 09 2026.docx (19.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8059&exact=N&fileName=%D1%81%D0%BE%D0%B2%D0%B5%D1%89%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D1%8B%2023%2009%202026.docx\nсовещание финансы 23 09 2026.docx (19.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8059&exact=N&fileName=%D1%81%D0%BE%D0%B2%D0%B5%D1%89%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D1%8B%2023%2009%202026.docx\nсовещание финансы 23 09 2026.docx (19.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8059&exact=N&fileName=%D1%81%D0%BE%D0%B2%D0%B5%D1%89%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D1%8B%2023%2009%202026.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33108,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-27 15:08:33",
+      "text": "https://docs.google.com/spreadsheets/d/1UIvKqn-ojn77rCqAJoV0SvL40VG9bxWs/edit?usp=sharing&ouid=107620220072411632711&rtpof=true&sd=true\n\nВсем, добрый день!\n\nПо этой ссылке - файл «Финотчёты_Бонум_Фуд_2026». Вся компания собрана в одном месте: план и факт по каждому месяцу, от отрузок по проектам до денег на счёте.\n\nЧТО УЖЕ ЕСТЬ\n• PL, баланс и ДДС — план/факт помесячно. ДДС сверен с «Моё Дело» до рубля, а сверка «ДДС — PL — баланс» показывает, где прибыль расходится с деньгами.\n• Продажи и доходность по 51 проекту, ФОТ и штат, OPEX, CAPEX, дебиторка, юнит-экономика, помещения, автоматические проверки.\n\nЧЕГО ПОКА НЕТ\n• Планирования от ассортимента: клиент × SKU → выручка, себестоимость по техкартам и нормативам ФОТ. (этот блок предстоит доделать)\n• Физики: загрузка линий, склады в паллетах, логистика.(Частично сделано: каркас есть, нужно наполнить реальными данными и довести до SKU)\n• Прогноза ДДС и бюджета на 2027 год.(структура готова, нужно заполнить)\n• Регламента ежемесячного закрытия. (регламент прописан, нужно утвердить и начать соблюдать)\n\nЧТО НУЖНО ОТ КАЖДОГО\nутвердить файл как основной управленческий отчёт и календарь закрытия месяца: выгрузки из 1С к 5-му числу, отчёт к 10-му. \n\nВера — ответить по записке: фудкост I квартала, оформление выпуска по факту, газ, расхождения ОСВ и баланса. Провести инвентаризацию ГП и упаковки на 30.09. Дать балансы на 01.01–01.06, ДДС за август–сентябрь и реестр фактора.\n\nПредлагаю встретиться на 1ч на этой неделе: пройду по файлу и договоримся о сроках. Через месяц такой отчёт будет выходить автоматически каждый месяц.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27029,
+          "name": "DATE_TEXT",
+          "value": "месяцу",
+          "json": null
+        },
+        {
+          "id": 27030,
+          "name": "DATE_TS",
+          "value": "1790784000",
+          "json": null
+        },
+        {
+          "id": 27031,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33111,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-27 15:11:10",
+      "text": "Этот же файл в excel",
+      "attachments": [
+        {
+          "fileId": 8405,
+          "physicalFileId": 11882,
+          "referenceType": "DISK_OBJECT",
+          "name": "Финотчёты_Бонум_Фуд_2026_CL_4.xlsx",
+          "storedName": "yc8sr57last3vsxxon067o41lqcoha06.xlsx",
+          "subdir": "disk/da3",
+          "path": "files/attachments/disk/da3/yc8sr57last3vsxxon067o41lqcoha06.xlsx",
+          "size": 547252,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 27032,
+          "name": "FILE_ID",
+          "value": "8405",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Этот же файл в excel\nФинотчёты_Бонум_Фуд_2026_CL_4.xlsx (534.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8405&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_4.xlsx\nФинотчёты_Бонум_Фуд_2026_CL_4.xlsx (534.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8405&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_4.xlsx\nФинотчёты_Бонум_Фуд_2026_CL_4.xlsx (534.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8405&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_4.xlsx\nФинотчёты_Бонум_Фуд_2026_CL_4.xlsx (534.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8405&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_4.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33396,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-28 13:46:40",
+      "text": "[USER=12][/USER] отправил(а) приглашение гостю lleon01@yandex.ru",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27298,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35574,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-10-03 07:16:26",
+      "text": "[USER=all]Все[/USER] доброе утро! Один из потенциальных инвесторов запросил следующее: \n\nПосмотрел. Нет параметров сделки. Просишь 100 млн, но за какую долю, по какой оценке, какой инструмент и какой возврат/выход. \n• Мощность vs прогноз выручки. Раунд I обещает выход на 100 млн ₽/мес (1,2 млрд/год run-rate), но прогноз 2026 — 700 млн. Раунд II — 300 млн/мес (3,6 млрд/год), а выручка 2028 — 1,6 млрд, 2030 — 3,1 млрд. То есть заявленные мощности сильно опережают продажи — либо недозагрузка, либо цифры единиц/сутки завышены. Нужна сверка загрузки.\n• Скачок маржи 5% → 23%. Вся стоимость проекта — в этом фантастическом росте. EBITDA 2025 ~5%, чистая ~0,8%. Устойчивость 22% операционной маржи в этом сегменте требует доказательства (чем докажите) и сценария при инфляции сырья.\n• прибыль сегодня. На 315 млн выручки — операционная +6,2%, EBITDA ~17-19,5 млн, чистая 2,5 млн. Пока бизнес почти на грани; ценность целиком в твоей вере и твоем прогнозе.\n• Слабо показаны конкуренты (кто они и что с ними). Перечислены клиенты, но не конкуренты (в т.ч. СТМ самих сетей и крупные производители — Мираторг тут и клиент, и потенциальный конкурент). УТП «баланс традиций и инноваций» — не ров.\n\nЕще нужно:\n• Параметры сделки: оценка, доля, инструмент, права инвестора, выход.\n• Аудированная/управленческая отчётность (и преемственность ИП → ООО).\n• Сверку «мощность (единиц/сутки) → загрузка → выручка» по годам.\n• Модель маржи с чувствительностью к цене сырья и загрузке.\n• Карту конкурентов и обоснование удержания полки в сетях.\n• Контрактную базу с сетями (сроки, объёмы, условия оплаты, эксклюзив).\n\nВопросы хорошие и нам следует для себя ответить на эти вопросы!\n\nИнвестор 7 октября будет в Москве, надо подготовить ответы.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28933,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 28934,
+          "name": "DATE_TS",
+          "value": "1791043200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36210,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-06 00:14:26",
+      "text": "Бюджет 2026 - последняя версия.\nДоходная часть - до сентября факт, окт-дек - план на основе позиций, которые сейчас в стадии заведения у Елены и Сергея.\nТеперь нужно понять насколько производственные мощности, структура и ресурсы готовы к росту и где узкие места.",
+      "attachments": [
+        {
+          "fileId": 9318,
+          "physicalFileId": 13159,
+          "referenceType": "DISK_OBJECT",
+          "name": "Финотчёты_Бонум_Фуд_2026_CL_20.xlsx",
+          "storedName": "fpqx8ggde9vgqlokjq31m4q8rn59q9ep.xlsx",
+          "subdir": "disk/52a",
+          "path": "files/attachments/disk/52a/fpqx8ggde9vgqlokjq31m4q8rn59q9ep.xlsx",
+          "size": 923205,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 29456,
+          "name": "FILE_ID",
+          "value": "9318",
+          "json": null
+        },
+        {
+          "id": 29457,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Бюджет 2026 - последняя версия.\nФинотчёты_Бонум_Фуд_2026_CL_20.xlsx (901.57 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9318&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_20.xlsx\nФинотчёты_Бонум_Фуд_2026_CL_20.xlsx (901.57 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9318&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_20.xlsx\nФинотчёты_Бонум_Фуд_2026_CL_20.xlsx (901.57 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9318&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_20.xlsx\nФинотчёты_Бонум_Фуд_2026_CL_20.xlsx (901.57 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9318&exact=N&fileName=%D0%A4%D0%B8%D0%BD%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B_%D0%91%D0%BE%D0%BD%D1%83%D0%BC_%D0%A4%D1%83%D0%B4_2026_CL_20.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38146,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-10 18:35:05",
+      "text": "Здесь последняя версия финотчета 2026: https://docs.google.com/spreadsheets/d/1g4QV7HTNWnhKTpF6CbHmOlNbZEllDRviHM_kmOb7OMw/edit?usp=sharing\n\nПредлагаю итоги сентября смотреть уже в этом формате. \n[USER=13]Вера Батиева[/USER] на этой неделе давай доделаем пожалуйста PL, балансы и ФОТ - присылай, я закачаю в этот файл.\nДДС доделай в МД - я закачаю оттуда.\n\nПредлагаю на пт 16/10 назначить обсуждение цифр сентября.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30814,
+          "name": "REPLY_ID",
+          "value": "36210",
+          "json": null
+        },
+        {
+          "id": 30815,
+          "name": "DATE_TEXT",
+          "value": "неделе",
+          "json": null
+        },
+        {
+          "id": 30816,
+          "name": "DATE_TS",
+          "value": "1791734400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38148,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-10-10 18:57:41",
+      "text": "Давай",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30817,
+          "name": "REPLY_ID",
+          "value": "38146",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39160,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-14 15:06:56",
+      "text": "[USER=13]Вера Батиева[/USER]  пришли пожалуйста сюда нашу официальную отчетность последнюю которую мы сдавали",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39167,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-14 15:27:54",
+      "text": "[USER=12][/USER] скопировал(а) ссылку на приглашение в коллабу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31482,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39171,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-14 15:32:00",
+      "text": "[USER=12][/USER] исключил(а) leonenko@bonumfood.ru из коллабы",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31483,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39172,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-14 15:32:06",
+      "text": "[USER=12][/USER] исключил(а) lleon01@yandex.ru из коллабы",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31484,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39173,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-14 15:32:12",
+      "text": "[USER=12][/USER] скопировал(а) ссылку на приглашение в коллабу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31485,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40918,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-18 21:30:20",
+      "text": "------------------------------------------------------\nАлександр Цаголов [14.10.2026] #chat1045/39160\n[USER=13]Вера Батиева[/USER]  пришли пожалуйста сюда нашу официальную отчетность последнюю которую мы сдавали\n------------------------------------------------------\n[USER=12][/USER] создал [URL=https://crm.bonumfood.ru/company/personal/user/0/tasks/task/view/412/]задачу[/URL] на основании [CONTEXT=chat1045/39160]сообщения[/CONTEXT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32798,
+          "name": "CLASS",
+          "value": "bx-messenger-content-item-system",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45285,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-28 19:37:18",
+      "text": "[USER=12][/USER] добавил(а) сотрудника [USER=99][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36067,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46888,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 18:52:58",
+      "text": "[USER=12]Александр Цаголов[/USER] , [USER=99]Anton Leonenko[/USER] Добрый вечер, коллеги! Банк ВТБ, для принятия решения о выдаче нам кредита, запросил налоговые декларации за 25 года от ИП Леоненко и ИП Цаголов. Выложите, пожалуйста, их сюда, чтобы я могла оперативно предоставить банку запрошенные данные. Спасибо!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46917,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-03 00:01:59",
+      "text": "Есть такая, но без отметки налоговой. С отметкой - наверное нужно заказывать.",
+      "attachments": [
+        {
+          "fileId": 12787,
+          "physicalFileId": 18241,
+          "referenceType": "DISK_OBJECT",
+          "name": "ИП ЦАГОЛОВ АЛЕКСАНДР ГЕОРГИЕВИЧ декларация по УСН за 2025 год.pdf",
+          "storedName": "cdsptu2c480c8b7n1ltsygmalw0qiy9i.pdf",
+          "subdir": "disk/0a7",
+          "path": "files/attachments/disk/0a7/cdsptu2c480c8b7n1ltsygmalw0qiy9i.pdf",
+          "size": 178307,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 37164,
+          "name": "FILE_ID",
+          "value": "12787",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Есть такая, но без отметки налоговой. С отметкой - наверное нужно заказывать.\nИП ЦАГОЛОВ АЛЕКСАНДР ГЕОРГИЕВИЧ декларация по УСН за 2025 год.pdf (174.13 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12787&exact=N&fileName=%D0%98%D0%9F%20%D0%A6%D0%90%D0%93%D0%9E%D0%9B%D0%9E%D0%92%20%D0%90%D0%9B%D0%95%D0%9A%D0%A1%D0%90%D0%9D%D0%94%D0%A0%20%D0%93%D0%95%D0%9E%D0%A0%D0%93%D0%98%D0%95%D0%92%D0%98%D0%A7%20%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D0%A3%D0%A1%D0%9D%20%D0%B7%D0%B0%202025%20%D0%B3%D0%BE%D0%B4.pdf\nИП ЦАГОЛОВ АЛЕКСАНДР ГЕОРГИЕВИЧ декларация по УСН за 2025 год.pdf (174.13 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12787&exact=N&fileName=%D0%98%D0%9F%20%D0%A6%D0%90%D0%93%D0%9E%D0%9B%D0%9E%D0%92%20%D0%90%D0%9B%D0%95%D0%9A%D0%A1%D0%90%D0%9D%D0%94%D0%A0%20%D0%93%D0%95%D0%9E%D0%A0%D0%93%D0%98%D0%95%D0%92%D0%98%D0%A7%20%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D0%A3%D0%A1%D0%9D%20%D0%B7%D0%B0%202025%20%D0%B3%D0%BE%D0%B4.pdf\nИП ЦАГОЛОВ АЛЕКСАНДР ГЕОРГИЕВИЧ декларация по УСН за 2025 год.pdf (174.13 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12787&exact=N&fileName=%D0%98%D0%9F%20%D0%A6%D0%90%D0%93%D0%9E%D0%9B%D0%9E%D0%92%20%D0%90%D0%9B%D0%95%D0%9A%D0%A1%D0%90%D0%9D%D0%94%D0%A0%20%D0%93%D0%95%D0%9E%D0%A0%D0%93%D0%98%D0%95%D0%92%D0%98%D0%A7%20%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D0%A3%D0%A1%D0%9D%20%D0%B7%D0%B0%202025%20%D0%B3%D0%BE%D0%B4.pdf\nИП ЦАГОЛОВ АЛЕКСАНДР ГЕОРГИЕВИЧ декларация по УСН за 2025 год.pdf (174.13 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12787&exact=N&fileName=%D0%98%D0%9F%20%D0%A6%D0%90%D0%93%D0%9E%D0%9B%D0%9E%D0%92%20%D0%90%D0%9B%D0%95%D0%9A%D0%A1%D0%90%D0%9D%D0%94%D0%A0%20%D0%93%D0%95%D0%9E%D0%A0%D0%93%D0%98%D0%95%D0%92%D0%98%D0%A7%20%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D0%A3%D0%A1%D0%9D%20%D0%B7%D0%B0%202025%20%D0%B3%D0%BE%D0%B4.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46919,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-03 00:02:56",
+      "text": "Так а как ты ее сдавал то",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47011,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-03 09:42:57",
+      "text": "На почте россии",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47023,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-11-03 10:09:48",
+      "text": "Добрый день. Зачем ВТБ налоговая декларация ИП Леоненко?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47035,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-03 10:28:04",
+      "text": "Добрый день, Антон! Я не задавала банку вопрос об их мотивации, но мне кажется это достаточно очевидно - важно убедиться в отсутствии   Серьезных убытков у собственников",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47266,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-11-03 16:34:45",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 12937,
+          "physicalFileId": 18456,
+          "referenceType": "DISK_OBJECT",
+          "name": "Декларация ИП Леоненко за 25 год-2_1.pdf",
+          "storedName": "23z63zxztoh1drqavy8tleacrt3yr6le.pdf",
+          "subdir": "disk/53f",
+          "path": "files/attachments/disk/53f/23z63zxztoh1drqavy8tleacrt3yr6le.pdf",
+          "size": 218344,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 37410,
+          "name": "FILE_ID",
+          "value": "12937",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Декларация ИП Леоненко за 25 год-2_1.pdf (213.23 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12937&exact=N&fileName=%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%98%D0%9F%20%D0%9B%D0%B5%D0%BE%D0%BD%D0%B5%D0%BD%D0%BA%D0%BE%20%D0%B7%D0%B0%2025%20%D0%B3%D0%BE%D0%B4-2_1.pdf\nДекларация ИП Леоненко за 25 год-2_1.pdf (213.23 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12937&exact=N&fileName=%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%98%D0%9F%20%D0%9B%D0%B5%D0%BE%D0%BD%D0%B5%D0%BD%D0%BA%D0%BE%20%D0%B7%D0%B0%2025%20%D0%B3%D0%BE%D0%B4-2_1.pdf\nДекларация ИП Леоненко за 25 год-2_1.pdf (213.23 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12937&exact=N&fileName=%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%98%D0%9F%20%D0%9B%D0%B5%D0%BE%D0%BD%D0%B5%D0%BD%D0%BA%D0%BE%20%D0%B7%D0%B0%2025%20%D0%B3%D0%BE%D0%B4-2_1.pdf\nДекларация ИП Леоненко за 25 год-2_1.pdf (213.23 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12937&exact=N&fileName=%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%98%D0%9F%20%D0%9B%D0%B5%D0%BE%D0%BD%D0%B5%D0%BD%D0%BA%D0%BE%20%D0%B7%D0%B0%2025%20%D0%B3%D0%BE%D0%B4-2_1.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47267,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-11-03 16:34:57",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 12938,
+          "physicalFileId": 18457,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "fsrd40h6oob01713lmgfrribsc8ddhwo.png",
+          "subdir": "disk/1d4",
+          "path": "files/attachments/disk/1d4/fsrd40h6oob01713lmgfrribsc8ddhwo.png",
+          "size": 343735,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 37411,
+          "name": "FILE_ID",
+          "value": "12938",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "image.png (335.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12938&exact=N&fileName=image.png\nimage.png (335.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12938&exact=N&fileName=image.png\nimage.png (335.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12938&exact=N&fileName=image.png\nimage.png (335.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12938&exact=N&fileName=image.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47268,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-11-03 16:35:06",
+      "text": "отправлял почтой РФ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47285,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-03 17:09:46",
+      "text": "СПАСИБО!!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47311,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-03 18:04:24",
+      "text": "У меня такой тоже есть)",
+      "attachments": [
+        {
+          "fileId": 12944,
+          "physicalFileId": 18469,
+          "referenceType": "DISK_OBJECT",
+          "name": "c64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg",
+          "storedName": "f2e1j0lg70f1420ifn3ff8q6srt2z5w3",
+          "subdir": "disk/5fc",
+          "path": "files/attachments/disk/5fc/f2e1j0lg70f1420ifn3ff8q6srt2z5w3",
+          "size": 96181,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 37442,
+          "name": "FILE_ID",
+          "value": "12944",
+          "json": null
+        },
+        {
+          "id": 37522,
+          "name": "LIKE",
+          "value": "13",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "У меня такой тоже есть)\nc64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg (93.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12944&exact=N&fileName=c64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg\nc64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg (93.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12944&exact=N&fileName=c64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg\nc64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg (93.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12944&exact=N&fileName=c64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg\nc64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg (93.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12944&exact=N&fileName=c64e5dc4ed13afdd467608f5b85bd8af89bb3d8a0cd7bba02c6cce846ff20c89.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47676,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-04 21:43:27",
+      "text": "Здесь последние версии документов:\n1) платежный календарь на 13 недель:\nhttps://docs.google.com/spreadsheets/d/1W6clCmMMO3BSnZHBvLPQAKV4ZmGtULs6jLuWs2U_BMA/edit?usp=sharing\nон максимально актуализирован на сегодня + в него добавились факты за предыдущие 13 недель\n2) финочтеты: https://docs.google.com/spreadsheets/d/1KPFggwj7wIBWoV9ZUM_a6XzLX6tZ8qQvHUtCV1N90BA/edit?usp=sharing\nв нем пессимизировал ноябрь и декабрь (теперь 40 и 50 млн вместо 50 и 80)\nПлатежный календарь увязан с планом продаж из финотчетов.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37759,
+          "name": "DATE_TEXT",
+          "value": "недель",
+          "json": null
+        },
+        {
+          "id": 37760,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 37761,
+          "name": "DATE_TS",
+          "value": "1793980800",
+          "json": null
+        },
+        {
+          "id": 37762,
+          "name": "DATE_TS",
+          "value": "1793808000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49252,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-08 23:42:10",
+      "text": "Коллеги, добрый день!\n\nВ пятницу обсудили с Антоном и Верой учёт излишков и недостач. Ниже итоги и моё предложение по PL.\n\n1. Проблема\nИзлишки и недостачи по факту расходятся и с бухучётом в 1С, и с управленческим учётом (январь–сентябрь):\n– по факту (сличительные ведомости): излишки 4,0 млн, недостачи 6,9 млн, итог −2,9 млн;\n– в 1С: излишки 6,4 млн сразу приняты в доход, а из недостач 9,3 млн в расход списано только 2,2 млн, остальные 7,1 млн лежат на счёте 94. В итоге в прибыли 1С вместо −2,9 стоит +4,2 млн;\n– в управленческом PL излишки и недостачи свёрнуты в одну строку, итог −0,25 млн.\nСводная таблица — на листе «Инвентаризации_сводка». https://docs.google.com/spreadsheets/d/1KPFggwj7wIBWoV9ZUM_a6XzLX6tZ8qQvHUtCV1N90BA/edit?usp=sharing\n\n2. Пояснение Веры\nПо количеству данные 1С верные, а по стоимости есть большие расхождения, в основном по списанию готовой продукции. В 1С ГП списывается по полной себестоимости (счёт 20: фудкост, упаковка, ФОТ ЛП, аренда цеха, амортизация и др.), а в управленке — только по фудкосту и упаковке.\n\nВторая проблема: в PL сырьё и упаковка считаются по отгруженной продукции (списание по ТТК), а ФОТ ЛП и остальные затраты — по начисленным за месяц. Раньше почти всё произведённое сразу отгружали. С переходом на заморозку между выпуском и отгрузкой появляется лаг, и подход к учёту готовой продукции нужно менять. Вопрос обсудили, но решение не зафиксировали.\n\n3. Предложение\n– ГП, оставшуюся на складе в конце месяца, оцениваем по себестоимости: сырьё + упаковка + ФОТ ЛП по нормативу (сейчас 0,46 ₽ ФОТ на 1 ₽ сырья, пересматриваем раз в квартал);\n– в PL фудкост и ФОТ ЛП показываем начисленными и отдельной строкой со знаком минус вычитаем часть, ушедшую в неотгруженную продукцию;\n– недостачи и списания ГП списываем отдельной строкой «Потери ГП» по той же себестоимости;\n– перерасход или экономия ФОТ против норматива остаётся в PL своего месяца.\nОснова расчёта — данные 1С в штуках: выпуск, реализация, недостачи ГП и списание сырья в производство. Их нужно каждый месяц вносить в блок «Данные 1С» внизу листа.\n\nНа словах выглядит сложно, но на листе «PL_новый» в файле Финотчёты всё видно наглядно: https://docs.google.com/spreadsheets/d/1KPFggwj7wIBWoV9ZUM_a6XzLX6tZ8qQvHUtCV1N90BA/edit?usp=sharing. \nСтарый PL сохранён рядом для сравнения.\n\nДругие изменения в новом PL:\n– лизинг оборудования и транспорта перенесён ниже EBITDA (МСФО 16);\n– аренда разбита на помещение и коммунальные платежи (по актам ВИЛС);\n– постоянные затраты перестроены по структуре, согласованной с Моё Дело;\n– добавлен показатель «транспорт с лизингом, % к выручке».\n\n4. Сроки\nС Верой договорились, что PL делаем на этой неделе. В понедельник к вечеру Вера назовёт дату готовности: она зависит от расчётов по ФОТ. Не дожидаясь их, Вера параллельно делает в PL всё, кроме ФОТ.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39085,
+          "name": "DATE_TEXT",
+          "value": "пятницу",
+          "json": null
+        },
+        {
+          "id": 39086,
+          "name": "DATE_TS",
+          "value": "1794585600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49274,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-09 08:45:30",
+      "text": "[USER=all]Все[/USER] доброе утро!\nСегодня можем созвониться обсудить!\n[USER=13]Вера Батиева[/USER] тут нужно от тебя много пояснений. Зачем нам прибыль 4,2 млн вместо убытка 2,9 млн?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39093,
+          "name": "DATE_TEXT",
+          "value": "утро!\nСегодня",
+          "json": null
+        },
+        {
+          "id": 39094,
+          "name": "DATE_TS",
+          "value": "1794204000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49416,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-09 13:41:39",
+      "text": "Всем привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49425,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-09 13:53:00",
+      "text": "Так я все в пятницу пояснила абсолютно все - прям разжевала, причем не в первый раз...",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39202,
+          "name": "DATE_TEXT",
+          "value": "пятницу",
+          "json": null
+        },
+        {
+          "id": 39203,
+          "name": "DATE_TS",
+          "value": "1794585600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51380,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-13 10:06:26",
+      "text": "⚠ Всем привет, \nУ нас остался нерешенным важный вопрос - учет готовой продукции в управленческом учете. Без решения не можем доделать ОПИУ с Моим Делом и у нашем текущем учете возникают нестыковки. \nНужно определиться по какой стоимости учитываем гп \n- по себестоимости сырья и упаковки,\n- или + ФОТ\n- или + другие производственные расходы\nи к этому вопросу привязаны другие: переоценка, уценка, списания и недостачи и возврат гп, \nПросьба ознакомиться с моим предложением - вордовский файл. Во втором файле - пример с цифрами.\nПредлагаю обсудить на примере октябрьского ОПИУ,\n[USER=13]Вера Батиева[/USER]  когда он будет готов?",
+      "attachments": [
+        {
+          "fileId": 14223,
+          "physicalFileId": 20420,
+          "referenceType": "DISK_OBJECT",
+          "name": "Пример_учёта_ГП_4.xlsx",
+          "storedName": "ottisb55unsknx328wamb7dhlb7zrvxg.xlsx",
+          "subdir": "disk/30f",
+          "path": "files/attachments/disk/30f/ottisb55unsknx328wamb7dhlb7zrvxg.xlsx",
+          "size": 16013,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        },
+        {
+          "fileId": 14224,
+          "physicalFileId": 20421,
+          "referenceType": "DISK_OBJECT",
+          "name": "Учёт_ГП_предложение_4.docx",
+          "storedName": "kg6yttfclktstsyot42zk0ii9tduywai.docx",
+          "subdir": "disk/0bc",
+          "path": "files/attachments/disk/0bc/kg6yttfclktstsyot42zk0ii9tduywai.docx",
+          "size": 31926,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 40600,
+          "name": "FILE_ID",
+          "value": "14223",
+          "json": null
+        },
+        {
+          "id": 40601,
+          "name": "FILE_ID",
+          "value": "14224",
+          "json": null
+        },
+        {
+          "id": 40602,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "⚠ Всем привет, \nУ нас остался нерешенным важный вопрос - учет готовой продукции в управленческом учете. Без решения не можем доделать ОПИУ с Моим Делом и у нашем текущем учете возникают нестыковки. \nНужно определиться по какой стоимости учитываем гп \n- по себестоимости сырья и упаковки,\n- или + ФОТ\n- или + другие производственные расходы\nи к этому вопросу привязаны другие: переоценка, уценка, списания и недостачи и возврат гп, Предлагаю обсудить на примере октябрьского ОПИУ,\nПример_учёта_ГП_4.xlsx (15.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14223&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%93%D0%9F_4.xlsx\n\nУчёт_ГП_предложение_4.docx (31.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14224&exact=N&fileName=%D0%A3%D1%87%D1%91%D1%82_%D0%93%D0%9F_%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_4.docx\nПример_учёта_ГП_4.xlsx (15.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14223&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%93%D0%9F_4.xlsx\n\nУчёт_ГП_предложение_4.docx (31.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14224&exact=N&fileName=%D0%A3%D1%87%D1%91%D1%82_%D0%93%D0%9F_%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_4.docx\nПример_учёта_ГП_4.xlsx (15.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14223&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%93%D0%9F_4.xlsx\n\nУчёт_ГП_предложение_4.docx (31.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14224&exact=N&fileName=%D0%A3%D1%87%D1%91%D1%82_%D0%93%D0%9F_%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_4.docx\nПример_учёта_ГП_4.xlsx (15.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14223&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%93%D0%9F_4.xlsx\n\nУчёт_ГП_предложение_4.docx (31.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14224&exact=N&fileName=%D0%A3%D1%87%D1%91%D1%82_%D0%93%D0%9F_%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_4.docx\nПример_учёта_ГП_4.xlsx (15.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14223&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%93%D0%9F_4.xlsx\n\nУчёт_ГП_предложение_4.docx (31.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14224&exact=N&fileName=%D0%A3%D1%87%D1%91%D1%82_%D0%93%D0%9F_%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_4.docx\nПример_учёта_ГП_4.xlsx (15.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14223&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%93%D0%9F_4.xlsx\n\nУчёт_ГП_предложение_4.docx (31.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14224&exact=N&fileName=%D0%A3%D1%87%D1%91%D1%82_%D0%93%D0%9F_%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_4.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51381,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-13 10:07:31",
+      "text": "Сегодня приступаю - есть шанс что к вечеру",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40604,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 40605,
+          "name": "DATE_TS",
+          "value": "1794585600",
+          "json": null
+        },
+        {
+          "id": 40606,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51382,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-13 10:07:43",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52718,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-16 19:39:42",
+      "text": "[USER=13]Вера Батиева[/USER] ,\nнапоминаю, МД ждут от нас:\n1) Файл с начислением ЗП за период 01.09.2025-31.08.2026\n2) Файл по отражению недостач за период 01.09.2025-31.08.2026\nэти 2 вопроса тебе нужно им прислать\nа также\n3) Решение вопроса по себестоимости - этот вопрос нужно обсудить, я своё предложение выслал.\nследующая встреча с ними в среду.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41551,
+          "name": "REPLY_ID",
+          "value": "51380",
+          "json": null
+        },
+        {
+          "id": 41552,
+          "name": "DATE_TEXT",
+          "value": "среду",
+          "json": null
+        },
+        {
+          "id": 41553,
+          "name": "DATE_TS",
+          "value": "1795017600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53251,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-18 09:57:05",
+      "text": "Всем привет,\nСегодня на встрече давайте обсудим итоги октября и в целом форму финансовой отчетности.\nУ нас сейчас 3 варианта PL:\n1) Старый в Верином файле Рабочий Бюджет https://docs.google.com/spreadsheets/d/1ggbxrESwOEVIUE0AOC8OoFLRQNAvEcAP/edit?\n2) Новый по старой форме в файле финотчеты: https://docs.google.com/spreadsheets/d/1ggbxrESwOEVIUE0AOC8OoFLRQNAvEcAP/edit?usp=sharing&ouid=107620220072411632711&rtpof=true&sd=true\nздесь же уже готовы все остальные финансовые и коммерческие показатели включительно по октябрь: ДДС, Балансы, юнит-экономика,\n3) Новый PL   по новой форме, него нужно обсудить и принять решение что дальше двигаемся по этой форме",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41886,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 41887,
+          "name": "DATE_TS",
+          "value": "1795017600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53261,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-18 10:04:58",
+      "text": "Комментарий к финотчетам за октябрь",
+      "attachments": [
+        {
+          "fileId": 14751,
+          "physicalFileId": 21227,
+          "referenceType": "DISK_OBJECT",
+          "name": "ОПИУ_октябрь_2026_комментарий_v17.11_итог.docx",
+          "storedName": "zz1kceixwwgt2vrifr85x54rf4denpaf.docx",
+          "subdir": "disk/51c",
+          "path": "files/attachments/disk/51c/zz1kceixwwgt2vrifr85x54rf4denpaf.docx",
+          "size": 23017,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 41892,
+          "name": "FILE_ID",
+          "value": "14751",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Комментарий к финотчетам за октябрь\nОПИУ_октябрь_2026_комментарий_v17.11_итог.docx (22.48 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14751&exact=N&fileName=%D0%9E%D0%9F%D0%98%D0%A3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_2026_%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B9_v17.11_%D0%B8%D1%82%D0%BE%D0%B3.docx\nОПИУ_октябрь_2026_комментарий_v17.11_итог.docx (22.48 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14751&exact=N&fileName=%D0%9E%D0%9F%D0%98%D0%A3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_2026_%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B9_v17.11_%D0%B8%D1%82%D0%BE%D0%B3.docx\nОПИУ_октябрь_2026_комментарий_v17.11_итог.docx (22.48 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14751&exact=N&fileName=%D0%9E%D0%9F%D0%98%D0%A3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_2026_%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B9_v17.11_%D0%B8%D1%82%D0%BE%D0%B3.docx\nОПИУ_октябрь_2026_комментарий_v17.11_итог.docx (22.48 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14751&exact=N&fileName=%D0%9E%D0%9F%D0%98%D0%A3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_2026_%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B9_v17.11_%D0%B8%D1%82%D0%BE%D0%B3.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53412,
+      "authorId": 99,
+      "author": "Anton  Leonenko",
+      "date": "2026-11-18 13:22:48",
+      "text": "Начат звонок №353",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42010,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 42011,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 42012,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":353,\"MESSAGE_TEXT\":\"Начат звонок №353\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53528,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-18 15:37:39",
+      "text": "Звонок завершён (2 ч 14 мин)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42102,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 42103,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 42104,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":353,\"INITIATOR_ID\":12,\"MESSAGE_TEXT\":\"Звонок завершён (2 ч 14 мин)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53529,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-18 15:37:45",
+      "text": "[USER=12]Александр Цаголов[/USER] [USER=13]Вера Батиева[/USER] нужно еще раз проверить табели по ЗП всего производства.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53689,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-18 18:34:57",
+      "text": "Записка Клода по вопросу куда ушли привлеченные средства",
+      "attachments": [
+        {
+          "fileId": 14902,
+          "physicalFileId": 21435,
+          "referenceType": "DISK_OBJECT",
+          "name": "Куда_ушли_деньги_янв-окт_2026.xlsx",
+          "storedName": "8jghmrrcl7x3mzxwib6dtbyxnmlj72wb.xlsx",
+          "subdir": "disk/692",
+          "path": "files/attachments/disk/692/8jghmrrcl7x3mzxwib6dtbyxnmlj72wb.xlsx",
+          "size": 18062,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 42206,
+          "name": "FILE_ID",
+          "value": "14902",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Записка Клода по вопросу куда ушли привлеченные средства\nКуда_ушли_деньги_янв-окт_2026.xlsx (17.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14902&exact=N&fileName=%D0%9A%D1%83%D0%B4%D0%B0_%D1%83%D1%88%D0%BB%D0%B8_%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3%D0%B8_%D1%8F%D0%BD%D0%B2-%D0%BE%D0%BA%D1%82_2026.xlsx\nКуда_ушли_деньги_янв-окт_2026.xlsx (17.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14902&exact=N&fileName=%D0%9A%D1%83%D0%B4%D0%B0_%D1%83%D1%88%D0%BB%D0%B8_%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3%D0%B8_%D1%8F%D0%BD%D0%B2-%D0%BE%D0%BA%D1%82_2026.xlsx\nКуда_ушли_деньги_янв-окт_2026.xlsx (17.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14902&exact=N&fileName=%D0%9A%D1%83%D0%B4%D0%B0_%D1%83%D1%88%D0%BB%D0%B8_%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3%D0%B8_%D1%8F%D0%BD%D0%B2-%D0%BE%D0%BA%D1%82_2026.xlsx\nКуда_ушли_деньги_янв-окт_2026.xlsx (17.64 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14902&exact=N&fileName=%D0%9A%D1%83%D0%B4%D0%B0_%D1%83%D1%88%D0%BB%D0%B8_%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3%D0%B8_%D1%8F%D0%BD%D0%B2-%D0%BE%D0%BA%D1%82_2026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53811,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-19 10:26:05",
+      "text": "Обновленный Финотчеты - теперь можно проследить весь путь как собираются итоговые данные (пока что по октябрю)\nhttps://docs.google.com/spreadsheets/d/1KPFggwj7wIBWoV9ZUM_a6XzLX6tZ8qQvHUtCV1N90BA/edit?usp=drive_link\n\nВера внесла изменения в старый PL \nhttps://docs.google.com/spreadsheets/d/1ggbxrESwOEVIUE0AOC8OoFLRQNAvEcAP/edit?usp=sharing&ouid=107620220072411632711&rtpof=true&sd=true\n\nкомментарий Клода к ОПИУ 2026: https://docs.google.com/document/d/14uDNILC3cb3niibSXOD-a0382SFW9gVpBzR9z1uRr5A/edit?usp=drive_link",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54507,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-20 16:13:42",
+      "text": "[USER=13]Вера Батиева[/USER]  Антон готов в 17ч присоединиться онлайн, давайте дообсудим \n1) итоги октября PL, ДДС, баланс\n2) учет готовой продукции, недостач и списаний",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54558,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-20 17:07:08",
+      "text": "Начат звонок №363",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42851,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 42852,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 42853,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":363,\"MESSAGE_TEXT\":\"Начат звонок №363\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54612,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-20 18:31:48",
+      "text": "Хачапури h600",
+      "attachments": [
+        {
+          "fileId": 15167,
+          "physicalFileId": 21843,
+          "referenceType": "DISK_OBJECT",
+          "name": "866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg",
+          "storedName": "a07uhs2z07vzosgsfy88lm8601sgquqg",
+          "subdir": "disk/fd1",
+          "path": "files/attachments/disk/fd1/a07uhs2z07vzosgsfy88lm8601sgquqg",
+          "size": 180636,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 42907,
+          "name": "FILE_ID",
+          "value": "15167",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Хачапури h600\n866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg (176.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15167&exact=N&fileName=866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg\n866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg (176.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15167&exact=N&fileName=866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg\n866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg (176.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15167&exact=N&fileName=866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg\n866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg (176.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15167&exact=N&fileName=866dcf017e16c7e3e429b007a24726afa89f59115e83c119fe8d79bb6eac8f53.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54613,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-20 18:33:16",
+      "text": "Звонок завершён (1 ч 26 мин)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42908,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 42909,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 42910,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":363,\"INITIATOR_ID\":12,\"MESSAGE_TEXT\":\"Звонок завершён (1 ч 26 мин)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55079,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-22 18:39:55",
+      "text": "[USER=all]Все[/USER] добрый вечер!\nКакой в итоге финрез получился в Октябре?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55511,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-23 17:14:17",
+      "text": "Весь финрез октября достаточно подробно расписан здесь:\nhttps://docs.google.com/document/d/14uDNILC3cb3niibSXOD-a0382SFW9gVpBzR9z1uRr5A/edit?usp=sharing\nОсновной файл с финотчетами здесь: https://docs.google.com/spreadsheets/d/1KPFggwj7wIBWoV9ZUM_a6XzLX6tZ8qQvHUtCV1N90BA/edit?usp=sharing",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

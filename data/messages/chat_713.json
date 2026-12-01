@@ -1,0 +1,190 @@
+{
+  "messages": [
+    {
+      "id": 11040,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-06 14:50:37",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/company/personal/user/10/tasks/task/view/151/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 7941,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11081,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-06 14:54:33",
+      "text": "[USER=10]Анастасия Ананьина[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8027,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11084,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-06 14:54:56",
+      "text": "[USER=10]Анастасия Ананьина[/USER] вернула выполненную задачу в работу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8030,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11087,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-06 14:59:19",
+      "text": "правильный табель июль цех пироги",
+      "attachments": [
+        {
+          "fileId": 2450,
+          "physicalFileId": 3269,
+          "referenceType": "DISK_OBJECT",
+          "name": "табель июль.pdf",
+          "storedName": "eno31rxlskk8pow54wotmnw8sj9x3eeb.pdf",
+          "subdir": "disk/216",
+          "path": "files/attachments/disk/216/eno31rxlskk8pow54wotmnw8sj9x3eeb.pdf",
+          "size": 657977,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 8033,
+          "name": "FILE_ID",
+          "value": "2450",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "правильный табель июль цех пироги\nтабель июль.pdf (642.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2450&exact=N&fileName=%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B8%D1%8E%D0%BB%D1%8C.pdf\nтабель июль.pdf (642.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2450&exact=N&fileName=%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B8%D1%8E%D0%BB%D1%8C.pdf\nтабель июль.pdf (642.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2450&exact=N&fileName=%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B8%D1%8E%D0%BB%D1%8C.pdf\nтабель июль.pdf (642.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2450&exact=N&fileName=%D1%82%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B8%D1%8E%D0%BB%D1%8C.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13448,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-12 19:00:48",
+      "text": "[USER=28]Анжелика Дзудцова[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1786636800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786636800 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10186,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13963,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:17:57",
+      "text": "[USER=10]Анастасия Ананьина[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10688,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

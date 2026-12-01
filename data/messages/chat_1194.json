@@ -1,0 +1,74 @@
+{
+  "messages": [
+    {
+      "id": 47354,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-03 18:54:34",
+      "text": "[USER=19]Анна Самойлова[/USER] создал [URL=/workgroups/group/16/tasks/task/view/433/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37490,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47773,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-05 10:34:12",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 13137,
+          "physicalFileId": 18771,
+          "referenceType": "DISK_OBJECT",
+          "name": "уволеные ноябрь 05.11.26.pdf",
+          "storedName": "u52h1h9iihqtojkti82r5muul619ase3.pdf",
+          "subdir": "disk/d28",
+          "path": "files/attachments/disk/d28/u52h1h9iihqtojkti82r5muul619ase3.pdf",
+          "size": 170460,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 37829,
+          "name": "FILE_ID",
+          "value": "13137",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "уволеные ноябрь 05.11.26.pdf (166.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13137&exact=N&fileName=%D1%83%D0%B2%D0%BE%D0%BB%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%2005.11.26.pdf\nуволеные ноябрь 05.11.26.pdf (166.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13137&exact=N&fileName=%D1%83%D0%B2%D0%BE%D0%BB%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%2005.11.26.pdf\nуволеные ноябрь 05.11.26.pdf (166.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13137&exact=N&fileName=%D1%83%D0%B2%D0%BE%D0%BB%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%2005.11.26.pdf\nуволеные ноябрь 05.11.26.pdf (166.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13137&exact=N&fileName=%D1%83%D0%B2%D0%BE%D0%BB%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%2005.11.26.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

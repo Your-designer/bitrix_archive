@@ -1,0 +1,421 @@
+{
+  "messages": [
+    {
+      "id": 31138,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-22 13:42:04",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/workgroups/group/16/tasks/task/view/370/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25576,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31143,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-22 13:42:05",
+      "text": "[USER=10]Анастасия Ананьина[/USER] добавила соисполнителя(ей) [USER=21]Артур Хачиров[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25585,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31145,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-22 13:43:06",
+      "text": "Док-ты сотрудником предоставлены в отдел персонала. Сотрудник направлен на МО. После прохождение МО будет запущен процесс - оформление на работу после представления заявления работником о приеме на работу.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31146,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-22 13:43:17",
+      "text": "[USER=10]Анастасия Ананьина[/USER] начала выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25588,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31147,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-22 13:43:49",
+      "text": "[USER=10]Анастасия Ананьина[/USER] добавила файл",
+      "attachments": [
+        {
+          "fileId": 7839,
+          "physicalFileId": 10998,
+          "referenceType": "DISK_OBJECT",
+          "name": "Док-ты Холиков Навруз Махмазарифович.pdf",
+          "storedName": "2yz5qjfvos3zitcuajbzl2tg2gemjevi.pdf",
+          "subdir": "disk/050",
+          "path": "files/attachments/disk/050/2yz5qjfvos3zitcuajbzl2tg2gemjevi.pdf",
+          "size": 1559226,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 25589,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 25590,
+          "name": "FILE_ID",
+          "value": "7839",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=10]Анастасия Ананьина[/USER] добавила файл\nДок-ты Холиков Навруз Махмазарифович.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7839&exact=N&fileName=%D0%94%D0%BE%D0%BA-%D1%82%D1%8B%20%D0%A5%D0%BE%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9D%D0%B0%D0%B2%D1%80%D1%83%D0%B7%20%D0%9C%D0%B0%D1%85%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D0%B8%D1%84%D0%BE%D0%B2%D0%B8%D1%87.pdf\nДок-ты Холиков Навруз Махмазарифович.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7839&exact=N&fileName=%D0%94%D0%BE%D0%BA-%D1%82%D1%8B%20%D0%A5%D0%BE%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9D%D0%B0%D0%B2%D1%80%D1%83%D0%B7%20%D0%9C%D0%B0%D1%85%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D0%B8%D1%84%D0%BE%D0%B2%D0%B8%D1%87.pdf\nДок-ты Холиков Навруз Махмазарифович.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7839&exact=N&fileName=%D0%94%D0%BE%D0%BA-%D1%82%D1%8B%20%D0%A5%D0%BE%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9D%D0%B0%D0%B2%D1%80%D1%83%D0%B7%20%D0%9C%D0%B0%D1%85%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D0%B8%D1%84%D0%BE%D0%B2%D0%B8%D1%87.pdf\nДок-ты Холиков Навруз Махмазарифович.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7839&exact=N&fileName=%D0%94%D0%BE%D0%BA-%D1%82%D1%8B%20%D0%A5%D0%BE%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9D%D0%B0%D0%B2%D1%80%D1%83%D0%B7%20%D0%9C%D0%B0%D1%85%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D0%B8%D1%84%D0%BE%D0%B2%D0%B8%D1%87.pdf\nДок-ты Холиков Навруз Махмазарифович.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7839&exact=N&fileName=%D0%94%D0%BE%D0%BA-%D1%82%D1%8B%20%D0%A5%D0%BE%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9D%D0%B0%D0%B2%D1%80%D1%83%D0%B7%20%D0%9C%D0%B0%D1%85%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D0%B8%D1%84%D0%BE%D0%B2%D0%B8%D1%87.pdf\nДок-ты Холиков Навруз Махмазарифович.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7839&exact=N&fileName=%D0%94%D0%BE%D0%BA-%D1%82%D1%8B%20%D0%A5%D0%BE%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9D%D0%B0%D0%B2%D1%80%D1%83%D0%B7%20%D0%9C%D0%B0%D1%85%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D0%B8%D1%84%D0%BE%D0%B2%D0%B8%D1%87.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33982,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-29 15:54:05",
+      "text": "[USER=19]Анна Самойлова[/USER] завершил задачу и отправил еë на проверку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27782,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33983,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-29 15:54:10",
+      "text": "[USER=19]Анна Самойлова[/USER] вернул задачу на доработку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27783,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33984,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-29 15:54:12",
+      "text": "[USER=19]Анна Самойлова[/USER] продолжил выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27784,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34845,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-01 11:53:08",
+      "text": "[USER=19]Анна Самойлова[/USER] повторно завершил задачу и отправил еë на проверку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28392,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34846,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-01 11:53:13",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил исполнителя с [USER=19]Анна Самойлова[/USER] на [USER=17]Ирина Завьялова[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28393,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34847,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-01 11:53:13",
+      "text": "[USER=19]Анна Самойлова[/USER] вернул задачу на доработку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28394,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35861,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 11:00:07",
+      "text": "[USER=17]Ирина Завьялова[/USER] выполнила чек-лист Чек-лист 1",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29184,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35872,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 11:11:04",
+      "text": "[USER=19]Анна Самойлова[/USER] повторно завершил задачу и отправил еë на проверку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29193,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35873,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 11:11:05",
+      "text": "[USER=19]Анна Самойлова[/USER] принял задачу и завершил еë",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29194,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

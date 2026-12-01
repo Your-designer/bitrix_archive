@@ -1,0 +1,840 @@
+{
+  "messages": [
+    {
+      "id": 11019,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-06 14:46:40",
+      "text": "Александр Цаголов вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11105,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-06 15:39:24",
+      "text": "Ирина Завьялова вступила в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11854,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-07 17:38:30",
+      "text": "Вера Батиева вступила в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11858,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-07 17:42:17",
+      "text": "[USER=10]Анастасия Ананьина[/USER] кандидат на цех пицца подойдет в понедельник за направлением на мед. осмотр.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8792,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 8793,
+          "name": "DATE_TS",
+          "value": "1786377600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13067,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 09:46:36",
+      "text": "Всем доброго дня.\n[USER=12]Александр Цаголов[/USER] [USER=10]Анастасия Ананьина[/USER] во сколько соберемся по укомплектованности производства сотрудниками?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13068,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 09:47:39",
+      "text": "Добрый день\nДавайте в 17 часов\nРанее у меня собеседования",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13095,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-12 10:49:50",
+      "text": "Сегодня без меня соберитесь. Подключите Артура",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9892,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 9893,
+          "name": "DATE_TS",
+          "value": "1786550400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13305,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 15:00:41",
+      "text": "[USER=10]Анастасия Ананьина[/USER] Зухра увольняется.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13329,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 15:43:54",
+      "text": "[USER=17]Ирина Завьялова[/USER] какая дата увольнения?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10092,
+          "name": "REPLY_ID",
+          "value": "13305",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13337,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 15:52:31",
+      "text": "Проговаривали что после завершения ее отпуска. У нее же до 16.08 отпуск?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10099,
+          "name": "DATE_TEXT",
+          "value": "16.08",
+          "json": null
+        },
+        {
+          "id": 10100,
+          "name": "DATE_TS",
+          "value": "1786896000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13338,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 15:54:46",
+      "text": "Проговаривали дату когда окончания отпуска. Но заявления нет-> соответственно не проводится увольнение",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13339,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 15:55:04",
+      "text": "Отпуск по 16.08 у нее",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10101,
+          "name": "DATE_TEXT",
+          "value": "16.08",
+          "json": null
+        },
+        {
+          "id": 10102,
+          "name": "DATE_TS",
+          "value": "1786896000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13346,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:02:41",
+      "text": "[USER=10]Анастасия Ананьина[/USER] добавь в группу Анжелу и Артура",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13347,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:05:03",
+      "text": "Связывайтесь с сотрудником или предложите варианты написания заявления на увольнение. Пусть Анна, как кадровый сотрудник возьмет данный вопрос в работу.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10112,
+          "name": "REPLY_ID",
+          "value": "13338",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13348,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:08:30",
+      "text": "Ирина ты как руководитель должна сказать дату. Вопрос не в том, что сложно взять заявление. Вопрос - твоего согласования как руководителя. Задачу Анне я самостоятельно поставлю",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10113,
+          "name": "REPLY_ID",
+          "value": "13347",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13349,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:08:45",
+      "text": "Не руководитель производства, а помогаю.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13350,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:08:54",
+      "text": "Это кадровые вопросы.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13352,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:09:10",
+      "text": "ты курируешь направление пиццы.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13353,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:09:49",
+      "text": "нет.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13354,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:10:09",
+      "text": "Где приказ по совмещению, помогаю его курировать по производственным вопросам",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13360,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:11:51",
+      "text": "курирование по производственным вопросам включает вопрос расстановки персонала?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10118,
+          "name": "REPLY_ID",
+          "value": "13354",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13361,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:11:59",
+      "text": "и его загрузки",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13368,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:15:52",
+      "text": "Ирина ответ от тебя требует только 1 - дата увольнения Зухры.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13369,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:16:03",
+      "text": "далее пройесс перейдет на нашу службу",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13374,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:16:29",
+      "text": "вам сообщили решение сотрудника, оформляйте документы",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13375,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:17:00",
+      "text": "когда ты отпускаешь сотрудника? каким числом? я могу поставить ей отработку 2 недели. твоя позиция какая?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10121,
+          "name": "REPLY_ID",
+          "value": "13374",
+          "json": null
+        },
+        {
+          "id": 10122,
+          "name": "DATE_TEXT",
+          "value": "недели",
+          "json": null
+        },
+        {
+          "id": 10123,
+          "name": "DATE_TS",
+          "value": "1786723200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13376,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:17:23",
+      "text": "отлично. твое решение и видение какое. далее я двинусь по процессу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10124,
+          "name": "REPLY_ID",
+          "value": "13374",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13377,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:19:24",
+      "text": "это как будет выглядеть, если сотрудника нет в стране?)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10125,
+          "name": "REPLY_ID",
+          "value": "13375",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13378,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-12 16:23:44",
+      "text": "а данной информации у меня нет. сотрудник обязан приехать и написать заявление. завтра созвонимся с сотрудником. если не приедет - начнем процедуру увольнения по статье. будем держать в курсе.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10126,
+          "name": "REPLY_ID",
+          "value": "13377",
+          "json": null
+        },
+        {
+          "id": 10127,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 10128,
+          "name": "DATE_TS",
+          "value": "1786636800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13383,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-12 16:26:36",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13650,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 13:38:46",
+      "text": "Ирина Завьялова покинула проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13655,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 13:39:53",
+      "text": "Анна Самойлова вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

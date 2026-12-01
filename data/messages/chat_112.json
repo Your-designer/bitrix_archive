@@ -1,0 +1,4702 @@
+{
+  "messages": [
+    {
+      "id": 156,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-07-16 13:53:00",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 145,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 219,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-16 17:35:49",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 208,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8338,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-03 10:54:52",
+      "text": "Вера, добрый день \nУточните, пожалуйста, а зарплаты за июнь еще не было? Или это про меня забыли? \n\nУ меня не было ни аванса, ни зп, которая наличными( а уже август",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8349,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-03 11:00:44",
+      "text": "Доброе утро!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8351,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-03 11:01:21",
+      "text": "Катерин - никто не получил. Сегодня планирую закрыть офису весь июнь",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6373,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 6374,
+          "name": "DATE_TS",
+          "value": "1785772800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8361,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-03 11:15:19",
+      "text": "Поняла, хорошо :f09f998c::f09f8fbb:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8478,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-03 12:58:31",
+      "text": "Вера, а с безнальными платежами сейчас как? Я отправляла счет за съемку и монтаж видео + у меня еще несколько есть счетов от дизайнера. Понять бы, есть ли у нас на это деньги",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8480,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-03 12:59:25",
+      "text": "А то люди мне пишут и мне психологически неудобно, если задерживаем",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8795,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-03 19:37:50",
+      "text": "Вера, добрый вечер. А предоплату 60% по счету на съемку и монтаж сможем сделать?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8796,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-03 19:38:06",
+      "text": "Он на 53тыс, нужно 60% перевести",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9031,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-04 11:43:04",
+      "text": "Вера, доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9032,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-04 11:44:52",
+      "text": "Мне очень нужно рассчитаться с девочкой. Она уезжает в отпуск и свои обязательства выполняет, а я нет получается(",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6728,
+          "name": "REPLY_ID",
+          "value": "8795",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9210,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:31:46",
+      "text": "Катерин, не можем найти счет. Продублируй мне его сюда, пожалуйста - обязательно оплатим",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9211,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-04 14:32:25",
+      "text": "Счет на съемку и монтаж видео-роликов для бренда Печкин\n\nНужно оплатить 60% от него",
+      "attachments": [
+        {
+          "fileId": 2104,
+          "physicalFileId": 2847,
+          "referenceType": "DISK_OBJECT",
+          "name": "invoice_32057087.pdf",
+          "storedName": "ehjdzmzzktf1mza6t628hrojpn21pqlv",
+          "subdir": "disk/96f",
+          "path": "files/attachments/disk/96f/ehjdzmzzktf1mza6t628hrojpn21pqlv",
+          "size": 33768,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 6833,
+          "name": "FORWARD_ID",
+          "value": "7479",
+          "json": null
+        },
+        {
+          "id": 6834,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat425/7479",
+          "json": null
+        },
+        {
+          "id": 6835,
+          "name": "FORWARD_USER_ID",
+          "value": "25",
+          "json": null
+        },
+        {
+          "id": 6836,
+          "name": "FILE_ID",
+          "value": "2104",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Счет на съемку и монтаж видео-роликов для бренда Печкин\n\nНужно оплатить 60% от него\ninvoice_32057087.pdf (32.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2104&exact=N&fileName=invoice_32057087.pdf\ninvoice_32057087.pdf (32.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2104&exact=N&fileName=invoice_32057087.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9213,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-04 14:32:47",
+      "text": "Но уже можно и целый) мы заканчиваем монтаж и съемки до четверга",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6837,
+          "name": "DATE_TEXT",
+          "value": "четверга",
+          "json": null
+        },
+        {
+          "id": 6838,
+          "name": "DATE_TS",
+          "value": "1786032000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9220,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:37:38",
+      "text": "поняла",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9221,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:37:40",
+      "text": "спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11475,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-07 11:39:01",
+      "text": "Вера, добрый день. У меня есть 2 платежа, которые нужно провести наличными. Они небольшие. Как мне быть?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11476,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-07 11:39:28",
+      "text": "1. Это за презентацию для инвесторов 8500р",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11478,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-07 11:39:59",
+      "text": "2. Танцору, которого для съемок приглашали. Там 7500",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11480,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-07 11:41:01",
+      "text": "Я могу им перевод сделать со своей карты и прислать чеки. А мне можем провести как-то как сотруднику. В общем, не знаю как лучше)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11545,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-07 13:06:07",
+      "text": "Привет!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11546,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-07 13:07:32",
+      "text": "Надо написать служебную записку на имя Дмитрия с просьбой о возмещении расходов и как только он мне ее окнет я видимо организую перевод на тебя",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13562,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:13:57",
+      "text": "Вера, добрый день. Мы по моей ошибке не тот счет Яндекса перевели оплату, но всю сумму возможно перевести на нужный по исходящему письму. Я составила письмо, нужно номер добавить и подписать. Я в поддержку перешлю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13563,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:14:17",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2956,
+          "physicalFileId": 4011,
+          "referenceType": "DISK_OBJECT",
+          "name": "Письмо в яндекс.docx",
+          "storedName": "4kban228nalce30rdw2dw4wcircy0zsm.docx",
+          "subdir": "disk/f9f",
+          "path": "files/attachments/disk/f9f/4kban228nalce30rdw2dw4wcircy0zsm.docx",
+          "size": 69605,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 10266,
+          "name": "FILE_ID",
+          "value": "2956",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Письмо в яндекс.docx (67.97 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2956&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%B2%20%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81.docx\nПисьмо в яндекс.docx (67.97 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2956&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%B2%20%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13564,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-13 11:14:31",
+      "text": "Ща",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13565,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:14:39",
+      "text": "Спасибо большое",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13568,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:15:58",
+      "text": "К первому у меня тоже доступ есть, так как я случайно выставила счет на личный акк Яндекса, а не на корпоративный. В итоге, они с моего личного уже эту сумму сняли и ждут письма, чтобы перевести нам на корпоративный.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13569,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-13 11:16:41",
+      "text": ":f09f9983:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10271,
+          "name": "LARGE_FONT",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13581,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-13 11:23:29",
+      "text": "Какая-то линия сканируется, несколько раз пробовала",
+      "attachments": [
+        {
+          "fileId": 2961,
+          "physicalFileId": 4017,
+          "referenceType": "DISK_OBJECT",
+          "name": "Scan Письмо.pdf",
+          "storedName": "xgb9moddhzsa7uazx4voj069amkl0l2x.pdf",
+          "subdir": "disk/5c8",
+          "path": "files/attachments/disk/5c8/xgb9moddhzsa7uazx4voj069amkl0l2x.pdf",
+          "size": 201324,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 10275,
+          "name": "FORWARD_ID",
+          "value": "13578",
+          "json": null
+        },
+        {
+          "id": 10276,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "13:14/13578",
+          "json": null
+        },
+        {
+          "id": 10277,
+          "name": "FORWARD_USER_ID",
+          "value": "14",
+          "json": null
+        },
+        {
+          "id": 10278,
+          "name": "FILE_ID",
+          "value": "2961",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Какая-то линия сканируется, несколько раз пробовала\nScan Письмо.pdf (196.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2961&exact=N&fileName=Scan%20%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE.pdf\nScan Письмо.pdf (196.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2961&exact=N&fileName=Scan%20%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13587,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:28:25",
+      "text": ":f09fa790:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10280,
+          "name": "LARGE_FONT",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13588,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:28:34",
+      "text": "https://crm.bonumfood.ru/doc/mWIVtlJ2naH6Z8ufK3EB",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13589,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:28:56",
+      "text": "я вот тут заполняла его. Может прямо из битрикса полоски не будет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13591,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-13 11:30:01",
+      "text": "Да бог с ней с полоской",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13592,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:30:09",
+      "text": "Можно и так?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13593,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-13 11:30:14",
+      "text": "Конечно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13594,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-13 11:30:21",
+      "text": "Ладно)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21041,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-27 15:24:35",
+      "text": "Вера, добрый день еще раз. А как у нас по финансам. Я накосячила)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21042,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-27 15:24:49",
+      "text": "ой",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21043,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-27 15:26:31",
+      "text": "Забыла про счет давний за проверки тайные(( А они проснулись, ругаются и пишут про досудебную  :f09f98b3:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21044,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-27 15:26:44",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5127,
+          "physicalFileId": 6886,
+          "referenceType": "DISK_OBJECT",
+          "name": "Счет на оплату № 1615 от 08 июля 2026 г.pdf",
+          "storedName": "7lckpvbj4fl1qyc98lmo424g9ffme88j.pdf",
+          "subdir": "disk/04e",
+          "path": "files/attachments/disk/04e/7lckpvbj4fl1qyc98lmo424g9ffme88j.pdf",
+          "size": 86050,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 16824,
+          "name": "FILE_ID",
+          "value": "5127",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Счет на оплату № 1615 от 08 июля 2026 г.pdf (84.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5127&exact=N&fileName=%D0%A1%D1%87%D0%B5%D1%82%20%D0%BD%D0%B0%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%83%20%E2%84%96%201615%20%D0%BE%D1%82%2008%20%D0%B8%D1%8E%D0%BB%D1%8F%202026%20%D0%B3.pdf\nСчет на оплату № 1615 от 08 июля 2026 г.pdf (84.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5127&exact=N&fileName=%D0%A1%D1%87%D0%B5%D1%82%20%D0%BD%D0%B0%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%83%20%E2%84%96%201615%20%D0%BE%D1%82%2008%20%D0%B8%D1%8E%D0%BB%D1%8F%202026%20%D0%B3.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21046,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-27 15:27:11",
+      "text": "Конечно, по сравнению с оборудованием за 2млн это не так много... но)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21084,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-27 16:12:45",
+      "text": "Получится взять в оплату?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21089,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-27 16:14:23",
+      "text": "Я еще в чат оплат сейчас счет отправлю от дизайнера на перевод коробочек на трехточку",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21090,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-27 16:14:36",
+      "text": "Но там совсем немного, оплатите, пожалуйста)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21624,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:19:35",
+      "text": "Вера, я готова обсудить бюджет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21625,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:20:26",
+      "text": "сейчас вышлю ссылку, подготовила таблицу. Желтым отмечено то, что можно сдвинуть на октябрь. Голубым то, что можно пока не брать в работу",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21646,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-28 15:37:19",
+      "text": "волшебница",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21647,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-28 15:37:26",
+      "text": "куда вышлешь то?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21651,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:42:57",
+      "text": "Отвлекли меня звонком)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21652,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:43:00",
+      "text": "https://crm.bonumfood.ru/sheet/k0z5QEvsfU65gVdhAst6",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21654,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:44:13",
+      "text": "Я еще урезала, что могла в целом. Бюджет у нас итак маловат для наших амбиций)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21655,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:44:47",
+      "text": "Покорить мир мы на него не сможем",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21661,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-28 15:45:10",
+      "text": "главное чтобы он нас не покорил....",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21662,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:45:18",
+      "text": "пониманию",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21664,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-28 15:47:24",
+      "text": "Если совсем туго, то отношения с нашим дизайнером у меня хорошие. Я могу с ней обсуждать отсрочки и тд. Но без фанатизма, так как очень ее ценю.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21711,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-28 16:45:30",
+      "text": "пошла смотреть",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17351,
+          "name": "LIKE",
+          "value": "25",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22061,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-31 09:26:51",
+      "text": "Вера, доброе утро. Есть ли комментарии по бюджету?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22062,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-31 09:27:12",
+      "text": "Мне нужно тоже заранее понимать, что запускать в работу, а с чем подождать",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22063,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-31 09:36:59",
+      "text": "Привет!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22064,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-31 09:37:52",
+      "text": "У меня есть, конечно, но мне надо это обсудить с директорами нашими",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22065,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-31 09:38:13",
+      "text": "Сегодня до конца дня вернусь - так ок?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17736,
+          "name": "DATE_TEXT",
+          "value": "Сегодня до конца",
+          "json": null
+        },
+        {
+          "id": 17737,
+          "name": "DATE_TS",
+          "value": "1788192000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22066,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-08-31 09:38:21",
+      "text": "Да, благодарю :f09f998c::f09f8fbb:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22751,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-01 18:47:03",
+      "text": "Вера, добрый вечер. \nА зарплата за июль в какой день планируется?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22752,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-01 18:47:27",
+      "text": "привет! пятн и понедельник",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18459,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 18460,
+          "name": "DATE_TS",
+          "value": "1788796800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22763,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-01 19:19:10",
+      "text": "В будущую пятницу? 4 или 7 сентября?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18475,
+          "name": "DATE_TEXT",
+          "value": "пятницу",
+          "json": null
+        },
+        {
+          "id": 18476,
+          "name": "DATE_TS",
+          "value": "1788537600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22764,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-01 19:22:57",
+      "text": "4 первая половина, 7 вторая половина",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25443,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-08 13:33:16",
+      "text": "Вера, добрый день \nКак у нас сейчас с финансами? Счет есть от дизайнера на 70тыс. Когда сможем оплатить?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26312,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-10 13:17:59",
+      "text": "Вера, добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26313,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-10 13:18:06",
+      "text": "Вопрос еще актуален",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26314,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-10 13:18:08",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26315,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-10 13:18:19",
+      "text": "а можно на след неделе?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 21464,
+          "name": "DATE_TEXT",
+          "value": "неделе",
+          "json": null
+        },
+        {
+          "id": 21465,
+          "name": "DATE_TS",
+          "value": "1789315200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26316,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-10 13:19:03",
+      "text": "Мне нужно по дате сориентировать. Уже несколько счетов есть. Я отправлю в чат сегодня, но сроки людям должна озвучить",
+      "attachments": [],
+      "params": [
+        {
+          "id": 21466,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 21467,
+          "name": "DATE_TS",
+          "value": "1789056000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26317,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-10 13:19:19",
+      "text": "след неделя",
+      "attachments": [],
+      "params": [
+        {
+          "id": 21468,
+          "name": "DATE_TEXT",
+          "value": "неделя",
+          "json": null
+        },
+        {
+          "id": 21469,
+          "name": "DATE_TS",
+          "value": "1789315200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26318,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-10 13:20:01",
+      "text": "Хорошо :f09f998c::f09f8fbb:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26319,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-10 13:20:37",
+      "text": "Завтра у нас встреча с Дмитрием по маркетингу. Мой бюджет еще не обсуждали?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 21470,
+          "name": "DATE_TEXT",
+          "value": "Завтра",
+          "json": null
+        },
+        {
+          "id": 21471,
+          "name": "DATE_TS",
+          "value": "1789142400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26320,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-10 13:21:07",
+      "text": "обещал саша обсудить, но оч занят",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26321,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-10 13:21:12",
+      "text": "вчера опять ему напонила",
+      "attachments": [],
+      "params": [
+        {
+          "id": 21472,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 21473,
+          "name": "DATE_TS",
+          "value": "1788969600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26322,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-10 13:21:36",
+      "text": "Ну лааадно)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26323,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-10 13:21:58",
+      "text": "Тогда пока по плану иду и завтра с Дмитрием его тоже обсудим",
+      "attachments": [],
+      "params": [
+        {
+          "id": 21474,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 21475,
+          "name": "DATE_TS",
+          "value": "1789142400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30270,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-18 15:04:24",
+      "text": "Вера, добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30272,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-18 15:05:04",
+      "text": "Хотела зайти к вам сегодня, но в офис боюсь уже не успеть( \nПо поводу компенсации проезда и проживания в командировке",
+      "attachments": [],
+      "params": [
+        {
+          "id": 24990,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 24991,
+          "name": "DATE_TS",
+          "value": "1789747200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30273,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-18 15:05:25",
+      "text": "Я расходы эти также заранее в план маркетинга вносила",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30275,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-18 15:07:00",
+      "text": "11787р это проживание. \nА дорога 14200р",
+      "attachments": [
+        {
+          "fileId": 7580,
+          "physicalFileId": 10601,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8626.jpg",
+          "storedName": "80ldmzfpqnq7l0c6ggcer9vw3gbj36ps.jpg",
+          "subdir": "disk/9b9",
+          "path": "files/attachments/disk/9b9/80ldmzfpqnq7l0c6ggcer9vw3gbj36ps.jpg",
+          "size": 127055,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 24994,
+          "name": "FILE_ID",
+          "value": "7580",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "11787р это проживание. \nА дорога 14200р\nIMG_8626.jpg (124.08 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7580&exact=N&fileName=IMG_8626.jpg\nIMG_8626.jpg (124.08 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7580&exact=N&fileName=IMG_8626.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30277,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-18 15:14:40",
+      "text": "Как мне на них подать?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30426,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-18 17:22:04",
+      "text": "ну чего-нибудь мне пришли и я проведу командировку офциально",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30427,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-18 17:22:12",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30459,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-18 18:27:07",
+      "text": "Чеки за квартиру и дорожные, да?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30460,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-18 18:28:44",
+      "text": "Я ездила с девочкой, которая нам видео снимает и на машине. Так как 2 билета на поезд вышли бы сильно дороже и не так удобно в плане передвижения по точкам. \n\nПоэтому я могу дорожные расходы прислать и оплату квартиры",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30465,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-18 18:30:29",
+      "text": "давай что есть",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30634,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:12:39",
+      "text": "Доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30635,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:12:46",
+      "text": "Затраты на проживание:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30636,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:12:55",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7679,
+          "physicalFileId": 10773,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8643.jpg",
+          "storedName": "g248wygi2ksumxv0ww8d8hzfi8k0m55m.jpg",
+          "subdir": "disk/2a8",
+          "path": "files/attachments/disk/2a8/g248wygi2ksumxv0ww8d8hzfi8k0m55m.jpg",
+          "size": 87806,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 7680,
+          "physicalFileId": 10775,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8644.jpg",
+          "storedName": "m222dcz5gsjx31af0blqeyilbioaw5u6.jpg",
+          "subdir": "disk/6ee",
+          "path": "files/attachments/disk/6ee/m222dcz5gsjx31af0blqeyilbioaw5u6.jpg",
+          "size": 83694,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 25235,
+          "name": "FILE_ID",
+          "value": "7679",
+          "json": null
+        },
+        {
+          "id": 25236,
+          "name": "FILE_ID",
+          "value": "7680",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_8643.jpg (85.75 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7679&exact=N&fileName=IMG_8643.jpg\n\nIMG_8644.jpg (81.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7680&exact=N&fileName=IMG_8644.jpg\nIMG_8643.jpg (85.75 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7679&exact=N&fileName=IMG_8643.jpg\n\nIMG_8644.jpg (81.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7680&exact=N&fileName=IMG_8644.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30637,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:14:37",
+      "text": "Затраты на топливо:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30638,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:15:45",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7681,
+          "physicalFileId": 10777,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8646.jpg",
+          "storedName": "kle0e32ssghut82akftbljto6nhmc3p0.jpg",
+          "subdir": "disk/879",
+          "path": "files/attachments/disk/879/kle0e32ssghut82akftbljto6nhmc3p0.jpg",
+          "size": 84279,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 7682,
+          "physicalFileId": 10779,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8647.jpg",
+          "storedName": "83a6q88el9ip7f7rbbq18dcy58hr20ig.jpg",
+          "subdir": "disk/dd2",
+          "path": "files/attachments/disk/dd2/83a6q88el9ip7f7rbbq18dcy58hr20ig.jpg",
+          "size": 83576,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 7683,
+          "physicalFileId": 10781,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8651.jpg",
+          "storedName": "c44w8hi82ge31u1qdgbysux4jqf609bb.jpg",
+          "subdir": "disk/605",
+          "path": "files/attachments/disk/605/c44w8hi82ge31u1qdgbysux4jqf609bb.jpg",
+          "size": 62755,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 25237,
+          "name": "FILE_ID",
+          "value": "7681",
+          "json": null
+        },
+        {
+          "id": 25238,
+          "name": "FILE_ID",
+          "value": "7682",
+          "json": null
+        },
+        {
+          "id": 25239,
+          "name": "FILE_ID",
+          "value": "7683",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_8646.jpg (82.3 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7681&exact=N&fileName=IMG_8646.jpg\n\nIMG_8647.jpg (81.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7682&exact=N&fileName=IMG_8647.jpg\n\nIMG_8651.jpg (61.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7683&exact=N&fileName=IMG_8651.jpg\nIMG_8646.jpg (82.3 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7681&exact=N&fileName=IMG_8646.jpg\n\nIMG_8647.jpg (81.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7682&exact=N&fileName=IMG_8647.jpg\n\nIMG_8651.jpg (61.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7683&exact=N&fileName=IMG_8651.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30639,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:16:18",
+      "text": "Оплата дороги:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30641,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:17:26",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7687,
+          "physicalFileId": 10789,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8645.jpg",
+          "storedName": "j0xxkuli4owrab39evidw0p0dzmkw09z.jpg",
+          "subdir": "disk/e7b",
+          "path": "files/attachments/disk/e7b/j0xxkuli4owrab39evidw0p0dzmkw09z.jpg",
+          "size": 50912,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 7688,
+          "physicalFileId": 10791,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8648.jpg",
+          "storedName": "ct24gtsk00vwebpev8ypyc1p1qkax82o.jpg",
+          "subdir": "disk/f3c",
+          "path": "files/attachments/disk/f3c/ct24gtsk00vwebpev8ypyc1p1qkax82o.jpg",
+          "size": 58044,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 7689,
+          "physicalFileId": 10793,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8649.jpg",
+          "storedName": "ghqyirglhi08jdan6iuin73fx9zjw9y9.jpg",
+          "subdir": "disk/47e",
+          "path": "files/attachments/disk/47e/ghqyirglhi08jdan6iuin73fx9zjw9y9.jpg",
+          "size": 61817,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 25243,
+          "name": "FILE_ID",
+          "value": "7687",
+          "json": null
+        },
+        {
+          "id": 25244,
+          "name": "FILE_ID",
+          "value": "7688",
+          "json": null
+        },
+        {
+          "id": 25245,
+          "name": "FILE_ID",
+          "value": "7689",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_8645.jpg (49.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7687&exact=N&fileName=IMG_8645.jpg\n\nIMG_8648.jpg (56.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7688&exact=N&fileName=IMG_8648.jpg\n\nIMG_8649.jpg (60.37 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7689&exact=N&fileName=IMG_8649.jpg\nIMG_8645.jpg (49.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7687&exact=N&fileName=IMG_8645.jpg\n\nIMG_8648.jpg (56.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7688&exact=N&fileName=IMG_8648.jpg\n\nIMG_8649.jpg (60.37 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7689&exact=N&fileName=IMG_8649.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30642,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-21 10:20:50",
+      "text": "В следующий раз заранее буду выписывать финансы) \nА то командировки финансово истощают :f09faba3:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30708,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-21 12:15:32",
+      "text": "Надо действительно заранее - нужно сделать приказ и дать тебе аванс - так в принципе правильно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31153,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-22 13:50:28",
+      "text": "Вера, добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31154,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-22 13:50:40",
+      "text": "А мою командировку когда получится провести?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31325,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-22 17:25:53",
+      "text": "?)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31602,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-09-23 13:20:07",
+      "text": "Вера, добрый день \nЕсть ли информация по моему вопросу?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31816,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-23 19:07:44",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31817,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-23 19:08:04",
+      "text": "чтото я  отлетела куда то",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31818,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-23 19:08:35",
+      "text": "завтра возмещение за командировку проведем на карту",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26080,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 26081,
+          "name": "DATE_TS",
+          "value": "1790265600",
+          "json": null
+        },
+        {
+          "id": 26267,
+          "name": "LIKE",
+          "value": "25",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35498,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-02 17:36:55",
+      "text": "Вера, добрый вечер) \nА в меня же официально отпуск следующие 2 недели?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28881,
+          "name": "DATE_TEXT",
+          "value": "следующие 2 недели",
+          "json": null
+        },
+        {
+          "id": 28882,
+          "name": "DATE_TS",
+          "value": "1791734400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35503,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 17:42:52",
+      "text": "А ты писала заявление на отпуск?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35504,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 17:42:57",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35505,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-02 17:43:41",
+      "text": "Нет, я Насте только даты заполняла в таблице",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35511,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 17:45:12",
+      "text": "ну так и отпуска нету",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35512,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 17:45:32",
+      "text": "это надо написать заявление  и согласовать его с Димой",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35515,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-02 17:47:54",
+      "text": "Ну тогда и не нужен) \nА то Настя просила все 28 дней расписать. \nЯ просто 2 дня согласую, мне 2 недели не нужно",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28887,
+          "name": "DATE_TEXT",
+          "value": "недели",
+          "json": null
+        },
+        {
+          "id": 28888,
+          "name": "DATE_TS",
+          "value": "1791129600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35516,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-02 17:48:17",
+      "text": "Можно же не отгулять отпуск?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35527,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 17:56:51",
+      "text": "а все равно график должен быть же - вот они его и сделали))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35528,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 17:57:10",
+      "text": "я тоже не отгуляла - )",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35533,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-02 18:11:57",
+      "text": "То есть это для галочки? Не обязательно 28 дней брать?)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35534,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 18:12:17",
+      "text": "да как будто бы обязательно...",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35535,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 18:12:23",
+      "text": "но не обязательно)))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35538,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-02 18:15:30",
+      "text": "Окей)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36673,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-07 09:20:01",
+      "text": "Вера, доброе утро ☀️\nА за август перевод когда можно ожидать? А то уже 7 число(",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36676,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-07 09:23:32",
+      "text": "Сегодня-завтра",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29737,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 29738,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 29739,
+          "name": "DATE_TS",
+          "value": "1791388800",
+          "json": null
+        },
+        {
+          "id": 29740,
+          "name": "DATE_TS",
+          "value": "1791475200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36678,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-07 09:23:35",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37372,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-08 13:07:50",
+      "text": "Вера, доброго дня. Я еду на конференцию по готовой еде, где выступаю спикером от Бонум Фуд. В чат высылала счет на аккредитацию, а это счет на проживание в отеле, где конференция.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37373,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-08 13:08:19",
+      "text": "Я в воскресенье во второй половине уже выезжаю",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30219,
+          "name": "DATE_TEXT",
+          "value": "воскресенье",
+          "json": null
+        },
+        {
+          "id": 30220,
+          "name": "DATE_TS",
+          "value": "1791734400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37374,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-08 13:08:52",
+      "text": "Ой, счет с ошибкой, переделаю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37378,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-08 13:13:07",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9612,
+          "physicalFileId": 13586,
+          "referenceType": "DISK_OBJECT",
+          "name": "booking_cashless_invoice.pdf",
+          "storedName": "yfeevi5f03zo03nco2wwfsmebg061td4",
+          "subdir": "disk/e46",
+          "path": "files/attachments/disk/e46/yfeevi5f03zo03nco2wwfsmebg061td4",
+          "size": 71094,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 30223,
+          "name": "FILE_ID",
+          "value": "9612",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "booking_cashless_invoice.pdf (69.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9612&exact=N&fileName=booking_cashless_invoice.pdf\nbooking_cashless_invoice.pdf (69.43 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9612&exact=N&fileName=booking_cashless_invoice.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37648,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-09 11:05:26",
+      "text": "Вера, доброго дня. Переживаю, что вы не читаете мои сообщения и проживание не успеем оплатить",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37715,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-09 13:24:43",
+      "text": "Вера, прошу мне ответить)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37716,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-09 13:24:51",
+      "text": "Я переживаю за поездку",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37733,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-09 14:28:20",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37734,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-09 14:28:32",
+      "text": "извини, пожалуйста",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37735,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-09 14:28:45",
+      "text": "сегодня оплатим",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30537,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 30538,
+          "name": "DATE_TS",
+          "value": "1791561600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37913,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-09 17:29:29",
+      "text": "Вера, а вторая часть за август мне тоже придет?)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37941,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-09 17:57:59",
+      "text": "Ага",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37955,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-09 18:19:20",
+      "text": "Спасибо :f09f988c:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39954,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-16 09:59:36",
+      "text": "Вера, доброе утро)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39956,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-16 09:59:45",
+      "text": "А за август еще не все получили, да?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39959,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-16 10:00:13",
+      "text": "У меня второй части так и не было за август.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32083,
+          "name": "REPLY_ID",
+          "value": "36673",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39960,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-16 10:00:29",
+      "text": "А еще вы мне снились :f09f9882:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40612,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-17 12:19:00",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40613,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-17 12:19:07",
+      "text": "За август все",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40614,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-17 12:19:16",
+      "text": "И ты",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40615,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-17 12:19:37",
+      "text": "Не помню кто перечислил, но скорее всего Артур",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40616,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-17 12:19:40",
+      "text": "Привет) А какого числа мне наличные перевел и кто?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40617,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-17 12:19:44",
+      "text": "Сейчас проверю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40618,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-17 12:22:01",
+      "text": "9 окт 36800 Артур",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40619,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-10-17 12:22:08",
+      "text": "Ааа все, увидела :f09fa4a6::f09f8fbc:‍♀️\n9-ого Артур)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46858,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 17:16:47",
+      "text": "Катерина,  привет! Как правильно написать бренд Печкин?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46859,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 17:17:25",
+      "text": "ПечKIN? не?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46861,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-02 17:18:34",
+      "text": "Так зарегистрирован)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46862,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-02 17:18:39",
+      "text": "ПЕЧКIN",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46863,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-02 17:18:44",
+      "text": "Вот так)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46864,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 17:18:47",
+      "text": "ага, спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48086,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-05 14:50:29",
+      "text": "Вера, добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48087,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-05 14:50:41",
+      "text": "Уточните, пожалуйста, а за сентябрь еще часть когда придет?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48213,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-05 17:21:29",
+      "text": "Вера, уточните, пожалуйста)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48230,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-05 17:52:20",
+      "text": "пока нет денег",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48231,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-05 17:52:22",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48245,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-05 18:41:42",
+      "text": "Эх(",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48663,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-06 14:47:55",
+      "text": "Вера, добрый день) А сегодня? А то выходные впереди..",
+      "attachments": [],
+      "params": [
+        {
+          "id": 38631,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 38632,
+          "name": "DATE_TEXT",
+          "value": "выходные",
+          "json": null
+        },
+        {
+          "id": 38633,
+          "name": "DATE_TS",
+          "value": "1793980800",
+          "json": null
+        },
+        {
+          "id": 38634,
+          "name": "DATE_TS",
+          "value": "1794067200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48789,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-06 17:02:29",
+      "text": "Вера, очень жду ответ. Нужно понимать все-таки(",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55213,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-23 10:33:11",
+      "text": "Вера, добрый день) \nА сегодня возможно получить аванс за сентябрь? \n\nИли компенсацию трат за выставку. \nМне в пятницу вечером (по согласованию с Дмитрием) нужно было взять номер в Питере, я оплатила + оплатила наличными дизайнера и распечатки, так как это было тоже срочно(",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43370,
+          "name": "DATE_TEXT",
+          "value": "пятницу",
+          "json": null
+        },
+        {
+          "id": 43371,
+          "name": "DATE_TS",
+          "value": "1795795200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55218,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-23 10:35:18",
+      "text": "Я по этим расходам чеки вышлю. \nНо не знаю, что быстрее оформить. Аванс или компенсацию. А то сегодня ехать, а финансы истекли :f09faba3:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43374,
+          "name": "REPLY_ID",
+          "value": "55213",
+          "json": null
+        },
+        {
+          "id": 43375,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 43376,
+          "name": "DATE_TS",
+          "value": "1795449600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55233,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-23 10:42:58",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55234,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-23 10:44:08",
+      "text": "Катерин, пиши служебную, подписывай у Димы и я перечислю под отчет - это правильнее чем возмещение, я так думаю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55235,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-23 10:44:27",
+      "text": "Да, ок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43384,
+          "name": "REPLY_ID",
+          "value": "55234",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55236,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-23 10:44:37",
+      "text": "А есть шаблон?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55237,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-23 10:45:11",
+      "text": "Шаблона нет - свободная форма",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55269,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-23 11:16:09",
+      "text": "Отправила Диме) \nСказал, подпишет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55273,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-23 11:16:54",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15354,
+          "physicalFileId": 22145,
+          "referenceType": "DISK_OBJECT",
+          "name": "Служебная записка.pdf",
+          "storedName": "um27frtoqeufmprsoj4eh0xn3b9sllun.pdf",
+          "subdir": "disk/511",
+          "path": "files/attachments/disk/511/um27frtoqeufmprsoj4eh0xn3b9sllun.pdf",
+          "size": 47994,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 43399,
+          "name": "FILE_ID",
+          "value": "15354",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Служебная записка.pdf (46.87 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15354&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0.pdf\nСлужебная записка.pdf (46.87 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15354&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55274,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-23 11:17:30",
+      "text": "Но если что в этом месяце и бы и авансу была рада раньше чем 30-ого) \nНо все понимаю",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43400,
+          "name": "DATE_TEXT",
+          "value": "месяце",
+          "json": null
+        },
+        {
+          "id": 43401,
+          "name": "DATE_TS",
+          "value": "1796054400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55689,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-24 07:48:14",
+      "text": "Вера, доброе утро. А служебную записку в итоге мою подписали? Какие действия дальше?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55729,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 09:13:24",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55731,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 09:13:53",
+      "text": "Мне ничего не дошло",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55732,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 09:13:59",
+      "text": "Спрошу",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55749,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 09:41:16",
+      "text": "Катерина, а если это будет безнал - все будет чем закрыть?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55750,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-24 09:41:49",
+      "text": "У меня часть переводов переводом. Дизайнеру и за печать переводом, так как срочно было",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43778,
+          "name": "REPLY_ID",
+          "value": "55749",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55751,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-24 09:41:55",
+      "text": "Гостиница да, точно чеками",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55752,
+      "authorId": 25,
+      "author": "Екатерина Яковлева",
+      "date": "2026-11-24 09:42:05",
+      "text": "Но чеки на перевод есть",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43779,
+          "name": "REPLY_ID",
+          "value": "55750",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55807,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-24 10:55:08",
+      "text": "Катерин, Дима сказал что что-то там скорректирует - какой то счет - и примет решение сегодня",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43811,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 43812,
+          "name": "DATE_TS",
+          "value": "1795536000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

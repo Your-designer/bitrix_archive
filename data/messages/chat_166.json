@@ -1,0 +1,3701 @@
+{
+  "messages": [
+    {
+      "id": 227,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-16 17:35:50",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 216,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 572,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-07-16 18:12:40",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 561,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8546,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-03 14:25:10",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2023,
+          "physicalFileId": 2719,
+          "referenceType": "DISK_OBJECT",
+          "name": "Яблочный маффин.xls",
+          "storedName": "1jn7nayzyg2qk0492g33i7w7nb2m2q6u.xls",
+          "subdir": "disk/660",
+          "path": "files/attachments/disk/660/1jn7nayzyg2qk0492g33i7w7nb2m2q6u.xls",
+          "size": 9728,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 6481,
+          "name": "FILE_ID",
+          "value": "2023",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Яблочный маффин.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2023&exact=N&fileName=%D0%AF%D0%B1%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD.xls\nЯблочный маффин.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2023&exact=N&fileName=%D0%AF%D0%B1%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8547,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-03 14:25:15",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2024,
+          "physicalFileId": 2720,
+          "referenceType": "DISK_OBJECT",
+          "name": "Малина-шоколад маффин.xls",
+          "storedName": "wlp4x45et33bnplg11y4ylwqrbdvs3pu.xls",
+          "subdir": "disk/2fa",
+          "path": "files/attachments/disk/2fa/wlp4x45et33bnplg11y4ylwqrbdvs3pu.xls",
+          "size": 10240,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 6482,
+          "name": "FILE_ID",
+          "value": "2024",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Малина-шоколад маффин.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2024&exact=N&fileName=%D0%9C%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0-%D1%88%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD.xls\nМалина-шоколад маффин.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2024&exact=N&fileName=%D0%9C%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0-%D1%88%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8548,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-03 14:25:24",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2025,
+          "physicalFileId": 2721,
+          "referenceType": "DISK_OBJECT",
+          "name": "Ванильный с голубикой маффин.xls",
+          "storedName": "tbcv9kt2z3hyilyc1nfteju6u47489yt.xls",
+          "subdir": "disk/c87",
+          "path": "files/attachments/disk/c87/tbcv9kt2z3hyilyc1nfteju6u47489yt.xls",
+          "size": 8704,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 6483,
+          "name": "FILE_ID",
+          "value": "2025",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Ванильный с голубикой маффин.xls (8.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2025&exact=N&fileName=%D0%92%D0%B0%D0%BD%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%B8%D0%BA%D0%BE%D0%B9%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD.xls\nВанильный с голубикой маффин.xls (8.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2025&exact=N&fileName=%D0%92%D0%B0%D0%BD%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%B8%D0%BA%D0%BE%D0%B9%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9147,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-04 13:59:10",
+      "text": "карту на пирог с говядиной плииииииз))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9151,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:00:20",
+      "text": "извиняюсь, отвлеклас",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9156,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:02:42",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2095,
+          "physicalFileId": 2833,
+          "referenceType": "DISK_OBJECT",
+          "name": "ДЕликатеска пирог с мясом.xls",
+          "storedName": "dla8fxk5dckmyz6q9kg2gted0ii50wf0.xls",
+          "subdir": "disk/93a",
+          "path": "files/attachments/disk/93a/dla8fxk5dckmyz6q9kg2gted0ii50wf0.xls",
+          "size": 11264,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 6796,
+          "name": "FILE_ID",
+          "value": "2095",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "ДЕликатеска пирог с мясом.xls (11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2095&exact=N&fileName=%D0%94%D0%95%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D1%81%D0%BA%D0%B0%20%D0%BF%D0%B8%D1%80%D0%BE%D0%B3%20%D1%81%20%D0%BC%D1%8F%D1%81%D0%BE%D0%BC.xls\nДЕликатеска пирог с мясом.xls (11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2095&exact=N&fileName=%D0%94%D0%95%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D1%81%D0%BA%D0%B0%20%D0%BF%D0%B8%D1%80%D0%BE%D0%B3%20%D1%81%20%D0%BC%D1%8F%D1%81%D0%BE%D0%BC.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9203,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-04 14:26:58",
+      "text": "Я не могу его открыть:f09f98b1:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9204,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:29:23",
+      "text": "Да как так то",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9205,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:29:30",
+      "text": "Предыдущие открылис?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9206,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-04 14:29:43",
+      "text": "Да",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6830,
+          "name": "REPLY_ID",
+          "value": "9205",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9214,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:32:56",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2105,
+          "physicalFileId": 2848,
+          "referenceType": "DISK_OBJECT",
+          "name": "ДЕликатеска пирог с мясом.xls",
+          "storedName": "dla8fxk5dckmyz6q9kg2gted0ii50wf0.xls",
+          "subdir": "disk/93a",
+          "path": "files/attachments/disk/93a/dla8fxk5dckmyz6q9kg2gted0ii50wf0.xls",
+          "size": 11264,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 6839,
+          "name": "FILE_ID",
+          "value": "2105",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "ДЕликатеска пирог с мясом (1).xls (11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2105&exact=N&fileName=%D0%94%D0%95%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D1%81%D0%BA%D0%B0%20%D0%BF%D0%B8%D1%80%D0%BE%D0%B3%20%D1%81%20%D0%BC%D1%8F%D1%81%D0%BE%D0%BC%20%281%29.xls\nДЕликатеска пирог с мясом (1).xls (11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2105&exact=N&fileName=%D0%94%D0%95%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D1%81%D0%BA%D0%B0%20%D0%BF%D0%B8%D1%80%D0%BE%D0%B3%20%D1%81%20%D0%BC%D1%8F%D1%81%D0%BE%D0%BC%20%281%29.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9215,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-04 14:34:18",
+      "text": "Открылось!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9219,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-04 14:37:26",
+      "text": "ураааа",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 10000,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-05 13:14:49",
+      "text": "Вера, сос! нужна помощь. Можешь мне скинуть накладную из метро на покупку мелкого инвентаря? Накладная от 17.06. Пытаюсь вернуть инвентарь, который властью данной мною мне принадлежит лаборатории по разработкам по праву",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 10021,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-05 13:32:08",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2220,
+          "physicalFileId": 3006,
+          "referenceType": "DISK_OBJECT",
+          "name": "Елена закупка МЕТРО.xls",
+          "storedName": "9bchbbfzxhs2f30cu725gkrd34ucascp.xls",
+          "subdir": "disk/468",
+          "path": "files/attachments/disk/468/9bchbbfzxhs2f30cu725gkrd34ucascp.xls",
+          "size": 25600,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 7228,
+          "name": "FILE_ID",
+          "value": "2220",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Елена закупка МЕТРО.xls (25 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2220&exact=N&fileName=%D0%95%D0%BB%D0%B5%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D0%9C%D0%95%D0%A2%D0%A0%D0%9E.xls\nЕлена закупка МЕТРО.xls (25 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2220&exact=N&fileName=%D0%95%D0%BB%D0%B5%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D0%9C%D0%95%D0%A2%D0%A0%D0%9E.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11144,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-06 16:45:37",
+      "text": "У меня что-то с программой",
+      "attachments": [
+        {
+          "fileId": 2458,
+          "physicalFileId": 3277,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_IMG_4555_1080_1920_80.jpg",
+          "storedName": "1cqjalzcr0qzrsaytjtf1cwtvc0h7saw",
+          "subdir": "disk/5f4",
+          "path": "files/attachments/disk/5f4/1cqjalzcr0qzrsaytjtf1cwtvc0h7saw",
+          "size": 230470,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 8061,
+          "name": "FILE_ID",
+          "value": "2458",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "У меня что-то с программой\nhandled_IMG_4555_1080_1920_80.jpg (225.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2458&exact=N&fileName=handled_IMG_4555_1080_1920_80.jpg\nhandled_IMG_4555_1080_1920_80.jpg (225.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2458&exact=N&fileName=handled_IMG_4555_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11147,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-06 16:53:45",
+      "text": "Вот так выглядит сейчас результат моей двухдневной боли((",
+      "attachments": [
+        {
+          "fileId": 2461,
+          "physicalFileId": 3280,
+          "referenceType": "DISK_OBJECT",
+          "name": "КБЖУ яичные маффины.xlsx",
+          "storedName": "93k81eiw9vc286idwp3d2uwj2cx86p7c.xlsx",
+          "subdir": "disk/af3",
+          "path": "files/attachments/disk/af3/93k81eiw9vc286idwp3d2uwj2cx86p7c.xlsx",
+          "size": 29860,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 8064,
+          "name": "FILE_ID",
+          "value": "2461",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Вот так выглядит сейчас результат моей двухдневной боли((\nКБЖУ яичные маффины.xlsx (29.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2461&exact=N&fileName=%D0%9A%D0%91%D0%96%D0%A3%20%D1%8F%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD%D1%8B.xlsx\nКБЖУ яичные маффины.xlsx (29.16 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2461&exact=N&fileName=%D0%9A%D0%91%D0%96%D0%A3%20%D1%8F%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%84%D1%84%D0%B8%D0%BD%D1%8B.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11167,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-06 17:42:23",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2466,
+          "physicalFileId": 3289,
+          "referenceType": "DISK_OBJECT",
+          "name": "СебестоимостьПоСпецификацииНДС.epf",
+          "storedName": "k1nrtoq5lofoihsanm2406blo4fzoi6x.epf",
+          "subdir": "disk/cee",
+          "path": "files/attachments/disk/cee/k1nrtoq5lofoihsanm2406blo4fzoi6x.epf",
+          "size": 24098,
+          "contentType": "application/octet-stream"
+        }
+      ],
+      "params": [
+        {
+          "id": 8072,
+          "name": "FILE_ID",
+          "value": "2466",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "СебестоимостьПоСпецификацииНДС.epf (23.53 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2466&exact=N&fileName=%D0%A1%D0%B5%D0%B1%D0%B5%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%D0%9F%D0%BE%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8%D0%9D%D0%94%D0%A1.epf\nСебестоимостьПоСпецификацииНДС.epf (23.53 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2466&exact=N&fileName=%D0%A1%D0%B5%D0%B1%D0%B5%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%D0%9F%D0%BE%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8%D0%9D%D0%94%D0%A1.epf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11732,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Это уже на голову не наденешь",
+      "attachments": [
+        {
+          "fileId": 2583,
+          "physicalFileId": 3473,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_Image5946_1080_1920_80.jpg",
+          "storedName": "8x1r5l02nt3x7lx6403ery6snynsm56q",
+          "subdir": "disk/615",
+          "path": "files/attachments/disk/615/8x1r5l02nt3x7lx6403ery6snynsm56q",
+          "size": 126837,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 8578,
+          "name": "FORWARD_ID",
+          "value": "11570",
+          "json": null
+        },
+        {
+          "id": 8579,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11570",
+          "json": null
+        },
+        {
+          "id": 8580,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        },
+        {
+          "id": 8581,
+          "name": "FILE_ID",
+          "value": "2583",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Это уже на голову не наденешь\nhandled_Image5946_1080_1920_80.jpg (123.86 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2583&exact=N&fileName=handled_Image5946_1080_1920_80.jpg\nhandled_Image5946_1080_1920_80.jpg (123.86 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2583&exact=N&fileName=handled_Image5946_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11733,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Лена, хорош нагнетать обстановку. \nДавай ты будешь работать. \nЯ уже вторую неделю жду от тебя родмап по кишам и мафинам, жду таблицу которую мы согласовали с Олей по поставщикам сырья.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8582,
+          "name": "FORWARD_ID",
+          "value": "11572",
+          "json": null
+        },
+        {
+          "id": 8583,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11572",
+          "json": null
+        },
+        {
+          "id": 8584,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11734,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Я жду от тебя документы",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8585,
+          "name": "FORWARD_ID",
+          "value": "11573",
+          "json": null
+        },
+        {
+          "id": 8586,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11573",
+          "json": null
+        },
+        {
+          "id": 8587,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11735,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Сегодня скину",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8588,
+          "name": "FORWARD_ID",
+          "value": "11574",
+          "json": null
+        },
+        {
+          "id": 8589,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11574",
+          "json": null
+        },
+        {
+          "id": 8590,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11736,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8591,
+          "name": "FORWARD_ID",
+          "value": "11585",
+          "json": null
+        },
+        {
+          "id": 8592,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11585",
+          "json": null
+        },
+        {
+          "id": 8593,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11737,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Лена, прошу тебя прекратить кошмарить своими сообщениями всех сотрудников. \nПоработай дома, отдохни. \nКомпьютер есть наверно дома. Сделай мне файлы из дома. \nЯ приеду обсудим.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8594,
+          "name": "FORWARD_ID",
+          "value": "11686",
+          "json": null
+        },
+        {
+          "id": 8595,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11686",
+          "json": null
+        },
+        {
+          "id": 8596,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11738,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Большая просьба по переписки - чат производство для рабочих процессов не для разборок.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8597,
+          "name": "FORWARD_ID",
+          "value": "11692",
+          "json": null
+        },
+        {
+          "id": 8598,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11692",
+          "json": null
+        },
+        {
+          "id": 8599,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11739,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Начат звонок №61",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8600,
+          "name": "FORWARD_ID",
+          "value": "11697",
+          "json": null
+        },
+        {
+          "id": 8601,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11697",
+          "json": null
+        },
+        {
+          "id": 8602,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11740,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Звонок завершён (33 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8603,
+          "name": "FORWARD_ID",
+          "value": "11698",
+          "json": null
+        },
+        {
+          "id": 8604,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11698",
+          "json": null
+        },
+        {
+          "id": 8605,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11741,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Начат звонок №62",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8606,
+          "name": "FORWARD_ID",
+          "value": "11699",
+          "json": null
+        },
+        {
+          "id": 8607,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11699",
+          "json": null
+        },
+        {
+          "id": 8608,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11742,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Дмитрий Глобенко отказался от звонка",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8609,
+          "name": "FORWARD_ID",
+          "value": "11700",
+          "json": null
+        },
+        {
+          "id": 8610,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11700",
+          "json": null
+        },
+        {
+          "id": 8611,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11743,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Не получается у меня созвон",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8612,
+          "name": "FORWARD_ID",
+          "value": "11702",
+          "json": null
+        },
+        {
+          "id": 8613,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11702",
+          "json": null
+        },
+        {
+          "id": 8614,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11744,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Не могу говорить. Написал выше.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8615,
+          "name": "FORWARD_ID",
+          "value": "11703",
+          "json": null
+        },
+        {
+          "id": 8616,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11703",
+          "json": null
+        },
+        {
+          "id": 8617,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11745,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Это тоже не надо писать.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8618,
+          "name": "REPLY_ID",
+          "value": "11570",
+          "json": null
+        },
+        {
+          "id": 8619,
+          "name": "FORWARD_ID",
+          "value": "11704",
+          "json": null
+        },
+        {
+          "id": 8620,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11704",
+          "json": null
+        },
+        {
+          "id": 8621,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11746,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Еще раз попрошу тебя надеюсь ты меня услышишь, не надо сейчас качать и создавать нервозность. До моего приезда тишина :f09f9487: Приеду сядем обсудим. \nДай мне спокойно отдохнуть. И не дергай других сотрудников.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8622,
+          "name": "FORWARD_ID",
+          "value": "11705",
+          "json": null
+        },
+        {
+          "id": 8623,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11705",
+          "json": null
+        },
+        {
+          "id": 8624,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11747,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Ок?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8625,
+          "name": "FORWARD_ID",
+          "value": "11706",
+          "json": null
+        },
+        {
+          "id": 8626,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11706",
+          "json": null
+        },
+        {
+          "id": 8627,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11748,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Лучше если ты прямо сейчас поедешь домой и отдохнешь до понедельника.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8628,
+          "name": "FORWARD_ID",
+          "value": "11707",
+          "json": null
+        },
+        {
+          "id": 8629,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11707",
+          "json": null
+        },
+        {
+          "id": 8630,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11749,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Дома компьютера нет, буду работать из офиса. Я не устала. Я просто не могу ни до кого достучаться. Мне нужна помощь в решении моих проблем. Я не обещала, что буду удобной, но я нацелена на результат. Результат выдать не могу, потому что потому. \nЯ устала чувствовать себя тупицей несмотря на свой бэкграунд. Я не хочу развивать в себе комплекс самозванца. \nДим, я не выдвигаю ультиматум и не готова к диалогу. Я сейчас озвучиваю свои проблемы. Либо ты это принимаешь, либо нет. Я с удовольствием уйду сейчас домой, у моей старушки-мамы сегодня ДР. А вот вернемся мы к этому разговору или нет, зависеть будет не от меня. Если нужно, чтобы я примкнула к группе лизоблюдов, то это не про меня. \nСоздайте условия для работы, а потом ждете результата",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8631,
+          "name": "REPLY_ID",
+          "value": "11686",
+          "json": null
+        },
+        {
+          "id": 8632,
+          "name": "FORWARD_ID",
+          "value": "11708",
+          "json": null
+        },
+        {
+          "id": 8633,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11708",
+          "json": null
+        },
+        {
+          "id": 8634,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11750,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Ты обещал, что до конца недели я получу з/п за июль. Мне с пустыми карманами сейчас домой ехать? Я почему должна выпрашивать то, то по праву моё?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8635,
+          "name": "FORWARD_ID",
+          "value": "11709",
+          "json": null
+        },
+        {
+          "id": 8636,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11709",
+          "json": null
+        },
+        {
+          "id": 8637,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11751,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 15:59:56",
+      "text": "Зарплата 10 числа. \nСо мной в таком тоне лучше не стоит разговаривать. Ты пришла ко мне работать, а не я к тебе. \nЕсли тебя все бесит и я в том числе, то лучше тогда разойтись. Если хочешь со мной работать, то прошу уважения и такта.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8638,
+          "name": "FORWARD_ID",
+          "value": "11712",
+          "json": null
+        },
+        {
+          "id": 8639,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11712",
+          "json": null
+        },
+        {
+          "id": 8640,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11752,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Тебе надо успокоиться для начала. У нас все пашут и никто в засаде не отсиживается.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8641,
+          "name": "FORWARD_ID",
+          "value": "11716",
+          "json": null
+        },
+        {
+          "id": 8642,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11716",
+          "json": null
+        },
+        {
+          "id": 8643,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11753,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Зарплата выплачивается два раза в месяц - аванс и основная часть. Я работаю в качестве самозанятой без договора, на минуточку. По условию договора оказания услуг я получаю 50% предоплаты до начала работы и 50% после. Других условий  мы не фиксировали",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8644,
+          "name": "FORWARD_ID",
+          "value": "11718",
+          "json": null
+        },
+        {
+          "id": 8645,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11718",
+          "json": null
+        },
+        {
+          "id": 8646,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11754,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Уточню почему нет договора с тобой. Сделаем договор и оплатим тебе как можно быстрее.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8647,
+          "name": "FORWARD_ID",
+          "value": "11719",
+          "json": null
+        },
+        {
+          "id": 8648,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11719",
+          "json": null
+        },
+        {
+          "id": 8649,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11755,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Я предложила себя в качестве ресурса, использование которого, объективно, пойдет на благо для развития компании. Я найду, где себя применить. Речь сейчас не о том, кто кому больше нужен. А о том, что в этой войне не будет выигравших и проигравших, будут только одни пострадавшие.\nЯ не настроена на войну внутри компании, но я понимаю, что я борюсь с ветреными мельницами. Я могу себе позволить быть с тобой абсолютно откровенной и рубить правду-матку. У меня нет интереса высиживать. \nВот просто на секунду представь и поверь, что я говорю правду и озвучиваю реальность.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8650,
+          "name": "REPLY_ID",
+          "value": "11712",
+          "json": null
+        },
+        {
+          "id": 8651,
+          "name": "FORWARD_ID",
+          "value": "11723",
+          "json": null
+        },
+        {
+          "id": 8652,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11723",
+          "json": null
+        },
+        {
+          "id": 8653,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11756,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Это не повод. Я свою работу желаю и хочу получить за это оплату",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8654,
+          "name": "REPLY_ID",
+          "value": "11719",
+          "json": null
+        },
+        {
+          "id": 8655,
+          "name": "FORWARD_ID",
+          "value": "11724",
+          "json": null
+        },
+        {
+          "id": 8656,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11724",
+          "json": null
+        },
+        {
+          "id": 8657,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11757,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Получишь.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8658,
+          "name": "FORWARD_ID",
+          "value": "11725",
+          "json": null
+        },
+        {
+          "id": 8659,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11725",
+          "json": null
+        },
+        {
+          "id": 8660,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11758,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Я сейчас вернусь с обеда в офис, доделаю документ, который ты от меня ждешь и поеду домой. Если ты захочешь продолжить этот разговор без прекрас, то я готова. Сама я больше и слова не просолвлю, ни пикну. В результате получим то, что получим.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8661,
+          "name": "FORWARD_ID",
+          "value": "11726",
+          "json": null
+        },
+        {
+          "id": 8662,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11726",
+          "json": null
+        },
+        {
+          "id": 8663,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11759,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Еще раз повторю - это не ультиматум. Это моя четкая позиция и пытаться пойти со мной на диалог не имеет смысла.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8664,
+          "name": "FORWARD_ID",
+          "value": "11727",
+          "json": null
+        },
+        {
+          "id": 8665,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11727",
+          "json": null
+        },
+        {
+          "id": 8666,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11760,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Мне нужны взрослые сотрудники которые могут конструктивно решать проблемы, а не просто кричать с транспарантами. \nМожно все сломать и остаться у разбитого корыта, а можно спокойно шаг за шагом менять не разрушая.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8667,
+          "name": "FORWARD_ID",
+          "value": "11728",
+          "json": null
+        },
+        {
+          "id": 8668,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11728",
+          "json": null
+        },
+        {
+          "id": 8669,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11761,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Ни одну мою проблему до сих пор не решили. А начала я сообщать об этом без транспарантов",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8670,
+          "name": "FORWARD_ID",
+          "value": "11729",
+          "json": null
+        },
+        {
+          "id": 8671,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11729",
+          "json": null
+        },
+        {
+          "id": 8672,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11762,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:19",
+      "text": "Я не готов находясь в отпуске с семьей сейчас заниматься разборками.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8673,
+          "name": "FORWARD_ID",
+          "value": "11731",
+          "json": null
+        },
+        {
+          "id": 8674,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11731",
+          "json": null
+        },
+        {
+          "id": 8675,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11763,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:00:38",
+      "text": "Это апофигей. Сижу реву и не могу успокоиться",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11785,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:18:43",
+      "text": "Я не готов находясь в отпуске с семьей сейчас заниматься разборками.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8700,
+          "name": "FORWARD_ID",
+          "value": "11731",
+          "json": null
+        },
+        {
+          "id": 8701,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11731",
+          "json": null
+        },
+        {
+          "id": 8702,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11786,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:18:43",
+      "text": "Где находятся все ТТК новинок с тех процессами?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8703,
+          "name": "FORWARD_ID",
+          "value": "11764",
+          "json": null
+        },
+        {
+          "id": 8704,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11764",
+          "json": null
+        },
+        {
+          "id": 8705,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11787,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:18:43",
+      "text": "ТТК в 1С, технологические процессы я сейчас описываю. Я толко вчера закончила работу над подсчетом КБЖУ",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8706,
+          "name": "FORWARD_ID",
+          "value": "11765",
+          "json": null
+        },
+        {
+          "id": 8707,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11765",
+          "json": null
+        },
+        {
+          "id": 8708,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11788,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:18:43",
+      "text": "Чтобы сейчас не наломать дров иди отдохни.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8709,
+          "name": "FORWARD_ID",
+          "value": "11767",
+          "json": null
+        },
+        {
+          "id": 8710,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11767",
+          "json": null
+        },
+        {
+          "id": 8711,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11789,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:18:43",
+      "text": "Я то уйду, без проблем сейчас. А к чему я вернусь? \nДим, пожалуйста, услышьменя!!!! Я с глуюочайшим уважением отношусь к тому, чего смог добиться ты. Хотя бы потому, что мне самой не под силам сделать то, что смог сделать ты! Да, я заноза, но я не враг. Я - окна роста, ты понимаешь о чем я говорю. Я ни в коем случае ни на что не претендую.  Просто кухарка, но с двумя высшими образованиями. Я просто прошу - хотя бы внимательно перечитай все, что я написала. \nЯ - вольный каменщик, развернулась и ушла. Это моя абсолютная свобода. А ты не можешь уйти, это твое детище, твой бизнес. Хватит уже заниматься любительским спортом, пора выходить в профессиональную лигу. \nЯ сейчас, по сути, пишу не как наемный сотрудник, а как сторонний наблюдать ель. Я делюсь своими наблюдениями и опасениями. От того, какое ты примешь решение - мне ни жарко, ни холодно. Но я искренне хочу, чтобы все было хо-ро-хо и профессионально. \nУ тебя сейчас есть курочка,  которая несет золотое ЯИЧКО. Одно яичко! А как бы было здорово, если бы несколько курочек несло золотые яички в разные корзинки. \nА может я именно тот человек, который поможет заработать тебе первый ярд( ну, или второй).\nПросо дайте мне делать то, что я умею и не сомневайтесь в моей экспертности. Если я что-то не знаю, я обязательно спрошу. Но мне нужны условия - базовый минимум",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8712,
+          "name": "FORWARD_ID",
+          "value": "11782",
+          "json": null
+        },
+        {
+          "id": 8713,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11782",
+          "json": null
+        },
+        {
+          "id": 8714,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11790,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:18:56",
+      "text": "Аплодисменты. Занавес!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11804,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:25:42",
+      "text": "Когда я пойму, что мне терять совсем нечего…. а ты захочешь подробнее капнуть в суть, то я без цензуры выдам свои соображения на «ход ноги». Да, они не окажутся 100%  верными, но привлекут твое внимание. \nХотя я сама искренне надеюсь, что такой момент либо не настанет, либо случится оооооочень не скоро.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8734,
+          "name": "FORWARD_ID",
+          "value": "11802",
+          "json": null
+        },
+        {
+          "id": 8735,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11802",
+          "json": null
+        },
+        {
+          "id": 8736,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11807,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:27:23",
+      "text": "Я не знаю, что еще сказать и нужно ли это. Я просто хочу, чтобы все было хорошо и я работала на благо компании, у которой будет возможность оплачивать мою работу из банка финансовых результатов, а не из дотаций инвесторов",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11809,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:29:36",
+      "text": "Это ты меня не слышишь, не можешь или не хочешь. Если бы я хотел сидеть с одной курочкой я бы тебя не позвал. \nПоэтому я тебя и прошу сейчас угомонись пока меня нет, дай мне отдохнуть, мне надо набраться сил, у меня стресс каждый день в Москве. \nКогда я вернусь мы спокойно решим где и как будет работать лаборатория, где будем запускать новинки. Я скорее всего буду брать новый цех под все новинки. \nЯ уже проходил когда рубили с плеча, компании не выдерживают. \nЯ придерживаюсь китайской и еврейской философии - лучше идти по старой дороге и постепенно ее улучшать, чем все рушить и строить заново. У меня нет сил и ресурсов все рушить и строить заново. Поэтому все новинки будут запускаться по-новому с новым составом людей. \n\nНо если ты к этому не готова, то я не буду тебя держать, мне нужны стабильные люди, взрослые люди, которые решают задачи и проблемы не эмоционально, а прагматично и конструктивно.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8740,
+          "name": "FORWARD_ID",
+          "value": "11805",
+          "json": null
+        },
+        {
+          "id": 8741,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11805",
+          "json": null
+        },
+        {
+          "id": 8742,
+          "name": "FORWARD_USER_ID",
+          "value": "20",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11815,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-07 16:37:33",
+      "text": "Ленусь",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11816,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-07 16:39:28",
+      "text": "Дмитрий не относится к типу людей способному что бы то ни было говорить в лицо. Он в принципе это не умеет. В переписке - может, а живьем - нет. Живьем он будет мягок и нежен но не скажет ни слова правды.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11819,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-07 16:40:15",
+      "text": "Реально решить что бы то ни было с ним можно только в переписке, как показала практика.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11820,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:40:30",
+      "text": "Пока результат наших перепалок - я потеряла наушник. Но это же все фигня. Я получу з/п 10 числа и куплю себе новый комплект)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8748,
+          "name": "FORWARD_ID",
+          "value": "11818",
+          "json": null
+        },
+        {
+          "id": 8749,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11818",
+          "json": null
+        },
+        {
+          "id": 8750,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11821,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:40:45",
+      "text": "Бегу искат наушник",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11823,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 16:46:08",
+      "text": "Именно! Только по этой причине я пишу такие длинные и развернутые сообщения. А у Димы есть возможность потом загрузить переписку в ИИ и предположить дальнейший вариатнт развития событий.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8756,
+          "name": "REPLY_ID",
+          "value": "11819",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11834,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 17:08:59",
+      "text": "Пока результат наших перепалок - я потеряла наушник. Но это же все фигня. Я получу з/п 10 числа и куплю себе новый комплект)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8762,
+          "name": "FORWARD_ID",
+          "value": "11818",
+          "json": null
+        },
+        {
+          "id": 8763,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11818",
+          "json": null
+        },
+        {
+          "id": 8764,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11835,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 17:08:59",
+      "text": "Знаю, что твоя внутренняя философия не поддерживает ненормативную лексику, и это абсолютно верно. Но! Вот моя аффирмация на психологический баланс",
+      "attachments": [
+        {
+          "fileId": 2599,
+          "physicalFileId": 3496,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_4561.PNG",
+          "storedName": "k6z632qrviekbhw0samc1od7pl4362qm.PNG",
+          "subdir": "disk/b8d",
+          "path": "files/attachments/disk/b8d/k6z632qrviekbhw0samc1od7pl4362qm.PNG",
+          "size": 244073,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 8765,
+          "name": "FORWARD_ID",
+          "value": "11826",
+          "json": null
+        },
+        {
+          "id": 8766,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11826",
+          "json": null
+        },
+        {
+          "id": 8767,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        },
+        {
+          "id": 8768,
+          "name": "FILE_ID",
+          "value": "2599",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Знаю, что твоя внутренняя философия не поддерживает ненормативную лексику, и это абсолютно верно. Но! Вот моя аффирмация на психологический баланс\nIMG_4561.PNG (238.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2599&exact=N&fileName=IMG_4561.PNG\nIMG_4561.PNG (238.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2599&exact=N&fileName=IMG_4561.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11836,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 17:08:59",
+      "text": "Только об одном прошу, пока тебя нет - верните мне  лабораторию, которую я создала. Не нужно дополнительных инвестиций, просто верните то, что я туда принесла для реализации наших проектов. Я с понедельника уйду в процесс, перекипю. Мы сможем вернуться к этому разговору. Но от того, что мои эмоции под утихнут, суть проблемы не поменяется",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8769,
+          "name": "FORWARD_ID",
+          "value": "11829",
+          "json": null
+        },
+        {
+          "id": 8770,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11829",
+          "json": null
+        },
+        {
+          "id": 8771,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11837,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-07 17:08:59",
+      "text": "Я потеряла наушник и буду писать служебку, чтобы мне выдали премию на приобретение нового комплекта",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8772,
+          "name": "FORWARD_ID",
+          "value": "11830",
+          "json": null
+        },
+        {
+          "id": 8773,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "20:33/11830",
+          "json": null
+        },
+        {
+          "id": 8774,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14217,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-14 10:37:42",
+      "text": "Привет! Вер, а чего с з/п? Как дела обстоят?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14223,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-14 10:45:36",
+      "text": "привет! написали Диме, он сказал - дайте договор. Мы дал договор - теперь ждем от него согласования. Спрошу у Насти - возможно, что она чтото уже от него получила",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17812,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-20 22:02:08",
+      "text": "https://lknpd.nalog.ru/api/v1/receipt/773001279756/2044yt48nn/print",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17813,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-20 22:02:21",
+      "text": "Спасибо!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18437,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-21 16:49:13",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 4497,
+          "physicalFileId": 6023,
+          "referenceType": "DISK_OBJECT",
+          "name": "3F709421-9D12-4C97-B638-0BD908374E23.pdf",
+          "storedName": "d9rvxses2f2k41xhigenfhtd7hdv0sm3",
+          "subdir": "disk/ae8",
+          "path": "files/attachments/disk/ae8/d9rvxses2f2k41xhigenfhtd7hdv0sm3",
+          "size": 40035,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 14495,
+          "name": "FILE_ID",
+          "value": "4497",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "3F709421-9D12-4C97-B638-0BD908374E23.pdf (39.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4497&exact=N&fileName=3F709421-9D12-4C97-B638-0BD908374E23.pdf\n3F709421-9D12-4C97-B638-0BD908374E23.pdf (39.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4497&exact=N&fileName=3F709421-9D12-4C97-B638-0BD908374E23.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18439,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-21 16:51:18",
+      "text": "Это чек из Озона за крахмал. Я оба оставила - и   тапиоковый и модифицированный тапиоковый. Цена вопроса смешная, а я через проработку смогу сравнить результаты. С Димой было согласовано",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14496,
+          "name": "REPLY_ID",
+          "value": "18437",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22296,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-31 17:49:37",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5483,
+          "physicalFileId": 7435,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_Image567_1080_1920_80.jpg",
+          "storedName": "bcm1nsixdsun1o4ji7573bz58bpwedub",
+          "subdir": "disk/d5e",
+          "path": "files/attachments/disk/d5e/bcm1nsixdsun1o4ji7573bz58bpwedub",
+          "size": 115610,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 18028,
+          "name": "FILE_ID",
+          "value": "5483",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "handled_Image567_1080_1920_80.jpg (112.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5483&exact=N&fileName=handled_Image567_1080_1920_80.jpg\nhandled_Image567_1080_1920_80.jpg (112.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5483&exact=N&fileName=handled_Image567_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22330,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-08-31 20:18:42",
+      "text": "А чего это только Лена Брослав свою собаку шлёт. Лена Становова тоже может.:f09fa4aa:",
+      "attachments": [
+        {
+          "fileId": 5493,
+          "physicalFileId": 7458,
+          "referenceType": "DISK_OBJECT",
+          "name": "720_compress_IMG_4652.mp4",
+          "storedName": "0pmu1qpz8hdaoepvktqelm6wc5g9brtb",
+          "subdir": "disk/5ca",
+          "path": "files/attachments/disk/5ca/0pmu1qpz8hdaoepvktqelm6wc5g9brtb",
+          "size": 7781250,
+          "contentType": "video/mp4"
+        }
+      ],
+      "params": [
+        {
+          "id": 18061,
+          "name": "FILE_ID",
+          "value": "5493",
+          "json": null
+        },
+        {
+          "id": 18120,
+          "name": "LIKE",
+          "value": "13",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "А чего это только Лена Брослав свою собаку шлёт. Лена Становова тоже может.:f09fa4aa:\n720_compress_IMG_4652.mp4 (7.42 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5493&exact=N&fileName=720_compress_IMG_4652.mp4\n720_compress_IMG_4652.mp4 (7.42 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5493&exact=N&fileName=720_compress_IMG_4652.mp4",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22363,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-31 22:49:06",
+      "text": "какие сладкие зайки",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36174,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-10-05 19:09:43",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9301,
+          "physicalFileId": 13142,
+          "referenceType": "DISK_OBJECT",
+          "name": "mobile_audio_2026-10-05_19-09-31_749114B0.m4a",
+          "storedName": "w9eh0dhfw0j5ua9q7vaevkb2mei6d50h.m4a",
+          "subdir": "disk/c23",
+          "path": "files/attachments/disk/c23/w9eh0dhfw0j5ua9q7vaevkb2mei6d50h.m4a",
+          "size": 152332,
+          "contentType": "audio/x-m4a"
+        }
+      ],
+      "params": [
+        {
+          "id": 29424,
+          "name": "FILE_ID",
+          "value": "9301",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "mobile_audio_2026-10-05_19-09-31_749114B0.m4a (148.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9301&exact=N&fileName=mobile_audio_2026-10-05_19-09-31_749114B0.m4a\nmobile_audio_2026-10-05_19-09-31_749114B0.m4a (148.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9301&exact=N&fileName=mobile_audio_2026-10-05_19-09-31_749114B0.m4a",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36177,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-10-05 19:09:48",
+      "text": "BitrixGPT создал [URL=https://crm.bonumfood.ru/company/personal/user/33/tasks/task/view/400/]Аудио Задачу AI[/URL] на основании [CONTEXT=13:33/36174]сообщения[/CONTEXT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29430,
+          "name": "CLASS",
+          "value": "bx-messenger-content-item-system",
+          "json": null
+        },
+        {
+          "id": 29431,
+          "name": "AI_TASK_TRIGGER_MESSAGE_ID",
+          "value": "36174",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36188,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-05 19:48:11",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9307,
+          "physicalFileId": 13147,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_IMG_6749_1080_1920_80.jpg",
+          "storedName": "rek3hpfgm50muihilt2dmodeb87uaw7x",
+          "subdir": "disk/ce2",
+          "path": "files/attachments/disk/ce2/rek3hpfgm50muihilt2dmodeb87uaw7x",
+          "size": 223931,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 29437,
+          "name": "FILE_ID",
+          "value": "9307",
+          "json": null
+        },
+        {
+          "id": 29442,
+          "name": "LIKE",
+          "value": "33",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "handled_IMG_6749_1080_1920_80.jpg (218.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9307&exact=N&fileName=handled_IMG_6749_1080_1920_80.jpg\nhandled_IMG_6749_1080_1920_80.jpg (218.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9307&exact=N&fileName=handled_IMG_6749_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38283,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-10-12 10:40:30",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9909,
+          "physicalFileId": 14064,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_5236.JPG",
+          "storedName": "0gotpx25isvg2knp6drnhxiaa34vrqri.JPG",
+          "subdir": "disk/972",
+          "path": "files/attachments/disk/972/0gotpx25isvg2knp6drnhxiaa34vrqri.JPG",
+          "size": 47801,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 30914,
+          "name": "FILE_ID",
+          "value": "9909",
+          "json": null
+        },
+        {
+          "id": 30989,
+          "name": "LIKE",
+          "value": "13",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_5236.JPG (46.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9909&exact=N&fileName=IMG_5236.JPG\nIMG_5236.JPG (46.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9909&exact=N&fileName=IMG_5236.JPG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43924,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-26 10:48:47",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 11607,
+          "physicalFileId": 16665,
+          "referenceType": "DISK_OBJECT",
+          "name": "pishhevye-dobavki-put-bakalei (1).xlsx",
+          "storedName": "e0vsve0mmh63zhnkvmtl8bw1k2zlz695",
+          "subdir": "disk/f2f",
+          "path": "files/attachments/disk/f2f/e0vsve0mmh63zhnkvmtl8bw1k2zlz695",
+          "size": 49295,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 35165,
+          "name": "FILE_ID",
+          "value": "11607",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "pishhevye-dobavki-put-bakalei (1).xlsx (48.14 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11607&exact=N&fileName=pishhevye-dobavki-put-bakalei%20%281%29.xlsx\npishhevye-dobavki-put-bakalei (1).xlsx (48.14 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11607&exact=N&fileName=pishhevye-dobavki-put-bakalei%20%281%29.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53702,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-18 21:31:33",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14910,
+          "physicalFileId": 21448,
+          "referenceType": "DISK_OBJECT",
+          "name": "mobile_audio_2026-11-18_21-31-17_B4C9557C.m4a",
+          "storedName": "f2knos08y2tw2jz4mjnquuljauo4dn66.m4a",
+          "subdir": "disk/86b",
+          "path": "files/attachments/disk/86b/f2knos08y2tw2jz4mjnquuljauo4dn66.m4a",
+          "size": 183130,
+          "contentType": "audio/x-m4a"
+        }
+      ],
+      "params": [
+        {
+          "id": 42216,
+          "name": "FILE_ID",
+          "value": "14910",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "mobile_audio_2026-11-18_21-31-17_B4C9557C.m4a (178.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14910&exact=N&fileName=mobile_audio_2026-11-18_21-31-17_B4C9557C.m4a\nmobile_audio_2026-11-18_21-31-17_B4C9557C.m4a (178.84 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14910&exact=N&fileName=mobile_audio_2026-11-18_21-31-17_B4C9557C.m4a",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53755,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-19 09:12:28",
+      "text": ":f09f8cb9:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42248,
+          "name": "LARGE_FONT",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53756,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-19 09:12:53",
+      "text": "Это я счас вовремя прослушала )))))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53768,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-19 09:34:02",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14929,
+          "physicalFileId": 21488,
+          "referenceType": "DISK_OBJECT",
+          "name": "mobile_audio_2026-11-19_09-33-54_7F9BF8C7.m4a",
+          "storedName": "92j734c5wxmt8ex5ab5x4r6qb27y6nxo.m4a",
+          "subdir": "disk/375",
+          "path": "files/attachments/disk/375/92j734c5wxmt8ex5ab5x4r6qb27y6nxo.m4a",
+          "size": 120819,
+          "contentType": "audio/x-m4a"
+        }
+      ],
+      "params": [
+        {
+          "id": 42269,
+          "name": "FILE_ID",
+          "value": "14929",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "mobile_audio_2026-11-19_09-33-54_7F9BF8C7.m4a (117.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14929&exact=N&fileName=mobile_audio_2026-11-19_09-33-54_7F9BF8C7.m4a\nmobile_audio_2026-11-19_09-33-54_7F9BF8C7.m4a (117.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14929&exact=N&fileName=mobile_audio_2026-11-19_09-33-54_7F9BF8C7.m4a",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53769,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-19 09:34:14",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14930,
+          "physicalFileId": 21489,
+          "referenceType": "DISK_OBJECT",
+          "name": "mobile_audio_2026-11-19_09-34-12_D29414F2.m4a",
+          "storedName": "8vpsewc0jh3n34erg91q3jx28sbe15x4.m4a",
+          "subdir": "disk/76e",
+          "path": "files/attachments/disk/76e/8vpsewc0jh3n34erg91q3jx28sbe15x4.m4a",
+          "size": 69136,
+          "contentType": "audio/x-m4a"
+        }
+      ],
+      "params": [
+        {
+          "id": 42270,
+          "name": "FILE_ID",
+          "value": "14930",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "mobile_audio_2026-11-19_09-34-12_D29414F2.m4a (67.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14930&exact=N&fileName=mobile_audio_2026-11-19_09-34-12_D29414F2.m4a\nmobile_audio_2026-11-19_09-34-12_D29414F2.m4a (67.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14930&exact=N&fileName=mobile_audio_2026-11-19_09-34-12_D29414F2.m4a",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53783,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-19 09:44:55",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53784,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-19 09:45:29",
+      "text": "А главное я тоже только в это время выходила с работы - с удовольствием тебя б подвезла",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53791,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-19 09:58:29",
+      "text": "Ой, не тот случай. Я вчера такая злая уехала, такая возбужденная. Я продолжаю мыть лабораторию, ее так засрали. Я уже один раз генералила там, мыла столы, стеллажи, стены. Теперь по второму кругу. До рвотного рефлекса, до блевотни, прости за эпитеты. А ситуация выходит следующая: у нас есть в штате уборщица, которая сидит на лепке начинок и обходится производству чуть дешевле, чем лепщица. И есть я, которая третий день моет цех, а стоит раза в четыре дороже уборщицы. Я до сих пор психую. Занавес",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42286,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 42287,
+          "name": "DATE_TS",
+          "value": "1795017600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56018,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-24 15:02:53",
+      "text": "Привет! Можешь меня в график выплат поставить?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57184,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-26 12:49:28",
+      "text": "Ленусик",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57185,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-26 12:49:31",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57186,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-26 12:49:36",
+      "text": "а куда ты пропала",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57233,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-26 13:55:56",
+      "text": "Привет! Не пропала, лечусь. Натягалась тяжестей, спину потянула. Планировала сегодня уже выйти, но поясница еще болит. Дошла утром до метро и обратно домой вернулась. Завтра буду. Продолжаю мазаться",
+      "attachments": [],
+      "params": [
+        {
+          "id": 45020,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 45021,
+          "name": "DATE_TEXT",
+          "value": "Завтра",
+          "json": null
+        },
+        {
+          "id": 45022,
+          "name": "DATE_TS",
+          "value": "1795708800",
+          "json": null
+        },
+        {
+          "id": 45023,
+          "name": "DATE_TS",
+          "value": "1795795200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57234,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-26 13:56:29",
+      "text": "я тебя жалею ❤",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57235,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-26 13:56:39",
+      "text": "переведу сегодня зп тебе",
+      "attachments": [],
+      "params": [
+        {
+          "id": 45024,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 45025,
+          "name": "DATE_TS",
+          "value": "1795708800",
+          "json": null
+        },
+        {
+          "id": 45026,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57236,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-26 13:56:52",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57488,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-26 19:36:01",
+      "text": "Я только что узнала, что маффины взяли золото:f09f98ad::f09f98ad::f09f98ad:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57489,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-26 19:36:18",
+      "text": "Ревуууу, от радости реву",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57490,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-26 19:36:52",
+      "text": "Умница! Я поздравляю тебя! :f09f9898: :f09fa5b3:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57517,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-11-26 21:27:46",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15944,
+          "physicalFileId": 23003,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_7254.PNG",
+          "storedName": "a09i6m651cfoe5qjr19e6xl9ogvwqizz.PNG",
+          "subdir": "disk/bf4",
+          "path": "files/attachments/disk/bf4/a09i6m651cfoe5qjr19e6xl9ogvwqizz.PNG",
+          "size": 104710,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 45248,
+          "name": "FILE_ID",
+          "value": "15944",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_7254.PNG (102.26 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15944&exact=N&fileName=IMG_7254.PNG\nIMG_7254.PNG (102.26 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15944&exact=N&fileName=IMG_7254.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

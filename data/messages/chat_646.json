@@ -1,0 +1,267 @@
+{
+  "messages": [
+    {
+      "id": 6213,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 12:30:30",
+      "text": "[USER=5][/USER] создал чат",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4519,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6214,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 12:30:30",
+      "text": "Групповой чат. Общайтесь, делитесь файлами, комментируйте сообщения коллег и ставьте лайки",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4520,
+          "name": "COMPONENT_ID",
+          "value": "ChatCreationMessage",
+          "json": null
+        },
+        {
+          "id": 4521,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6215,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 12:30:30",
+      "text": "[USER=5][/USER] пригласил в чат [USER=10][/USER], [USER=13][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4522,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 4523,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6216,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-30 12:30:30",
+      "text": "Начат звонок №35",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4524,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 4525,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 4526,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":35,\"MESSAGE_TEXT\":\"Начат звонок №35\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6219,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-07-30 12:32:56",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1532,
+          "physicalFileId": 2045,
+          "referenceType": "DISK_OBJECT",
+          "name": "cbb5138e3d6cf5435f3acc7cb0bc035d.jpg",
+          "storedName": "k9x05sm51jg07m4jp70b3exoy2a9zepn.jpg",
+          "subdir": "disk/19a",
+          "path": "files/attachments/disk/19a/k9x05sm51jg07m4jp70b3exoy2a9zepn.jpg",
+          "size": 180740,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 4530,
+          "name": "FILE_ID",
+          "value": "1532",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "cbb5138e3d6cf5435f3acc7cb0bc035d.jpg (176.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1532&exact=N&fileName=cbb5138e3d6cf5435f3acc7cb0bc035d.jpg\ncbb5138e3d6cf5435f3acc7cb0bc035d.jpg (176.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1532&exact=N&fileName=cbb5138e3d6cf5435f3acc7cb0bc035d.jpg\ncbb5138e3d6cf5435f3acc7cb0bc035d.jpg (176.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1532&exact=N&fileName=cbb5138e3d6cf5435f3acc7cb0bc035d.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6222,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-07-30 12:33:31",
+      "text": ":f09f8eaf: Всем привет! Планёрка в 9-00 — подключайтесь по ссылке :f09f9497:\nhttps://crm.bonumfood.ru/video/FGcNQ7NP",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4531,
+          "name": "FORWARD_ID",
+          "value": "6021",
+          "json": null
+        },
+        {
+          "id": 4532,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "chat437/6021",
+          "json": null
+        },
+        {
+          "id": 4533,
+          "name": "FORWARD_USER_ID",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6231,
+      "authorId": 5,
+      "author": "Аккаунт менеджер Sirida Group",
+      "date": "2026-07-30 12:37:54",
+      "text": "Звонок завершён (8 мин 16 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4545,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 4546,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 4547,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":35,\"INITIATOR_ID\":5,\"MESSAGE_TEXT\":\"Звонок завершён (8 мин 16 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

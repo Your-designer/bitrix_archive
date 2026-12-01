@@ -1,0 +1,682 @@
+{
+  "messages": [
+    {
+      "id": 50662,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-11 15:45:38",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40117,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50678,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-11 15:46:10",
+      "text": "Супер",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54226,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-20 10:01:55",
+      "text": "https://us04web.zoom.us/j/79311885059?pwd=bB1Dvc4qufO1U3xED0aL8YxJODGBIs.1",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54870,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-21 17:09:22",
+      "text": "Коллеги, добрый день!\n\nВ связи с предстоящим переходом на самостоятельное техническое сопровождение коробочной версии Bitrix24 со стороны нашей компании хотел бы начать процесс передачи необходимых доступов и технической информации.\n\nНа данном этапе предлагаю начать с вопросов, касающихся административных доступов и организации авторизации пользователей.\n\nТакже отмечу, что в процессе передачи управления у меня возникнет ряд дополнительных вопросов, связанных с технической архитектурой системы, её настройками, интеграциями и особенностями текущей реализации. Буду направлять их постепенно, по мере получения ответов на предыдущие вопросы, чтобы последовательно разобраться в устройстве системы и обеспечить корректный переход на самостоятельное сопровождение.\n\nПрошу ответить на следующие вопросы (заранее благодарю):\n\n1. Доступы и учётные записи\n- Какие административные доступы к Bitrix24 сейчас существуют и какие из них необходимо передать нашей стороне?\n- Кто на текущий момент обладает полными административными правами в системе?\n- Есть ли отдельные учётные записи с расширенными правами, используемые специалистами SiridaGroup для технического обслуживания?\n- Какие доступы и учётные записи необходимо оформить или передать мне для полноценного администрирования системы?\n- Есть ли дополнительные технические учётные записи, сервисные пользователи или другие механизмы доступа, используемые для обслуживания Bitrix24?\n\n2. Архитектура авторизации пользователей\nХотелось бы отдельно разобраться, как организован процесс авторизации сотрудников в нашей коробочной версии Bitrix24.\n\nВ частности:\n- Используется ли стандартная внутренняя авторизация Bitrix24 или подключена внешняя система авторизации (LDAP / Active Directory, SSO и т. д.)?\n- Почему при создании учётной записи нового сотрудника необходимо обращаться к специалистам Sirida для получения логина и пароля?\n- Где фактически хранятся учётные данные пользователей и каким образом происходит проверка авторизации?\n- Кто отвечает за создание, изменение, блокировку и восстановление учётных записей сотрудников?\n- Каким образом после завершения нашего сотрудничества будет организовано самостоятельное управление пользователями и восстановление доступа без участия Sirida?\n\n3. Передача управления\nТакже прошу уточнить, какие действия необходимо выполнить с вашей стороны, чтобы после завершения сопровождения наша компания полностью контролировала административные доступы, управление пользователями и техническое обслуживание коробочной версии Bitrix24.\n\nБуду признателен за подробные пояснения по данным вопросам. При необходимости можем организовать отдельную техническую встречу с демонстрацией текущих настроек непосредственно в системе.\n\nНаша задача — обеспечить полноценный и беспроблемный переход на самостоятельное сопровождение без потери существующих возможностей и доступа к необходимым инструментам управления.\n\nЗаранее благодарю за сотрудничество!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43121,
+          "name": "FORWARD_ID",
+          "value": "54488",
+          "json": null
+        },
+        {
+          "id": 43122,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "8:100/54488",
+          "json": null
+        },
+        {
+          "id": 43123,
+          "name": "FORWARD_USER_ID",
+          "value": "100",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54871,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-21 17:09:46",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15279,
+          "physicalFileId": 22018,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_2255.jpg",
+          "storedName": "dgexmvmjepu8ky4ht80p0b5zkt22ai0x.jpg",
+          "subdir": "disk/4af",
+          "path": "files/attachments/disk/4af/dgexmvmjepu8ky4ht80p0b5zkt22ai0x.jpg",
+          "size": 177098,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 43124,
+          "name": "FILE_ID",
+          "value": "15279",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_2255.jpg (172.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15279&exact=N&fileName=IMG_2255.jpg\nIMG_2255.jpg (172.95 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15279&exact=N&fileName=IMG_2255.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54873,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-21 17:10:47",
+      "text": "Ок. Я им сейчас тоже написал.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55720,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 09:05:12",
+      "text": "Дим, доброе утро!\n\n[b]Кратко по текущему статусу передачи Bitrix24 от Sirida.\n\nЧто уже выяснили:[/b]\n- Административные доступы — у нас есть две учётные записи с правами администратора (одна из них твоя, одна еще кому-то принадлежит и одна принадлежит их стороне).\n- Авторизация пользователей — используется стандартная внутренняя авторизация Bitrix24, без LDAP / AD / SSO (эти три модуля позволяют связать Bitrix24 с другими системами компании, например с корпоративной базой сотрудников или общей системой учётных записей или сайтом компании, чтобы пользователи могли авторизоваться и управлять своими доступами централизованно)\n- Управление пользователями — можем самостоятельно создавать и администрировать учётные записи через панель управления.\n- Почта — есть проблемка с авторизацией почтового сервера, из-за которой не работают приглашения новых пользователей.\n\n[b]Что запросил у Sirida дополнительно вчера (еще формируют ответ со вчерашнего дня):[/b]\n- Резервное копирование — схема создания, хранения и восстановления копий.\n- Техническая архитектура — версии и конфигурация основных компонентов системы.\n- Кастомные доработки — собственные модули, компоненты и изменения кода.\n- Интеграции — перечень внешних сервисов и механизмов обмена данными.\n- Фоновые процессы — Cron-задачи, агенты и автоматизация.\n- История сопровождения — выполненные работы, незавершённые задачи и известные технические проблемы.\n\n\nP.S. Просто держу тебя в курсе. Общая суть в том, что администратор имеет полный контроль над порталом Bitrix24: может управлять учётными записями пользователей, удалять их, а также изменять уровень прав доступа и при необходимости снимать административные права.\n\nСоответственно, после получения всей необходимой информации и доступов от Sirida ты сможешь назначить меня администратором. Я, в свою очередь, проведу ревизию всех учётных записей и прав пользователей, чтобы проверить актуальность доступов и убрать из системы лишние или неиспользуемые учётные записи.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43760,
+          "name": "DATE_TEXT",
+          "value": "вчерашнего",
+          "json": null
+        },
+        {
+          "id": 43761,
+          "name": "DATE_TS",
+          "value": "1795449600",
+          "json": null
+        },
+        {
+          "id": 43764,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55725,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-24 09:09:20",
+      "text": "Саша, доброе утро! Отлично.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55726,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-24 09:09:51",
+      "text": "Мне надо посмотреть чат одного из сотрудников, материально ответственного, как это сделать?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55734,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 09:23:54",
+      "text": "пу-пу-пууу. личные переписки защищены у Bitrix\nЕсли речь идет о личной переписке сотрудника с коллегой, то штатного способа открыть личный чат от лица администратора нет.\nЕсли речь о переписке с клиентом через CRM, то там где-то должна быть возможность настроить права на просмотр истории диалогов. Могу чекнуть этот вопрос более подробно. Там где-то должен быть раздел настроек Открытых линий. Это скорее всего в клиентах -> Контакт-центр -> выбираешь любую открытую линию и там дложны быть права доступа. Это можно делать даже с ролью/правами \"директора\" не говоря уже об админе.\n\nНо есть еще один вариантик!\nЭто залезть в БД. В этом прелесть коробочной версии, так как все переписки должны храниться в таблице im_message в MySql или MariaDb. Sirida еще не дала ответ что там используется, но вариант рабочий",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55735,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 09:26:17",
+      "text": "1. Сервер наш. \n2. Коробка, а не облако\n\nСледовательно, т.к вся серверная инфрастурктура принадлежит BF, доступ к БД – Добро пожаловать!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55739,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-24 09:28:25",
+      "text": "надо это сделать",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55740,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 09:28:48",
+      "text": "Сейчас получу всю, необходимую информацию от Сириды, и если вопрос будет еще актуален – достану данные в удобочитаемом виде.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55743,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 09:37:24",
+      "text": "Единственное, что меня изнутри несколько смущает факт просмотра переписки сотрудника, но на другой чаше весов материальная ответственность сотрудника перед компанией. Вторая чаша перевешивает! \nЯ это к тому, что данное решение мне далось крайне нелегко с этической точки зрения. Но вторая перевешивает.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55783,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-24 10:15:22",
+      "text": "У нас в компании обнаружены хищения и я хочу уволить серьезного сотрудника и боюсь как бы она не сделала гадости",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55785,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-24 10:15:45",
+      "text": "100%",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56388,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-25 11:48:40",
+      "text": "Доброе утро, Дим!\n\nНаконец удалось получить ответ непосредственно от технического специалиста Сириды, а не получать \"уверенные правильные\" ответы от менеджера. Капец,чтобы до него достучаться.... ладно, неважно! К делу.\n\nСитуация оказалась немного странной: ранее их менеджер довольно уверенно утверждал, что SSH-ключей у них нет и никаких других способов подключения к серверу тоже. Я уточнял, как тогда они вообще выполняли технические работы: через панель управления хостингом? На это ответили, что панели тоже нет. Дак а как тогда? других путей не может быть\n\nВ итоге технический специалист подтвердил, что они подключаются к серверу именно по SSH, используя приватный ключ. Подключение выполняется от имени root, по адресу `62.173.149.132`. Также на нашей стороне настроена фильтрация по IP — подключаться можно только из офиса. Панели управления сервером или виртуальной инфраструктурой, по их словам, нет. Уточняю у них сейчас где именно стоит фильтр на ip.\n\nТаким образом, теперь хотя бы понятно, каким способом они получают доступ к серверу и в каком направлении двигаться нам. Предварительно рассматриваем вариант с созданием для Димы Солынского отдельной учётной записи с административными правами и подключением по его собственному SSH-ключу. Чтобы Дима С стал владельцем не только железа, но и софта Битрикс24. Также сейчас идет уточнение кому по итогу принадлежит лицензия коробки Btirix24\n\nНа сегодня, с 13:00 до 14:00, у нас запланирован созвон с Димой С. Хотим вместе разобраться в технических нюансах и определить конкретный порядок передачи ему административного доступа и полного технического контроля над сервером.Там технические нюансы есть, можно разными путями передать.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56393,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-25 11:52:12",
+      "text": "По лицензии. Все супер! Полное юридическое название компании-владельца продукта или ФИО частного владельца\nОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БОНУМ ФУД\"\nДоступ к технической поддержке, закрытому клиентскому форуму, а также к дистрибутивам продукта в виде исходных кодов на данный момент предоставлен пользователю admin_bonumfood - https://crm.bonumfood.ru/company/personal/user/1/ .",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56394,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-25 11:54:48",
+      "text": "Доступ к изначальному дистрибутиву и тех поддержке, а также форуму битрикс у нас тоже есть.\nОсталось только получить права на сервер. Сегодня занимаемся этим вопросом.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44252,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 44253,
+          "name": "DATE_TS",
+          "value": "1795622400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56710,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-25 16:57:34",
+      "text": "Держу в курсе.\n\nНа данный момент технические специалисты Сириды уже занимаются созданием отдельной учётной записи для нашего сисадмина с полными административными правами. После того как Дима проверит доступ и убедится, что всех полномочий достаточно для полноценного управления сервером, мы сможем отозвать доступы специалистов Сириды.\n\nРечь именно о самом сервере — и это сейчас самое главное. Нам необходимо, чтобы полный технический контроль над серверной инфраструктурой, включая базы данных, исходный код и установленное программное обеспечение, находился на нашей стороне, а у Сириды после завершения передачи не оставалось административного доступа, после чего можно будет уже со спокойно душой отпустить их, убрав из самого портала Bitrix24 (имею ввиду веб-интерфейс и app. Это все уже имеет второстепенный характер на фоне сервера)\n\nТакже я отдельно выяснил вопрос (убедился в вопросе) о необходимости официального представителя/интегратора или сторонней тех поддержки со стороны Битрикс24. Как мы и обсуждали на созвоне, компания [b]не обязывает[/b] нас привлекать стороннего подрядчика для сопровождения коробочной версии. Мы приобрели лицензию и вправе самостоятельно администрировать и обслуживать систему. Более того, пока действует лицензия, у нас есть возможность обращаться непосредственно в техническую поддержку Битрикс24 (вендору), если возникают вопросы.\n\nЕщё один важный момент — сроки действия лицензии. Нам необходимо выяснить, когда именно она была приобретена и когда заканчивается её текущий период. Дело в том, что при своевременном продлении можно существенно сэкономить: если оплатить продление не позднее чем за 90 дней до окончания лицензии, его стоимость составит 30% от первоначальной цены. Насколько я понял, существует также возможность продления на таких же условиях в течение 15 дней после окончания лицензии, но этот момент я пока дополнительно уточняю.\n\nЕсли лицензию не продлить, мы не теряем сам портал, но лишаемся ряда возможностей, фишечек и функций, которые зависят от действующей лицензии. Полный список того, что станет недоступно, у меня есть и я его \"думаю\" поэтому здесь перечислять не буду.\n\nГлавное сейчас — разобраться с датой окончания лицензии и не пропустить период, когда можно продлить её на наиболее выгодных условиях. Выясняю дату покупки, пока Сирида готовит учетку для ДимыС",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56770,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-25 17:23:56",
+      "text": "Как будет время, посмотри, пожалуйста, до какого числа написано действие лицензии у тебя и нажми на подробнее.\nДействительно ли в июле 2026 года приобреталась лицензия?",
+      "attachments": [
+        {
+          "fileId": 15680,
+          "physicalFileId": 22655,
+          "referenceType": "DISK_OBJECT",
+          "name": "Снимок экрана 2026-11-25 в 17.20.33.png",
+          "storedName": "hxs1vsisdz4h0k1lddotqpd95sb961lm.png",
+          "subdir": "disk/0e0",
+          "path": "files/attachments/disk/0e0/hxs1vsisdz4h0k1lddotqpd95sb961lm.png",
+          "size": 142607,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 44622,
+          "name": "FILE_ID",
+          "value": "15680",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Как будет время, посмотри, пожалуйста, до какого числа написано действие лицензии у тебя и нажми на подробнее.\nДействительно ли в июле 2026 года приобреталась лицензия?\nСнимок экрана 2026-11-25 в 17.20.33.png (139.26 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15680&exact=N&fileName=%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-11-25%20%D0%B2%2017.20.33.png\nСнимок экрана 2026-11-25 в 17.20.33.png (139.26 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15680&exact=N&fileName=%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-11-25%20%D0%B2%2017.20.33.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57087,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-26 10:59:16",
+      "text": "Доброго утра, Дим! Пусть выставка нового продукта будет благословением!\n\nОтчет по работе:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57088,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-26 11:00:21",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15767,
+          "physicalFileId": 22783,
+          "referenceType": "DISK_OBJECT",
+          "name": "mobile_audio_2026-11-26_10-59-32_879D8122.m4a",
+          "storedName": "jgtb7k0tjfyjx4z6vs7y4d2vex4zqbki.m4a",
+          "subdir": "disk/352",
+          "path": "files/attachments/disk/352/jgtb7k0tjfyjx4z6vs7y4d2vex4zqbki.m4a",
+          "size": 446181,
+          "contentType": "audio/x-m4a"
+        }
+      ],
+      "params": [
+        {
+          "id": 44900,
+          "name": "FILE_ID",
+          "value": "15767",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "mobile_audio_2026-11-26_10-59-32_879D8122.m4a (435.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15767&exact=N&fileName=mobile_audio_2026-11-26_10-59-32_879D8122.m4a\nmobile_audio_2026-11-26_10-59-32_879D8122.m4a (435.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15767&exact=N&fileName=mobile_audio_2026-11-26_10-59-32_879D8122.m4a",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57093,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-26 11:02:01",
+      "text": "Подпинываю ребят, сегодня сервер должен перейти под наше управление. После чего будут отозваны права Сириды",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44902,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 44903,
+          "name": "DATE_TS",
+          "value": "1795708800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57094,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-26 11:02:27",
+      "text": "Саша, доброе утро! Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

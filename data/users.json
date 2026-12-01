@@ -1,0 +1,239 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin BonumFood",
+      "avatar": null
+    },
+    {
+      "id": 4,
+      "name": "Engineer SiridaGroup",
+      "avatar": "files/attachments/main/463/8qfhsdc0bl2zfaqw0mzpmvu0sswp92m0/Большой размер (1).PNG"
+    },
+    {
+      "id": 5,
+      "name": "Аккаунт менеджер Sirida Group",
+      "avatar": "files/attachments/main/b31/m0ryw8ivck0z4gi0ht09xs1nxppftqn0/Большой размер.PNG"
+    },
+    {
+      "id": 7,
+      "name": "BitrixGPT",
+      "avatar": "files/attachments/main/474/fcpyk761zgx6xirh1gu218f23y155fco/default.png"
+    },
+    {
+      "id": 10,
+      "name": "Анастасия Ананьина",
+      "avatar": "files/attachments/main/197/jazj8f6qwjwlc4ka50vngd87ni9ngaa8/avatar.png"
+    },
+    {
+      "id": 11,
+      "name": "Сергей Максимов",
+      "avatar": "files/attachments/main/327/fpcijfdojigd1bzt3u40kauhs8owylcm/avatar.png"
+    },
+    {
+      "id": 12,
+      "name": "Александр Цаголов",
+      "avatar": "files/attachments/main/5ea/h78vw85evs0tkvwpdpafztjpcl8t7n0h/Дигора 2024.png"
+    },
+    {
+      "id": 13,
+      "name": "Вера Батиева",
+      "avatar": "files/attachments/main/7c3/56g4t4x6xowvw07ddmp0gny01jhqbgkp/avatar.png"
+    },
+    {
+      "id": 14,
+      "name": "Виктория Салло",
+      "avatar": "files/attachments/main/241/1dap67r0ij15w6q4hx0v5w9p03l5otgp/avatar.png"
+    },
+    {
+      "id": 15,
+      "name": "Инна Касьянчук",
+      "avatar": "files/attachments/main/0a8/zrag88k3cbre628cgluhcebw5uflfz1x/51d64546-307a-4611-ad3a-9de640a9d2e3.jpg.png"
+    },
+    {
+      "id": 16,
+      "name": "Ольга Панина",
+      "avatar": "files/attachments/main/f74/apalx0vkeu3hbn41qa7obrst4niy730y/IMG_4194 (002).PNG"
+    },
+    {
+      "id": 17,
+      "name": "Ирина Завьялова",
+      "avatar": "files/attachments/main/308/bt2ljod0hv47hy9zri2lnqkxig7v1kfg/avatar.png"
+    },
+    {
+      "id": 18,
+      "name": "Елена Брослав",
+      "avatar": "files/attachments/main/21f/hazzbqhafmwlm3it5f7sgheohcig5y89/avatar.png"
+    },
+    {
+      "id": 19,
+      "name": "Анна Самойлова",
+      "avatar": "files/attachments/main/60e/mv0eh8bei0dn177kzl32gzbdve9rhnb7/2018-03-17 14-31-58.JPG.png"
+    },
+    {
+      "id": 20,
+      "name": "Дмитрий Глобенко",
+      "avatar": "files/attachments/main/cd5/svr3h3ld71ft9gsm0xp3im1spirfl64t/avatar.png"
+    },
+    {
+      "id": 21,
+      "name": "Артур Хачиров",
+      "avatar": "files/attachments/main/0e7/o2p47xa23iq98nu5afldzwbg4gv02a5b/avatar.png"
+    },
+    {
+      "id": 22,
+      "name": "Артем Митрофанов",
+      "avatar": "files/attachments/main/3b7/q9nqd82230zixlbpiz106ktn06jwmifk/avatar.png"
+    },
+    {
+      "id": 23,
+      "name": "Евгений Руденко",
+      "avatar": "files/attachments/main/77c/ctvqljr7jt24unwvspw4r4l28hi38tlz/avatar.png"
+    },
+    {
+      "id": 24,
+      "name": "Дмитрий Салынский",
+      "avatar": null
+    },
+    {
+      "id": 25,
+      "name": "Екатерина Яковлева",
+      "avatar": "files/attachments/main/04d/ujg32v91a6ilan7ceq9321mya3mibx35/3d3e4a61-bdb1-421a-ba7f-e98d5a22c5f6.png"
+    },
+    {
+      "id": 26,
+      "name": "Марина Петрова",
+      "avatar": null
+    },
+    {
+      "id": 27,
+      "name": "Лариса Денисова",
+      "avatar": null
+    },
+    {
+      "id": 28,
+      "name": "Анжелика Дзудцова",
+      "avatar": "files/attachments/main/8ba/lm09k3z32ka24d53opi795jr5u8qwobb/avatar.png"
+    },
+    {
+      "id": 29,
+      "name": "Виктория Моисеева",
+      "avatar": null
+    },
+    {
+      "id": 30,
+      "name": "Александр Стадников",
+      "avatar": null
+    },
+    {
+      "id": 31,
+      "name": "Мадаминжон Жураев",
+      "avatar": null
+    },
+    {
+      "id": 32,
+      "name": "Кирилл Ивкин",
+      "avatar": "files/attachments/main/3a5/3irvlnru8l0q93e7nh1n4d5kse2xtdp0/avatar.png"
+    },
+    {
+      "id": 33,
+      "name": "Елена Становова",
+      "avatar": "files/attachments/main/a0f/ds1505lsz24lqvtk6hna6ehr1sjpd1ge/avatar.png"
+    },
+    {
+      "id": 34,
+      "name": "Константин Сорокин",
+      "avatar": null
+    },
+    {
+      "id": 39,
+      "name": "Daria Melnikova",
+      "avatar": null
+    },
+    {
+      "id": 40,
+      "name": "Анастасия",
+      "avatar": null
+    },
+    {
+      "id": 41,
+      "name": "Виктория",
+      "avatar": null
+    },
+    {
+      "id": 43,
+      "name": "Гость",
+      "avatar": null
+    },
+    {
+      "id": 44,
+      "name": "Артур",
+      "avatar": null
+    },
+    {
+      "id": 45,
+      "name": "Ирина",
+      "avatar": null
+    },
+    {
+      "id": 46,
+      "name": "Гость",
+      "avatar": null
+    },
+    {
+      "id": 47,
+      "name": "Елизавета Панкратова",
+      "avatar": null
+    },
+    {
+      "id": 49,
+      "name": "Гость",
+      "avatar": null
+    },
+    {
+      "id": 50,
+      "name": "Сергей",
+      "avatar": null
+    },
+    {
+      "id": 51,
+      "name": "Гость",
+      "avatar": null
+    },
+    {
+      "id": 52,
+      "name": "Гость",
+      "avatar": null
+    },
+    {
+      "id": 53,
+      "name": "Гость",
+      "avatar": null
+    },
+    {
+      "id": 54,
+      "name": "Гость",
+      "avatar": null
+    },
+    {
+      "id": 69,
+      "name": "Александр",
+      "avatar": null
+    },
+    {
+      "id": 90,
+      "name": "Валентин Нечаев",
+      "avatar": null
+    },
+    {
+      "id": 99,
+      "name": "Anton  Leonenko",
+      "avatar": null
+    },
+    {
+      "id": 100,
+      "name": "Alexander Andronov",
+      "avatar": "files/attachments/main/b01/4be61i81di6dwrb36j9jkjly670vxgxi/i50EZGNwXq0.jpg.png"
+    }
+  ]
+}

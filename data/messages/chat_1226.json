@@ -1,0 +1,96 @@
+{
+  "messages": [
+    {
+      "id": 50666,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-11 15:45:38",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40121,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56504,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-25 14:07:09",
+      "text": "Мне специалист сообщил ответы. На вашей стороне настроена фильтрация по IP, мы только с офиса можем подключится. Подключаемся по приватному ключу. Если требуется - можем сменить пароль на учетке root и прислать новый (вопрос куда надежнее его присылать)?\nssh root@62.173.149.132\n\n\n------------------------------------------------------\nAlexander Andronov [сегодня, 15:55] #chat13671/1467367\nЧерез какую панель или интерфейс сейчас осуществляется управление сервером? Есть ли панель управления хостингом или виртуальной инфраструктурой (например, ISPmanager, Proxmox, панель провайдера или аналогичная)?\n------------------------------------------------------\nТакой панели нет. Управление сервером только через ssh",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44338,
+          "name": "FORWARD_ID",
+          "value": "56149",
+          "json": null
+        },
+        {
+          "id": 44339,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "8:100/56149",
+          "json": null
+        },
+        {
+          "id": 44340,
+          "name": "FORWARD_USER_ID",
+          "value": "8",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57593,
+      "authorId": 100,
+      "author": "Alexander Andronov",
+      "date": "2026-11-27 10:09:04",
+      "text": "Дим, привет! Доброго утра в твою жизнь)))\n\nХочу собрать основную техническую информацию по серверу и получить локальные копии некоторых  данных, чтобы в дальнейшем иметь возможность самостоятельно разбираться в структуре и работе системы.\n\nМожешь, пожалуйста, помочь со следующим?\n\n1. Техническая информация о сервере и Bitrix24\n\n\t1)\tВерсия и дистрибутив Linux.\n\t2)\tВерсия коробочного Bitrix24.\n\t3)\tВерсии PHP и MySQL/MariaDB.\n\t4)\tВерсия Nginx/Apache.\n\t5)\tПуть к корневой директории Bitrix24.\n\n2. Файловое хранилище\n\n\t1)\tОпределить общий размер каталога /upload/ (он находится где-то внутри директории Bitrix24)\n\nЕсли размер позволяет, подготовить полный архив этого каталога с сохранением исходной структуры и наименований папок и файлов.\n\n3. База данных\n\n\t1)\tУточнить используемую СУБД и её версию.\n\t2)\tОпределить общий размер всей базы данных Bitrix24.\n\t3)\tПодготовить полный дамп базы в формате SQL со всеми таблицами, структурой и данными.\n\t4)\tУпаковать дамп в архив для передачи bitrix_database.sql.gz\n\n\nНа первом этапе хотелось бы получить техническую информацию и понять объём файлового хранилища и базы данных. Если размеры позволяют, можно сразу подготовить оба архива.\n\nСпасибо!\nПродублировал в whatsapp",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

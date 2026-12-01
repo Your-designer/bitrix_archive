@@ -1,0 +1,767 @@
+{
+  "messages": [
+    {
+      "id": 6237,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 12:46:44",
+      "text": "[USER=12][/USER] создал чат",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4548,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6238,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 12:46:44",
+      "text": "Групповой чат. Общайтесь, делитесь файлами, комментируйте сообщения коллег и ставьте лайки",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4549,
+          "name": "COMPONENT_ID",
+          "value": "ChatCreationMessage",
+          "json": null
+        },
+        {
+          "id": 4550,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6239,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 12:46:44",
+      "text": "[USER=12][/USER] пригласил в чат [USER=14][/USER], [USER=21][/USER], [USER=11][/USER], [USER=13][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4551,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 4552,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6242,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-07-30 12:47:53",
+      "text": "Внес 55.6 + оплатил 101.6 зп\nДолг 0",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6611,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-07-30 18:26:41",
+      "text": "Внёс 546 от АД и 300 от ДГ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18525,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-21 18:27:30",
+      "text": "Внес в кассу (целевой взнос) 46900 и 45300р. Прошу вернуть на след неделе.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14551,
+          "name": "DATE_TEXT",
+          "value": "неделе",
+          "json": null
+        },
+        {
+          "id": 14552,
+          "name": "DATE_TS",
+          "value": "1787500800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21976,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-30 21:49:37",
+      "text": "------------------------------------------------------\nАлександр Цаголов [21.08.2026] #chat648/18525\nВнес в кассу (целевой взнос) 46900 и 45300р. Прошу вернуть на след неделе.\n------------------------------------------------------\n[USER=12][/USER] создал [URL=https://crm.bonumfood.ru/company/personal/user/0/tasks/task/view/309/]задачу[/URL] на основании [CONTEXT=chat648/18525]сообщения[/CONTEXT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17593,
+          "name": "CLASS",
+          "value": "bx-messenger-content-item-system",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22670,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-01 15:47:10",
+      "text": "46900 и 45300р. - получил из кассы (на ип),\nСегодня Паниной отправил 45000 в счет зп июль",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18394,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 18395,
+          "name": "DATE_TS",
+          "value": "1788278400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 27089,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-12 15:26:57",
+      "text": "Внёс в сейф 500 от ДГ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 27098,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-12 15:40:14",
+      "text": ":f09f9180:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 22108,
+          "name": "LARGE_FONT",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 27099,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-12 15:40:29",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34824,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-01 11:38:08",
+      "text": "Получил 250-6% = 235\nвыплатил \nзп 200\nполучил из кассы 103.5\nвыплатил аренду 188.5\nИтого касса мне должна 50",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35043,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-01 17:09:30",
+      "text": "От Анжелы в кассу офиса внесли 950т. \nасса должна Анжеле 950",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41117,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-19 13:17:57",
+      "text": "Покупка 19.10.2026 11:45\n\n[1 шт] Сыр мягкий \"Рикотта\", 200 г 174 ₽\n[1 шт] Лепешка с сыром сулугуни на гриле, кафе 178 ₽\n[1 шт] Лепешка с сыром сулугуни и зеленью, кафе 158 ₽\n[1 шт] Творог из козьего молока мягкий 4% 145 ₽\n[1 шт] Хачапури с сыром и шпинатом 308 ₽\n[1 шт] Сырники \"Нежные\" зам., 600 г 720 ₽\n[1 шт] Сырники классические, зам., 600 г 690 ₽\n[1 шт] Сырники творожные, зам., 840 г 790 ₽\n[1 шт] Пакет-майка \"Вкусвилл\" малый 8 ₽\n\n\nИТОГО: 3171р. \nОплата картой: 3171.00р.\nНачислено на карту бонусов: 16.80р.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32953,
+          "name": "DATE_TEXT",
+          "value": "19.10.2026 11:45",
+          "json": null
+        },
+        {
+          "id": 32954,
+          "name": "DATE_TS",
+          "value": "1792399500",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41119,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-19 13:20:03",
+      "text": "[USER=13]Вера Батиева[/USER]  \nздесь товары для проработки Натальей\nкроме сыра и творога\n3171-174-145 = 2852р",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41127,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-19 13:39:40",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 10694,
+          "physicalFileId": 15269,
+          "referenceType": "DISK_OBJECT",
+          "name": "Заявка_на_закупку_образцы_аналоги_19-10-2026.xlsx",
+          "storedName": "dw1l0qd0digrnql0xpt6orw9swcn8918.xlsx",
+          "subdir": "disk/b9e",
+          "path": "files/attachments/disk/b9e/dw1l0qd0digrnql0xpt6orw9swcn8918.xlsx",
+          "size": 9987,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 32959,
+          "name": "FILE_ID",
+          "value": "10694",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Заявка_на_закупку_образцы_аналоги_19-10-2026.xlsx (9.75 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10694&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D1%83_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D1%8B_%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8_19-10-2026.xlsx\nЗаявка_на_закупку_образцы_аналоги_19-10-2026.xlsx (9.75 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10694&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D1%83_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D1%8B_%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8_19-10-2026.xlsx\nЗаявка_на_закупку_образцы_аналоги_19-10-2026.xlsx (9.75 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10694&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D1%83_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D1%8B_%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8_19-10-2026.xlsx\nЗаявка_на_закупку_образцы_аналоги_19-10-2026.xlsx (9.75 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10694&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D1%83_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D1%8B_%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8_19-10-2026.xlsx\nЗаявка_на_закупку_образцы_аналоги_19-10-2026.xlsx (9.75 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10694&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D1%83_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D1%8B_%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8_19-10-2026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47208,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-03 15:04:27",
+      "text": "29/10 Получил 350\n-6% = 329\nвыплатил\nзп АЦ за сент -177,6\nвилс -113.5\nвернул в кассу (карта ВБ) -37. 9",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37441,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47286,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-03 17:12:18",
+      "text": "Саша ты чтото с арифметикой не того))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47288,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-03 17:12:35",
+      "text": "37,9 ты мне отдал",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47306,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-03 18:00:08",
+      "text": "Да, точно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49201,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-08 15:28:58",
+      "text": "Получил от Алана 331. В пн принесу.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49204,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-08 16:58:20",
+      "text": "Вышли пожалуйста УПД в, чат со счетами, чтобы с утра оплатили ему",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49205,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-08 17:06:24",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 13518,
+          "physicalFileId": 19414,
+          "referenceType": "DISK_OBJECT",
+          "name": "Документ 24.pdf",
+          "storedName": "f0o21slyi96og460ct39zxfnvdj1wra4",
+          "subdir": "disk/bbe",
+          "path": "files/attachments/disk/bbe/f0o21slyi96og460ct39zxfnvdj1wra4",
+          "size": 3913893,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 39043,
+          "name": "FILE_ID",
+          "value": "13518",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Документ 24.pdf (3.73 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13518&exact=N&fileName=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2024.pdf\nДокумент 24.pdf (3.73 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13518&exact=N&fileName=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2024.pdf\nДокумент 24.pdf (3.73 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13518&exact=N&fileName=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2024.pdf\nДокумент 24.pdf (3.73 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13518&exact=N&fileName=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2024.pdf\nДокумент 24.pdf (3.73 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13518&exact=N&fileName=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2024.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49208,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-08 17:18:46",
+      "text": "Спасибо!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49564,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-09 17:44:48",
+      "text": "Внёс в кассу 331",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39308,
+          "name": "REPLY_ID",
+          "value": "49201",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49566,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-09 17:45:25",
+      "text": "Оплатил 3т за шиномонтаж Михаила, просьба возместить",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51400,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-13 10:48:39",
+      "text": "Отправили вчера Аудитор на такси. Просьба компенсировать",
+      "attachments": [
+        {
+          "fileId": 14230,
+          "physicalFileId": 20430,
+          "referenceType": "DISK_OBJECT",
+          "name": "sber_statement_13-11-2026_10-47-57.pdf",
+          "storedName": "u0y392ljl5i3om0majet6t43fbtv9glq",
+          "subdir": "disk/873",
+          "path": "files/attachments/disk/873/u0y392ljl5i3om0majet6t43fbtv9glq",
+          "size": 130453,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 40625,
+          "name": "FILE_ID",
+          "value": "14230",
+          "json": null
+        },
+        {
+          "id": 40626,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 40627,
+          "name": "DATE_TS",
+          "value": "1794499200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Отправили вчера Аудитор на такси. Просьба компенсировать\nsber_statement_13-11-2026_10-47-57.pdf (127.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14230&exact=N&fileName=sber_statement_13-11-2026_10-47-57.pdf\nsber_statement_13-11-2026_10-47-57.pdf (127.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14230&exact=N&fileName=sber_statement_13-11-2026_10-47-57.pdf\nsber_statement_13-11-2026_10-47-57.pdf (127.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14230&exact=N&fileName=sber_statement_13-11-2026_10-47-57.pdf\nsber_statement_13-11-2026_10-47-57.pdf (127.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14230&exact=N&fileName=sber_statement_13-11-2026_10-47-57.pdf\nsber_statement_13-11-2026_10-47-57.pdf (127.4 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14230&exact=N&fileName=sber_statement_13-11-2026_10-47-57.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

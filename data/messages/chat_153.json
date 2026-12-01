@@ -1,0 +1,757 @@
+{
+  "messages": [
+    {
+      "id": 210,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-16 17:35:49",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 199,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 234,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-07-16 17:40:26",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 223,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39608,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-15 13:38:36",
+      "text": "e1cib/data/Справочник.ВариантыОтчетов?ref=b99000155debc80211f1c87e99376d1e",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43417,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-23 14:38:18",
+      "text": "Справка об отсутствии задолженности",
+      "attachments": [
+        {
+          "fileId": 11365,
+          "physicalFileId": 16275,
+          "referenceType": "DISK_OBJECT",
+          "name": "ООО _БОНУМ ФУД__9731140169-773101001_Справка_об_исполнении_обязанности_по_уплате_налогов,_сборов,_пеней,_штрафов_за период с 22.10 по 22.10 2026 года.pdf",
+          "storedName": "diyc3wpyx7n6seg1e3ql7h2j132gyhwd.pdf",
+          "subdir": "disk/d7a",
+          "path": "files/attachments/disk/d7a/diyc3wpyx7n6seg1e3ql7h2j132gyhwd.pdf",
+          "size": 99015,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 34742,
+          "name": "FILE_ID",
+          "value": "11365",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Справка об отсутствии задолженности\nООО _БОНУМ ФУД__9731140169-773101001_Справка_об_исполнении_обязанности_по_уплате_налогов,_сборов,_пеней,_штрафов_за период с 22.10 по 22.10 2026 года.pdf (96.69 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11365&exact=N&fileName=%D0%9E%D0%9E%D0%9E%20_%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94__9731140169-773101001_%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BE%D0%B1_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8_%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BF%D0%BE_%D1%83%D0%BF%D0%BB%D0%B0%D1%82%D0%B5_%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%2C_%D1%81%D0%B1%D0%BE%D1%80%D0%BE%D0%B2%2C_%D0%BF%D0%B5%D0%BD%D0%B5%D0%B9%2C_%D1%88%D1%82%D1%80%D0%B0%D1%84%D0%BE%D0%B2_%D0%B7%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%20%D1%81%2022.10%20%D0%BF%D0%BE%2022.10%202026%20%D0%B3%D0%BE%D0%B4%D0%B0.pdf\nООО _БОНУМ ФУД__9731140169-773101001_Справка_об_исполнении_обязанности_по_уплате_налогов,_сборов,_пеней,_штрафов_за период с 22.10 по 22.10 2026 года.pdf (96.69 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11365&exact=N&fileName=%D0%9E%D0%9E%D0%9E%20_%D0%91%D0%9E%D0%9D%D0%A3%D0%9C%20%D0%A4%D0%A3%D0%94__9731140169-773101001_%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BE%D0%B1_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8_%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BF%D0%BE_%D1%83%D0%BF%D0%BB%D0%B0%D1%82%D0%B5_%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%2C_%D1%81%D0%B1%D0%BE%D1%80%D0%BE%D0%B2%2C_%D0%BF%D0%B5%D0%BD%D0%B5%D0%B9%2C_%D1%88%D1%82%D1%80%D0%B0%D1%84%D0%BE%D0%B2_%D0%B7%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%20%D1%81%2022.10%20%D0%BF%D0%BE%2022.10%202026%20%D0%B3%D0%BE%D0%B4%D0%B0.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43430,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-23 15:16:29",
+      "text": "ок, спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45559,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-29 13:37:55",
+      "text": "Вера, приветик!\nСегодня ждут оплаты следующие поставщики:\nМеридиан  ✅ \nФортис Пак ✅ \nФуд Восток\nККУК\nАвагян\nДжусоев\nДобрамол\nМарр руссия ✅ \nСоната 1упд ✅ \nТД НТК (но их можно и во вторник)\nАртэ",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36269,
+          "name": "DATE_TEXT",
+          "value": "вторник",
+          "json": null
+        },
+        {
+          "id": 36270,
+          "name": "DATE_TS",
+          "value": "1793721600",
+          "json": null
+        },
+        {
+          "id": 36322,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45631,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-29 15:25:49",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 12430,
+          "physicalFileId": 17693,
+          "referenceType": "DISK_OBJECT",
+          "name": "Акт сверки №934 от 29.10.2026г Бонум фуд.pdf",
+          "storedName": "foyhh2x153iiuappfk4feavn52sk5n1g",
+          "subdir": "disk/6e2",
+          "path": "files/attachments/disk/6e2/foyhh2x153iiuappfk4feavn52sk5n1g",
+          "size": 75691,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 36313,
+          "name": "FILE_ID",
+          "value": "12430",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Акт сверки №934 от 29.10.2026г Бонум фуд.pdf (73.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12430&exact=N&fileName=%D0%90%D0%BA%D1%82%20%D1%81%D0%B2%D0%B5%D1%80%D0%BA%D0%B8%20%E2%84%96934%20%D0%BE%D1%82%2029.10.2026%D0%B3%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D1%84%D1%83%D0%B4.pdf\nАкт сверки №934 от 29.10.2026г Бонум фуд.pdf (73.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12430&exact=N&fileName=%D0%90%D0%BA%D1%82%20%D1%81%D0%B2%D0%B5%D1%80%D0%BA%D0%B8%20%E2%84%96934%20%D0%BE%D1%82%2029.10.2026%D0%B3%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D1%84%D1%83%D0%B4.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45632,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-29 15:26:09",
+      "text": "☝️Алита",
+      "attachments": [
+        {
+          "fileId": 12432,
+          "physicalFileId": 17695,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6795.PNG",
+          "storedName": "l3x938qd1d73n571w453y2n68j5b81hn.PNG",
+          "subdir": "disk/44e",
+          "path": "files/attachments/disk/44e/l3x938qd1d73n571w453y2n68j5b81hn.PNG",
+          "size": 1137102,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 36314,
+          "name": "FILE_ID",
+          "value": "12432",
+          "json": null
+        },
+        {
+          "id": 36360,
+          "name": "LIKE",
+          "value": "13",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "☝️Алита\nIMG_6795.PNG (1.08 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12432&exact=N&fileName=IMG_6795.PNG\nIMG_6795.PNG (1.08 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12432&exact=N&fileName=IMG_6795.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45725,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-29 17:27:14",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 12466,
+          "physicalFileId": 17740,
+          "referenceType": "DISK_OBJECT",
+          "name": "Prais-list.pdf",
+          "storedName": "hx5roi36o4kw5m2cldczgtdspr6hmba8",
+          "subdir": "disk/f8a",
+          "path": "files/attachments/disk/f8a/hx5roi36o4kw5m2cldczgtdspr6hmba8",
+          "size": 159281,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 36370,
+          "name": "FILE_ID",
+          "value": "12466",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Prais-list.pdf (155.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12466&exact=N&fileName=Prais-list.pdf\nPrais-list.pdf (155.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12466&exact=N&fileName=Prais-list.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52582,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-16 14:57:50",
+      "text": "☝️Добрамол",
+      "attachments": [
+        {
+          "fileId": 14515,
+          "physicalFileId": 20843,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_7056.PNG",
+          "storedName": "i9fw8brgagwpklo8lezzql2vi7caw43l.PNG",
+          "subdir": "disk/7cb",
+          "path": "files/attachments/disk/7cb/i9fw8brgagwpklo8lezzql2vi7caw43l.PNG",
+          "size": 1396533,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 41449,
+          "name": "FILE_ID",
+          "value": "14515",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "☝️Добрамол\nIMG_7056.PNG (1.33 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14515&exact=N&fileName=IMG_7056.PNG\nIMG_7056.PNG (1.33 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14515&exact=N&fileName=IMG_7056.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52638,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-16 16:46:28",
+      "text": "☝️Фактор Фуд",
+      "attachments": [
+        {
+          "fileId": 14527,
+          "physicalFileId": 20857,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_7058.PNG",
+          "storedName": "vf9bc5hgh80l6t5vq6dsijgp1gbh8pkx.PNG",
+          "subdir": "disk/095",
+          "path": "files/attachments/disk/095/vf9bc5hgh80l6t5vq6dsijgp1gbh8pkx.PNG",
+          "size": 1409832,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 41498,
+          "name": "FILE_ID",
+          "value": "14527",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "☝️Фактор Фуд\nIMG_7058.PNG (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14527&exact=N&fileName=IMG_7058.PNG\nIMG_7058.PNG (1.34 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14527&exact=N&fileName=IMG_7058.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56304,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-25 09:25:40",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15589,
+          "physicalFileId": 22512,
+          "referenceType": "DISK_OBJECT",
+          "name": "Заявление о перечислении ЗП.doc",
+          "storedName": "1137lzq3pnjd7r958dewkgt2syqd1e4j.doc",
+          "subdir": "disk/0d4",
+          "path": "files/attachments/disk/0d4/1137lzq3pnjd7r958dewkgt2syqd1e4j.doc",
+          "size": 31232,
+          "contentType": "application/msword"
+        }
+      ],
+      "params": [
+        {
+          "id": 44166,
+          "name": "FILE_ID",
+          "value": "15589",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Заявление о перечислении ЗП.doc (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15589&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%97%D0%9F.doc\nЗаявление о перечислении ЗП.doc (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15589&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%97%D0%9F.doc",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56306,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-25 09:26:15",
+      "text": "Привет! Завтра подпишу и принесу оригинал",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44167,
+          "name": "DATE_TEXT",
+          "value": "Завтра",
+          "json": null
+        },
+        {
+          "id": 44168,
+          "name": "DATE_TS",
+          "value": "1795708800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56307,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-25 09:26:35",
+      "text": "Ларису предупредила, ждет от тебя отмашку",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56308,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 09:26:46",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56309,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 09:26:57",
+      "text": "А сегодня на старую карту?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44169,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 44170,
+          "name": "DATE_TS",
+          "value": "1795622400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56310,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-25 09:27:25",
+      "text": "мне все равно, как вам удобно. Но лучше на новую, если успеете",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44171,
+          "name": "REPLY_ID",
+          "value": "56309",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56311,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 09:27:37",
+      "text": "Поняла",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56356,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-25 10:45:04",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15604,
+          "physicalFileId": 22539,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_CamScanner 25_1080_1920_80.jpg",
+          "storedName": "eahjk3gyr70jcofnzw7c4aan93qb46lv",
+          "subdir": "disk/f27",
+          "path": "files/attachments/disk/f27/eahjk3gyr70jcofnzw7c4aan93qb46lv",
+          "size": 190182,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 44211,
+          "name": "FILE_ID",
+          "value": "15604",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "handled_CamScanner 25_1080_1920_80.jpg (185.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15604&exact=N&fileName=handled_CamScanner%2025_1080_1920_80.jpg\nhandled_CamScanner 25_1080_1920_80.jpg (185.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15604&exact=N&fileName=handled_CamScanner%2025_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56358,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-25 10:45:24",
+      "text": "Оригинал передам завтра",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44212,
+          "name": "DATE_TEXT",
+          "value": "передам завтра",
+          "json": null
+        },
+        {
+          "id": 44213,
+          "name": "DATE_TS",
+          "value": "1795622400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57325,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-26 16:05:37",
+      "text": "Привет! Передала",
+      "attachments": [],
+      "params": [
+        {
+          "id": 45081,
+          "name": "REPLY_ID",
+          "value": "56358",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 57335,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-26 16:09:20",
+      "text": "Сегодня спрашивали по оплатам:\n1. СПХ 114 978\n2. Пантелеев (счет на сумму 3500 руб, отправила Инне), плюс им аренда кулеров и текущая оплата.\n3. Интернет решения 3195 руб.\n4. Соната\n5. ККУК\n6. МилМол (поставка была месяц назад)‼️",
+      "attachments": [],
+      "params": [
+        {
+          "id": 45085,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 45086,
+          "name": "DATE_TS",
+          "value": "1795708800",
+          "json": null
+        },
+        {
+          "id": 45190,
+          "name": "DATE_TEXT",
+          "value": "месяц",
+          "json": null
+        },
+        {
+          "id": 45191,
+          "name": "DATE_TS",
+          "value": "1796054400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

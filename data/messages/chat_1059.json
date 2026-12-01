@@ -1,0 +1,424 @@
+{
+  "messages": [
+    {
+      "id": 33184,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-27 21:12:48",
+      "text": "[USER=16]Ольга Панина[/USER] создал [URL=/company/personal/user/16/tasks/task/view/378/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27092,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33185,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-27 21:15:51",
+      "text": "[USER=16]Ольга Панина[/USER] добавил задачу в коллабу SayPay финансирование поставок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27093,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33186,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-27 21:17:30",
+      "text": "[USER=16]Ольга Панина[/USER] добавил чек-лист Чек-лист 1 с 4 пунктами",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27094,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33187,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-27 21:18:51",
+      "text": "[USER=16]Ольга Панина[/USER] добавил соисполнителя(ей) [USER=13]Вера Батиева[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27095,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33189,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-27 21:19:57",
+      "text": "[USER=16]Ольга Панина[/USER] добавил наблюдателя(ей) [USER=12]Александр Цаголов[/USER], [USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27098,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33193,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-27 21:23:15",
+      "text": "Поставщики, которые согласились работать с Сай Пэй:\n\n1. Добрамол (сыр моцарелла)\n\n2. Джусоев (вакуумные пакеты)\n\nИх представителям передаю 28.09.26 контакты [USER=13]Вера Батиева[/USER] для курирования регистрации на платформе Сай Пэй.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27103,
+          "name": "DATE_TEXT",
+          "value": "передаю 28.09.26",
+          "json": null
+        },
+        {
+          "id": 27104,
+          "name": "DATE_TS",
+          "value": "1790611200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33194,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-27 21:24:57",
+      "text": "Агро Юг и Густочиз должны дать обратную связь по работе с Сай Пэй 28.09.26",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33195,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-27 21:27:21",
+      "text": "[USER=16]Ольга Панина[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27105,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33264,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-28 10:00:46",
+      "text": "Густочиз также дали свое согласие на работу с Сай Пэй 28.09.26, зарегистрировались, переключаю на [USER=13]Вера Батиева[/USER]",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33265,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-28 10:01:01",
+      "text": "[USER=16]Ольга Панина[/USER] изменил стадию на Выполняются",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27165,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35648,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-04 09:04:58",
+      "text": "[USER=16]Ольга Панина[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1791180000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1791180000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28994,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35796,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 09:00:22",
+      "text": "[USER=16]Ольга Панина[/USER], задача просрочена [TIMESTAMP=1791180000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1791180000 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29136,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37200,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-08 07:06:53",
+      "text": "Задачу закрываю, так как все поставщики из списка дали согласие на работу с Сэй Пэй",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37201,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-08 07:06:57",
+      "text": "[USER=16]Ольга Панина[/USER] изменил стадию на Сделаны",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30125,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37202,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-08 07:09:43",
+      "text": "[USER=16]Ольга Панина[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30126,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "messages": [
+    {
+      "id": 37856,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-09 16:41:31",
+      "text": "Цель\nПередать производство пиццы на контрактное производство в ООО «Мастерская Вкуса» (бренд Ozzo Frost, Коломна) и освободить свои мощности под мини-пироги, бао, киши, маффины и сырники. Первый проект — пиццетты для Яндекс Лавки. Через него закрепляемся в Лавке и затем заводим туда наш основной ассортимент.\n\nСхема\n- Ozzo Frost — изготовитель: производит по нашим ТТК, в согласованной упаковке, .\n\n- Бонум Фуд — поставщик сети: договор с Лавкой, рецептуры и технология, контроль качества, забор продукции из Коломны (EXW), склад, доставка в РЦ от своего имени.\nВопрос: кто оформляет декларацию ЕАЭС и указывается изготовителем на маркировке?- На упаковке: изготовитель — ООО «МВ»?; «произведено по заказу» и приём претензий — ООО «Бонум Фуд»?.\n\nЭтап 1 — Яндекс Лавка (заморозка, без бренда)\nПиццетта Римская 10×20: Пепперони, Маргарита, мясная. Прогноз — по 5 000 шт в месяц каждого SKU.\n\nЭтап 2 — после стабильного запуска\nОсновы для Фрешмаркета, Ашан «Золотая птица» на период выхода, новые запросы сетей по пицце. Продажа конвейерных печей Ozzo Frost в рассрочку. Обсуждаем дистрибуцию Ozzo Frost в наших сетях.\n\nКлючевые условия для Ozzo Frost\nЦены EXW без НДС, фиксированы на 6 месяцев. Оплата — 40 дней. Остаточный срок годности при отгрузке — не менее 90%. Ответственность за срыв заказов и качество переносим из договора с Лавкой без её крайностей. Конфиденциальность и запрет предлагать наши SKU нашим клиентам.\n\nПорядок работы\n1. NDA с Ozzo Frost → 2. Их ответы на вопросы и документы → 3. Аудит площадки и передача технологии → 4. Пробная выработка, лаборатория, утверждение образцов в Лавке → 5. Договор поставки → 6. Аудит Лавки на площадке в Коломне → 7. Первая поставка в РЦ.\n\nКоординация проекта - Цаголов А\nЛавка (договор, допуск стороннего изготовителя, аудит) — Брослав Е.\nКачество, маркировка, документы, аудит площадки — Завьялова И.\nТехнология и запуск производства — Нечаев В., .\nДоговоры, проверка контрагента, расчёты — Батиева В., Марина Петрова\nСырье и упаковка — Панина О.\nЛогистика (рефрижератор, склад, РЦ) — Хачиров А.",
+      "attachments": [
+        {
+          "fileId": 9807,
+          "physicalFileId": 13864,
+          "referenceType": "DISK_OBJECT",
+          "name": "Письмо_Коломна_v4_условия_и_вопросы.docx",
+          "storedName": "iruq999q2ksqboasc5mqidt3zrk0tgn3.docx",
+          "subdir": "disk/ebd",
+          "path": "files/attachments/disk/ebd/iruq999q2ksqboasc5mqidt3zrk0tgn3.docx",
+          "size": 25949,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 30624,
+          "name": "FILE_ID",
+          "value": "9807",
+          "json": null
+        },
+        {
+          "id": 30625,
+          "name": "DATE_TEXT",
+          "value": "месяц",
+          "json": null
+        },
+        {
+          "id": 30626,
+          "name": "DATE_TS",
+          "value": "1792080000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Цель\nПередать производство пиццы на контрактное производство в ООО «Мастерская Вкуса» (бренд Ozzo Frost, Коломна) и освободить свои мощности под мини-пироги, бао, киши, маффины и сырники. Первый проект — пиццетты для Яндекс Лавки. Через него закрепляемся в Лавке и затем заводим туда наш основной ассортимент.\n\nСхема\n- Ozzo Frost — изготовитель: производит по нашим ТТК, в согласованной упаковке, .\n\n- Бонум Фуд — поставщик сети: договор с Лавкой, рецептуры и технология, контроль качества, забор продукции из Коломны (EXW), склад, доставка в РЦ от своего имени.\nВопрос: кто оформляет декларацию ЕАЭС и указывается изготовителем на маркировке?- На упаковке: изготовитель — ООО «МВ»?; «произведено по заказу» и приём претензий — ООО «Бонум Фуд»?.\n\nЭтап 1 — Яндекс Лавка (заморозка, без бренда)\nПиццетта Римская 10×20: Пепперони, Маргарита, мясная. Прогноз — по 5 000 шт в месяц каждого SKU.\n\nЭтап 2 — после стабильного запуска\nОсновы для Фрешмаркета, Ашан «Золотая птица» на период выхода, новые запросы сетей по пицце. Продажа конвейерных печей Ozzo Frost в рассрочку. Обсуждаем дистрибуцию Ozzo Frost в наших сетях.\n\nКлючевые условия для Ozzo Frost\nЦены EXW без НДС, фиксированы на 6 месяцев. Оплата — 40 дней. Остаточный срок годности при отгрузке — не менее 90%. Ответственность за срыв заказов и качество переносим из договора с Лавкой без её крайностей. Конфиденциальность и запрет предлагать наши SKU нашим клиентам.\n\nПорядок работы\n1. NDA с Ozzo Frost → 2. Их ответы на вопросы и документы → 3. Аудит площадки и передача технологии → 4. Пробная выработка, лаборатория, утверждение образцов в Лавке → 5. Договор поставки → 6. Аудит Лавки на площадке в Коломне → 7. Первая поставка в РЦ.\n\nКоординация проекта - Цаголов А\nЛавка (договор, допуск стороннего изготовителя, аудит) — Брослав Е.\nКачество, маркировка, документы, аудит площадки — Завьялова И.\nТехнология и запуск производства — Нечаев В., .\nДоговоры, проверка контрагента, расчёты — Батиева В., Марина Петрова\nСырье и упаковка — Панина О.\nЛогистика (рефрижератор, склад, РЦ) — Хачиров А.\nПисьмо_Коломна_v4_условия_и_вопросы.docx (25.34 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9807&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F_%D0%B8_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.docx\nПисьмо_Коломна_v4_условия_и_вопросы.docx (25.34 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9807&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F_%D0%B8_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.docx\nПисьмо_Коломна_v4_условия_и_вопросы.docx (25.34 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9807&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F_%D0%B8_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.docx\nПисьмо_Коломна_v4_условия_и_вопросы.docx (25.34 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9807&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F_%D0%B8_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.docx\nПисьмо_Коломна_v4_условия_и_вопросы.docx (25.34 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9807&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F_%D0%B8_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.docx\nПисьмо_Коломна_v4_условия_и_вопросы.docx (25.34 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9807&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F_%D0%B8_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37860,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-09 16:43:33",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] [USER=17]Ирина Завьялова[/USER] [USER=13]Вера Батиева[/USER] [USER=90]Валентин Нечаев[/USER] [USER=18]Елена Брослав[/USER]   посмотрите пожалуйстаc сегодня схему работы в целом. Если возражений нет - я отправляю письмо в Коломну, чтобы инициировать процесс.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30628,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 30629,
+          "name": "DATE_TS",
+          "value": "1791561600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38260,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-12 09:51:58",
+      "text": "Валентин Нечаев вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38415,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-12 14:21:30",
+      "text": "Ирина Завьялова вступила в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38437,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-12 14:57:00",
+      "text": "Елена Брослав вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38445,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-12 15:00:31",
+      "text": "Начат звонок №264",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31011,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 31012,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 31013,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":264,\"MESSAGE_TEXT\":\"Начат звонок №264\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38446,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-12 15:00:54",
+      "text": "Звонок завершён (23 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31014,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 31015,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 31016,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":264,\"INITIATOR_ID\":18,\"MESSAGE_TEXT\":\"Звонок завершён (23 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38447,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-12 15:01:15",
+      "text": "Коллеги, во сколько обсуждаем?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39125,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-14 13:54:59",
+      "text": "Ольга Панина вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39713,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-15 15:45:34",
+      "text": "Сергей Максимов вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39843,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-15 19:10:50",
+      "text": "Вера Батиева вступила в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40066,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-16 11:33:20",
+      "text": "Начат звонок №274",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32191,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 32192,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 32193,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":274,\"MESSAGE_TEXT\":\"Начат звонок №274\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40067,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-16 11:33:44",
+      "text": "Звонок завершён (24 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32194,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 32195,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 32196,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":274,\"INITIATOR_ID\":12,\"MESSAGE_TEXT\":\"Звонок завершён (24 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40068,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-16 11:33:49",
+      "text": "Начат звонок №275",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32197,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 32198,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 32199,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":275,\"MESSAGE_TEXT\":\"Начат звонок №275\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40094,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-16 11:59:02",
+      "text": "Звонок завершён (25 мин 13 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32224,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 32225,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 32226,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":275,\"INITIATOR_ID\":17,\"MESSAGE_TEXT\":\"Звонок завершён (25 мин 13 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40193,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-16 13:09:00",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 10458,
+          "physicalFileId": 14921,
+          "referenceType": "DISK_OBJECT",
+          "name": "Письмо_Коломна_v4_подряд.docx",
+          "storedName": "d262g4d9y9dlhll9vzeui3wzcygfa1u1.docx",
+          "subdir": "disk/5d5",
+          "path": "files/attachments/disk/5d5/d262g4d9y9dlhll9vzeui3wzcygfa1u1.docx",
+          "size": 15414,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 32299,
+          "name": "FILE_ID",
+          "value": "10458",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Письмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx\nПисьмо_Коломна_v4_подряд.docx (15.05 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10458&exact=N&fileName=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_v4_%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 42545,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-21 20:20:19",
+      "text": "Артур Хачиров вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45909,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-30 10:27:42",
+      "text": "Дмитрий Глобенко вступил в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

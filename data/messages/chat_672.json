@@ -1,0 +1,237 @@
+{
+  "messages": [
+    {
+      "id": 6801,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 18:59:39",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/company/personal/user/10/tasks/task/view/131/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 5086,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8456,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-03 12:39:39",
+      "text": "[USER=10]Анастасия Ананьина[/USER] изменила крайний срок задачи на [TIMESTAMP=1786118400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786118400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 6428,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11202,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-06 19:00:01",
+      "text": "[USER=18]Елена Брослав[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1786118400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786118400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8118,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11884,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-07 19:00:01",
+      "text": "[USER=18]Елена Брослав[/USER], задача просрочена [TIMESTAMP=1786118400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786118400 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8807,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12426,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-08-10 18:50:16",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2725,
+          "physicalFileId": 3681,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "k0kg12fqq44sspo7q7h5lt480f6jz75v.png",
+          "subdir": "disk/24a",
+          "path": "files/attachments/disk/24a/k0kg12fqq44sspo7q7h5lt480f6jz75v.png",
+          "size": 260882,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 9201,
+          "name": "FILE_ID",
+          "value": "2725",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "image.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png\nimage.png (254.77 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2725&exact=N&fileName=image.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12428,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-10 18:50:23",
+      "text": "[USER=18]Елена Брослав[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9202,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12429,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-10 18:51:38",
+      "text": "[USER=18]Елена Брослав[/USER] изменил файл",
+      "attachments": [
+        {
+          "fileId": 2726,
+          "physicalFileId": 3683,
+          "referenceType": "DISK_OBJECT",
+          "name": "0udoux1i3jillw4f",
+          "storedName": "vikrbqwdgcu11dnmxjat2wqtyxxdg5wi",
+          "subdir": "disk/9e4",
+          "path": "files/attachments/disk/9e4/vikrbqwdgcu11dnmxjat2wqtyxxdg5wi",
+          "size": 10637,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 9203,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 9204,
+          "name": "FILE_ID",
+          "value": "2726",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=18]Елена Брослав[/USER] изменил файл\nОтпуска 2026 (11).xlsx (10.39 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2726&exact=N&fileName=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%202026%20%2811%29.xlsx\nОтпуска 2026 (11).xlsx (10.39 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2726&exact=N&fileName=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%202026%20%2811%29.xlsx\nОтпуска 2026 (11).xlsx (10.39 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2726&exact=N&fileName=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%202026%20%2811%29.xlsx\nОтпуска 2026 (11).xlsx (10.39 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2726&exact=N&fileName=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%202026%20%2811%29.xlsx\nОтпуска 2026 (11).xlsx (10.39 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2726&exact=N&fileName=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%202026%20%2811%29.xlsx\nОтпуска 2026 (11).xlsx (10.39 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2726&exact=N&fileName=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%202026%20%2811%29.xlsx\nОтпуска 2026 (11).xlsx (10.39 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2726&exact=N&fileName=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%202026%20%2811%29.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

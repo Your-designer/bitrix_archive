@@ -1,0 +1,263 @@
+{
+  "messages": [
+    {
+      "id": 36175,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 19:09:47",
+      "text": "[USER=33]Елена Становова[/USER] создала [URL=/company/personal/user/33/tasks/task/view/400/]Аудио Задачу AI[/URL] при помощи BitrixGPT",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29425,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36176,
+      "authorId": 33,
+      "author": "Елена Становова",
+      "date": "2026-10-05 19:09:47",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9303,
+          "physicalFileId": 13143,
+          "referenceType": "DISK_OBJECT",
+          "name": "mobile_audio_2026-10-05_19-09-31_749114B0.m4a",
+          "storedName": "w9eh0dhfw0j5ua9q7vaevkb2mei6d50h.m4a",
+          "subdir": "disk/c23",
+          "path": "files/attachments/disk/c23/w9eh0dhfw0j5ua9q7vaevkb2mei6d50h.m4a",
+          "size": 152332,
+          "contentType": "audio/x-m4a"
+        }
+      ],
+      "params": [
+        {
+          "id": 29426,
+          "name": "FORWARD_ID",
+          "value": "36174",
+          "json": null
+        },
+        {
+          "id": 29427,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "13:33/36174",
+          "json": null
+        },
+        {
+          "id": 29428,
+          "name": "FORWARD_USER_ID",
+          "value": "33",
+          "json": null
+        },
+        {
+          "id": 29429,
+          "name": "FILE_ID",
+          "value": "9303",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "mobile_audio_2026-10-05_19-09-31_749114B0.m4a (148.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9303&exact=N&fileName=mobile_audio_2026-10-05_19-09-31_749114B0.m4a\nmobile_audio_2026-10-05_19-09-31_749114B0.m4a (148.76 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9303&exact=N&fileName=mobile_audio_2026-10-05_19-09-31_749114B0.m4a",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36185,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-05 19:32:28",
+      "text": "Привет!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36186,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-05 19:33:05",
+      "text": "Этикетка есть у Ольги",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36187,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-05 19:33:16",
+      "text": "Продублировать сюда?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36189,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 19:49:59",
+      "text": "[USER=13]Вера Батиева[/USER] начала выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29438,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36190,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 19:50:23",
+      "text": "[USER=13]Вера Батиева[/USER] добавила файл",
+      "attachments": [
+        {
+          "fileId": 9309,
+          "physicalFileId": 13149,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6749.JPG",
+          "storedName": "k8q76b1rgopb85t1k38l4ghznbtn0n3h.JPG",
+          "subdir": "tasks/2f9",
+          "path": "files/attachments/tasks/2f9/k8q76b1rgopb85t1k38l4ghznbtn0n3h.JPG",
+          "size": 205789,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 29439,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 29440,
+          "name": "FILE_ID",
+          "value": "9309",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=13]Вера Батиева[/USER] добавила файл\nIMG_6749.JPG (200.97 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9309&exact=N&fileName=IMG_6749.JPG\nIMG_6749.JPG (200.97 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9309&exact=N&fileName=IMG_6749.JPG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36191,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-05 19:50:29",
+      "text": "[USER=13]Вера Батиева[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29441,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

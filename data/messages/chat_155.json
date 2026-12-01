@@ -1,0 +1,317 @@
+{
+  "messages": [
+    {
+      "id": 215,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-16 17:35:49",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 204,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 286,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-07-16 17:43:24",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 275,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 27717,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-14 17:49:15",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7089,
+          "physicalFileId": 9849,
+          "referenceType": "DISK_OBJECT",
+          "name": "251125 Приложение №6 к договору лизинга № ДЛ251117-02 от 25.11.2025.docx.pdf",
+          "storedName": "j58ml11kw9xp7jxmkjj4d8q6fgec0ggm.pdf",
+          "subdir": "disk/0ba",
+          "path": "files/attachments/disk/0ba/j58ml11kw9xp7jxmkjj4d8q6fgec0ggm.pdf",
+          "size": 299123,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 22559,
+          "name": "FILE_ID",
+          "value": "7089",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "251125 Приложение №6 к договору лизинга № ДЛ251117-02 от 25.11.2025.docx.pdf (292.11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7089&exact=N&fileName=251125%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%966%20%D0%BA%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D1%83%20%D0%BB%D0%B8%D0%B7%D0%B8%D0%BD%D0%B3%D0%B0%20%E2%84%96%20%D0%94%D0%9B251117-02%20%D0%BE%D1%82%2025.11.2025.docx.pdf\n251125 Приложение №6 к договору лизинга № ДЛ251117-02 от 25.11.2025.docx.pdf (292.11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7089&exact=N&fileName=251125%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%966%20%D0%BA%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D1%83%20%D0%BB%D0%B8%D0%B7%D0%B8%D0%BD%D0%B3%D0%B0%20%E2%84%96%20%D0%94%D0%9B251117-02%20%D0%BE%D1%82%2025.11.2025.docx.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32049,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-24 11:41:06",
+      "text": "Вера, добрый день!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32050,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-09-24 11:41:56",
+      "text": "Закажите пожалуйста в Госуслугах ПТС транспортных средств , Газель и Соллерс. \nОчень просит охрана труда",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32109,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 13:25:18",
+      "text": "счс попробую",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32110,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 13:25:20",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32326,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 17:02:44",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 8184,
+          "physicalFileId": 11529,
+          "referenceType": "DISK_OBJECT",
+          "name": "vehicle_registry_document.zip",
+          "storedName": "8c11hx4cbin6zqpbp2obey7k9iq4r606.zip",
+          "subdir": "disk/db6",
+          "path": "files/attachments/disk/db6/8c11hx4cbin6zqpbp2obey7k9iq4r606.zip",
+          "size": 92063,
+          "contentType": "application/x-zip-compressed"
+        }
+      ],
+      "params": [
+        {
+          "id": 26461,
+          "name": "FILE_ID",
+          "value": "8184",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "vehicle_registry_document.zip (89.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8184&exact=N&fileName=vehicle_registry_document.zip\nvehicle_registry_document.zip (89.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8184&exact=N&fileName=vehicle_registry_document.zip",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32332,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 17:10:28",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 8187,
+          "physicalFileId": 11532,
+          "referenceType": "DISK_OBJECT",
+          "name": "vehicle_registry_document (1).zip",
+          "storedName": "r3iym600wsaffi3jeh1nvef9gwb1qk0j.zip",
+          "subdir": "disk/fd3",
+          "path": "files/attachments/disk/fd3/r3iym600wsaffi3jeh1nvef9gwb1qk0j.zip",
+          "size": 93937,
+          "contentType": "application/x-zip-compressed"
+        }
+      ],
+      "params": [
+        {
+          "id": 26464,
+          "name": "FILE_ID",
+          "value": "8187",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "vehicle_registry_document (1).zip (91.74 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8187&exact=N&fileName=vehicle_registry_document%20%281%29.zip\nvehicle_registry_document (1).zip (91.74 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8187&exact=N&fileName=vehicle_registry_document%20%281%29.zip",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46869,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-02 17:32:17",
+      "text": "Наименование Банка получателя: Филиал № 7701 Банка ВТБ (публичное акционерное общество) в г. Москве\n\nБИК Банка получателя: 044525745\n\nИНН Банка получателя: 7702070139\n\nКПП Банка получателя: 770943003\n\nК/С Банка получателя: 30101810345250000745\n\nПолучатель: Хачиров Артур Муратович\n\nСчет получателя в банке получателя: 40817810909254045001",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46870,
+      "authorId": 21,
+      "author": "Артур Хачиров",
+      "date": "2026-11-02 17:32:57",
+      "text": "Хочу зарплату на ВТБ перевести",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1073 @@
+{
+  "messages": [
+    {
+      "id": 20905,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-27 13:24:35",
+      "text": "[USER=19]Анна Самойлова[/USER] создал [URL=/workgroups/group/16/tasks/task/view/306/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 16710,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21494,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 13:15:45",
+      "text": "[USER=19]Анна Самойлова[/USER] начал выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17181,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21508,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-28 13:25:01",
+      "text": "Добрый день. Жду табель на увольнение Халатова М.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21518,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 13:32:24",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил исполнителя с [USER=19]Анна Самойлова[/USER] на [USER=28]Анжелика Дзудцова[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17194,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21519,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 13:32:24",
+      "text": "[USER=19]Анна Самойлова[/USER] приостановил выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17195,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21520,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 13:32:32",
+      "text": "[USER=19]Анна Самойлова[/USER] продолжил выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17196,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21627,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 15:25:14",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил исполнителя с [USER=28]Анжелика Дзудцова[/USER] на [USER=17]Ирина Завьялова[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17259,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21628,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 15:25:14",
+      "text": "[USER=19]Анна Самойлова[/USER] приостановил выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17260,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21630,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 15:25:36",
+      "text": "[USER=19]Анна Самойлова[/USER] продолжил выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17263,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21631,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-28 15:26:08",
+      "text": "Анна, не занимаюсь табелем участка упаковки",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21632,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-28 15:26:09",
+      "text": "[USER=17]Ирина Завьялова[/USER] завершила задачу и отправила еë на проверку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17264,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21634,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-08-28 15:28:00",
+      "text": "У Анжелы сегодня выходной. Отправила к вам и Артуру. Работника нужно сегодня расчитать.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17265,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 17266,
+          "name": "DATE_TEXT",
+          "value": "выходной",
+          "json": null
+        },
+        {
+          "id": 17267,
+          "name": "DATE_TS",
+          "value": "1787932800",
+          "json": null
+        },
+        {
+          "id": 17268,
+          "name": "DATE_TS",
+          "value": "1788019200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21681,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-08-28 15:57:27",
+      "text": "Анна, уточните, пожалуйста: вы вчера были на площадке. Нельзя ли было решить вопрос с формированием табеля сотрудника сразу, зная, что сотрудник работает в ночь последнего дня?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17294,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 17295,
+          "name": "DATE_TS",
+          "value": "1787846400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21687,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-08-28 16:04:11",
+      "text": "Ирина, формировать табель не моя задача.  Вы знали, что он увольняется сегодня, почему не подготовили табель?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17307,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 17308,
+          "name": "DATE_TS",
+          "value": "1787932800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21688,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-28 16:05:01",
+      "text": "[USER=10]Анастасия Ананьина[/USER] подключись,\nпочему Ирина должна делать табель??",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21689,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-28 16:05:33",
+      "text": "Вчера мы подходили к Анжеле просили сделать",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17309,
+          "name": "DATE_TEXT",
+          "value": "Вчера",
+          "json": null
+        },
+        {
+          "id": 17310,
+          "name": "DATE_TS",
+          "value": "1787846400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21690,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-28 16:06:02",
+      "text": "Иногда Ирина выручает. Если нет - будем ждать понедельника когда Анжела будет на площадке и сможет предоставить табель",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17311,
+          "name": "DATE_TEXT",
+          "value": "понедельника",
+          "json": null
+        },
+        {
+          "id": 17312,
+          "name": "DATE_TS",
+          "value": "1788192000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21691,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-28 16:07:59",
+      "text": "Также табель вчера - мог быть скорректирован так как сотрудник могу уйти ранее и сегодня в 8 часов у него закончился последний рабочий день. Так как сегодня пятница и выходной у Анжелы -пришла к Ирине\nПодход почему вчера не спросили здесь некорректный так как 1 мы просили, во вторых сегодня в 8:00 сотрудник ушел со смены и также должен был сдать спец.одежду.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17313,
+          "name": "DATE_TEXT",
+          "value": "пятница",
+          "json": null
+        },
+        {
+          "id": 17314,
+          "name": "DATE_TS",
+          "value": "1788537600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21692,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-08-28 16:08:54",
+      "text": "Ты вчера ничего не говорила на счет табеля Настя . Вы подошли ко мне чтобы я к вам отправила людей",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17315,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 17316,
+          "name": "DATE_TS",
+          "value": "1787846400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21693,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-28 16:09:12",
+      "text": "Анна к тебе приходила с данным вопросом",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21694,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-28 16:09:21",
+      "text": "я не приходила, да ты абсолютно права",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21695,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-08-28 16:09:27",
+      "text": "Анна подошла на счет людей говорю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21696,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-08-28 16:09:45",
+      "text": "И они все работали в пицце",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21697,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-08-28 16:12:16",
+      "text": "На счет табеля вообще разговора не было а то бы скинула . В чем проблема распечатать место меня так как я выходная ! Там все внесено   . Вы когда просите меня я оставляю свою работу и выручаю же ? В чем проблема блин почему вы так поступайте я не пойму",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17317,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        },
+        {
+          "id": 17318,
+          "name": "DATE_TEXT",
+          "value": "выходная",
+          "json": null
+        },
+        {
+          "id": 17319,
+          "name": "DATE_TS",
+          "value": "1788019200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21700,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-08-28 16:22:07",
+      "text": "И , вообще почему мы должны его так быстро рассчитать , если другие сотрудники еще не получили ЗП ? Пусть приходит в понедельник или вторник .",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17324,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 17325,
+          "name": "DATE_TEXT",
+          "value": "вторник",
+          "json": null
+        },
+        {
+          "id": 17326,
+          "name": "DATE_TS",
+          "value": "1788192000",
+          "json": null
+        },
+        {
+          "id": 17327,
+          "name": "DATE_TS",
+          "value": "1788278400",
+          "json": null
+        },
+        {
+          "id": 17328,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21701,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-08-28 16:29:52",
+      "text": "Задача по табелю ставилась в рамках декомпозиции задачи по увольнению работника в Битрикс. Устного обсуждения действительно не было, с учетом озвученных доводов выше. Ирина, если у вас не получается помочь, будем ждать Анжелу в понедельник.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17329,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 17330,
+          "name": "DATE_TS",
+          "value": "1788192000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21703,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-28 16:37:15",
+      "text": "Анжела вопрос в том, чтобы запланировать деньги.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17334,
+          "name": "REPLY_ID",
+          "value": "21700",
+          "json": null
+        },
+        {
+          "id": 17336,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21704,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-28 16:38:00",
+      "text": "без проблем это сделали бы - если бы сообщили там все ок, возьмите информацию. не принципиально чтобы вы давали можем сами взять, но надо нам быть уверенными в том, что там все ок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17335,
+          "name": "REPLY_ID",
+          "value": "21697",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21712,
+      "authorId": 28,
+      "author": "Анжелика Дзудцова",
+      "date": "2026-08-28 16:45:43",
+      "text": "Настя пусть приходит в вторник и если в кассе будут деньги мы его рассчитаем . У , меня выходной и отнесу тебе сама в понедельник .",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17347,
+          "name": "DATE_TEXT",
+          "value": "вторник",
+          "json": null
+        },
+        {
+          "id": 17348,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 17349,
+          "name": "DATE_TS",
+          "value": "1788278400",
+          "json": null
+        },
+        {
+          "id": 17350,
+          "name": "DATE_TS",
+          "value": "1788192000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22166,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-08-31 13:23:41",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5425,
+          "physicalFileId": 7333,
+          "referenceType": "DISK_OBJECT",
+          "name": "PDF Gallery_20260831_120848.pdf",
+          "storedName": "3f89926tmu40p4ui11mzsqg7k8hkf9k0",
+          "subdir": "disk/514",
+          "path": "files/attachments/disk/514/3f89926tmu40p4ui11mzsqg7k8hkf9k0",
+          "size": 56860,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 17863,
+          "name": "FILE_ID",
+          "value": "5425",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "PDF Gallery_20260831_120848.pdf (55.53 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5425&exact=N&fileName=PDF%20Gallery_20260831_120848.pdf\nPDF Gallery_20260831_120848.pdf (55.53 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5425&exact=N&fileName=PDF%20Gallery_20260831_120848.pdf\nPDF Gallery_20260831_120848.pdf (55.53 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5425&exact=N&fileName=PDF%20Gallery_20260831_120848.pdf\nPDF Gallery_20260831_120848.pdf (55.53 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5425&exact=N&fileName=PDF%20Gallery_20260831_120848.pdf\nPDF Gallery_20260831_120848.pdf (55.53 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5425&exact=N&fileName=PDF%20Gallery_20260831_120848.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22167,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-31 13:23:48",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил исполнителя с [USER=17]Ирина Завьялова[/USER] на [USER=27]Лариса Денисова[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17864,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22168,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-31 13:23:48",
+      "text": "[USER=19]Анна Самойлова[/USER] вернул задачу на доработку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17865,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22252,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-31 15:28:43",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил исполнителя с [USER=27]Лариса Денисова[/USER] на [USER=13]Вера Батиева[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17965,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43504,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-23 16:28:40",
+      "text": "[USER=19]Анна Самойлова[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34816,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

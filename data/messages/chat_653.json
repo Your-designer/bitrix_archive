@@ -1,0 +1,51 @@
+{
+  "messages": [
+    {
+      "id": 6375,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-30 14:31:22",
+      "text": "Привет! Я — BitrixGPT. Задайте мне вопрос или выберите один из готовых запросов",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4626,
+          "name": "COMPONENT_ID",
+          "value": "ChatCopilotCreationMessage",
+          "json": null
+        },
+        {
+          "id": 4627,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"COPILOT_ROLE_UPDATED\":false}"
+        },
+        {
+          "id": 4628,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 4629,
+          "name": "COPILOT_ROLE",
+          "value": "copilot_assistant",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

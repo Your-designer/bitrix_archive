@@ -1,0 +1,3038 @@
+{
+  "messages": [
+    {
+      "id": 17057,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 17:40:06",
+      "text": "[USER=20][/USER] создал чат",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13462,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17058,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 17:40:06",
+      "text": "Групповой чат. Общайтесь, делитесь файлами, комментируйте сообщения коллег и ставьте лайки",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13463,
+          "name": "COMPONENT_ID",
+          "value": "ChatCreationMessage",
+          "json": null
+        },
+        {
+          "id": 13464,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17059,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 17:40:06",
+      "text": "[USER=20][/USER] пригласил в чат [USER=12][/USER], [USER=17][/USER], [USER=16][/USER], [USER=21][/USER], [USER=13][/USER], [USER=25][/USER], [USER=10][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13465,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 13466,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17061,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-19 17:41:52",
+      "text": "[USER=20][/USER] пригласил в чат [USER=26][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 13467,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 13468,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17064,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-19 17:44:17",
+      "text": "[USER=13]Вера Батиева[/USER] [USER=26]Марина Петрова[/USER] здравствуйте!\nПосмотри договор и приложение на закупку оборудования для производства кишей",
+      "attachments": [
+        {
+          "fileId": 4054,
+          "physicalFileId": 5465,
+          "referenceType": "DISK_OBJECT",
+          "name": "Основной договор Киши.doc",
+          "storedName": "qtc23grj7yecgttfxygvlkunh94nkgmq.doc",
+          "subdir": "disk/81d",
+          "path": "files/attachments/disk/81d/qtc23grj7yecgttfxygvlkunh94nkgmq.doc",
+          "size": 83456,
+          "contentType": "application/msword"
+        },
+        {
+          "fileId": 4053,
+          "physicalFileId": 5464,
+          "referenceType": "DISK_OBJECT",
+          "name": "Киши спецификация .docx",
+          "storedName": "ubgiqps5dysigt0h38ebnoi5qu0onnl9.docx",
+          "subdir": "disk/a9c",
+          "path": "files/attachments/disk/a9c/ubgiqps5dysigt0h38ebnoi5qu0onnl9.docx",
+          "size": 24297,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 13472,
+          "name": "FILE_ID",
+          "value": "4054",
+          "json": null
+        },
+        {
+          "id": 13473,
+          "name": "FILE_ID",
+          "value": "4053",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=13]Вера Батиева[/USER] [USER=26]Марина Петрова[/USER] здравствуйте!\nПосмотри договор и приложение на закупку оборудования для производства кишей\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\n\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc\nКиши спецификация .docx (23.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4053&exact=N&fileName=%D0%9A%D0%B8%D1%88%D0%B8%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20.docx\n\nОсновной договор Киши.doc (81.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4054&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9A%D0%B8%D1%88%D0%B8.doc",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17065,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-19 17:46:39",
+      "text": "Поставкавщик российская компания, оборудование из Китая.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17253,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-19 19:43:38",
+      "text": "Добрый вечер! Принято",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17416,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-20 11:00:01",
+      "text": "Доброе утро! ПНР оборудования кто делает?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17489,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-20 12:29:39",
+      "text": "Добрый день! Меня ничего не напрягает, единственное что - хотелось бы знать стоимость ПНР -  вряд ли мы это будем делать сами, а в договоре написано что надо отдельно договариваться и цена будет указана дополнительно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17494,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-20 12:50:33",
+      "text": "Какие еще вопросы?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17501,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-20 13:10:05",
+      "text": "[USER=26]Марина Петрова[/USER] \n1. ПНР делает поставщик и я запросил у них стоимость. \n2. Надо учесть как-то в договоре что оборудование полностью растаможено и передается на складе Покупателя. \n3. Когда оборудование будет готово к отгрузке Покупатель осуществляет техническую приемку оборудования на фабрике в Китае и после приемке делает следующий платеж.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17859,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-21 08:40:20",
+      "text": "Доброе утро! Дима, я подготовлю протокол. Пусть Поставщик внесет правки в договор по ПНР (сроки укажут ) и стоимость в Спецификации.  И я уже сделаю протокол с нашими правками  на основании исправленного варианта договора.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14090,
+          "name": "REPLY_ID",
+          "value": "17501",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17874,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-21 08:45:26",
+      "text": "Доброе утро! А мне потом контакты поставщика чтобы я передала в лизинговую",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17887,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-21 09:03:13",
+      "text": "Посмотри что пишет AI",
+      "attachments": [
+        {
+          "fileId": 4244,
+          "physicalFileId": 5698,
+          "referenceType": "DISK_OBJECT",
+          "name": "Voprosy-Postavshchiku-BonumFood.docx",
+          "storedName": "o9bjhtn8j5q857vmu3vyv72fejj602p5.docx",
+          "subdir": "disk/b18",
+          "path": "files/attachments/disk/b18/o9bjhtn8j5q857vmu3vyv72fejj602p5.docx",
+          "size": 41017,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 14109,
+          "name": "FILE_ID",
+          "value": "4244",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Посмотри что пишет AI\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx\nVoprosy-Postavshchiku-BonumFood.docx (40.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4244&exact=N&fileName=Voprosy-Postavshchiku-BonumFood.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17953,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-21 09:56:55",
+      "text": "Дима, пусть они внесут правки, остальное я подготовлю. Размеры оборудования наша зона ответственности  и все должно быть  в тз ( если будут чертежи) и спецификации ( описание, размеры).",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14145,
+          "name": "REPLY_ID",
+          "value": "17887",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17963,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-21 10:01:34",
+      "text": "Комплекс отсадочно-формовочный SPARTA GT-1800L для тарталеток (Система подачи формочек 1шт, дополнительный набор кассет на один вид формы . В спецификации указана конкретная модель,  соответственно мы  заказывает  данное оборудование с теми размерами, которые ей соответствуют. Если не так, тогда поясните по описанию и размеру  приобретаемого оборудования.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19342,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-24 13:27:20",
+      "text": "[USER=26]Марина Петрова[/USER] добрый день! \nПроверь договор, они сказали, что внесли изменения",
+      "attachments": [
+        {
+          "fileId": 4744,
+          "physicalFileId": 6406,
+          "referenceType": "DISK_OBJECT",
+          "name": "Основной договор ООО (3).doc",
+          "storedName": "av472vle7rlz1x6p0xz54rlrfr5vf8b3.doc",
+          "subdir": "disk/3a1",
+          "path": "files/attachments/disk/3a1/av472vle7rlz1x6p0xz54rlrfr5vf8b3.doc",
+          "size": 81642,
+          "contentType": "application/msword"
+        },
+        {
+          "fileId": 4743,
+          "physicalFileId": 6405,
+          "referenceType": "DISK_OBJECT",
+          "name": "спецификация _ (1).docx",
+          "storedName": "itaof6u57dy4p4pou8zqnpe4hasmnmpc.docx",
+          "subdir": "disk/c45",
+          "path": "files/attachments/disk/c45/itaof6u57dy4p4pou8zqnpe4hasmnmpc.docx",
+          "size": 18108,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 15275,
+          "name": "FILE_ID",
+          "value": "4744",
+          "json": null
+        },
+        {
+          "id": 15276,
+          "name": "FILE_ID",
+          "value": "4743",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=26]Марина Петрова[/USER] добрый день! \nПроверь договор, они сказали, что внесли изменения\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\n\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc\nспецификация _ (1).docx (17.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4743&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%281%29.docx\n\nОсновной договор ООО (3).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4744&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%283%29.doc",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19343,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-24 13:27:46",
+      "text": "[USER=13]Вера Батиева[/USER] давай лизинг подключать",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19383,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-24 14:16:10",
+      "text": "[USER=13]Вера Батиева[/USER] контакты поставщика \n\n+7 (963) 662-66-73 Борис",
+      "attachments": [],
+      "params": [
+        {
+          "id": 15315,
+          "name": "REPLY_ID",
+          "value": "19342",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19664,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-08-25 13:28:10",
+      "text": "[USER=26]Марина Петрова[/USER] [USER=13]Вера Батиева[/USER] добрый день! \nПосмотрите обновленный договор и спецификацию",
+      "attachments": [
+        {
+          "fileId": 4807,
+          "physicalFileId": 6491,
+          "referenceType": "DISK_OBJECT",
+          "name": "спецификация _ (2).docx",
+          "storedName": "3s5aofh1htzh1ydhyhzgsti9vcuks03o.docx",
+          "subdir": "disk/584",
+          "path": "files/attachments/disk/584/3s5aofh1htzh1ydhyhzgsti9vcuks03o.docx",
+          "size": 18470,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "fileId": 4808,
+          "physicalFileId": 6492,
+          "referenceType": "DISK_OBJECT",
+          "name": "Основной договор ООО (5).doc",
+          "storedName": "mcttszmhca4wtwalc1jf1v33im9fm5nb.doc",
+          "subdir": "disk/333",
+          "path": "files/attachments/disk/333/mcttszmhca4wtwalc1jf1v33im9fm5nb.doc",
+          "size": 81646,
+          "contentType": "application/msword"
+        }
+      ],
+      "params": [
+        {
+          "id": 15505,
+          "name": "FILE_ID",
+          "value": "4807",
+          "json": null
+        },
+        {
+          "id": 15506,
+          "name": "FILE_ID",
+          "value": "4808",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=26]Марина Петрова[/USER] привет!\nПосмотри обновленный договор и спецификацию\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc\nспецификация _ (2).docx (18.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4807&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20_%20%282%29.docx\n\nОсновной договор ООО (5).doc (79.73 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4808&exact=N&fileName=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%285%29.doc",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20667,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-26 20:54:43",
+      "text": "Дима, в Спецификации исправила ошибки и добавила фразу",
+      "attachments": [
+        {
+          "fileId": 5030,
+          "physicalFileId": 6753,
+          "referenceType": "DISK_OBJECT",
+          "name": "спецификация  Гольфстрим ИТОГ.docx",
+          "storedName": "31orrnwx0jkq5q2trwpv3ga2ou9pns7l.docx",
+          "subdir": "disk/4da",
+          "path": "files/attachments/disk/4da/31orrnwx0jkq5q2trwpv3ga2ou9pns7l.docx",
+          "size": 31846,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 16565,
+          "name": "FILE_ID",
+          "value": "5030",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Дима, в Спецификации исправила ошибки и добавила фразу\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nспецификация  Гольфстрим ИТОГ.docx (31.1 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5030&exact=N&fileName=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20668,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-26 20:55:46",
+      "text": "А как будто бы я уже передала все в лизинг..",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20669,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-26 20:56:18",
+      "text": "Марин, это критичные исправления?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20670,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-26 20:57:17",
+      "text": "Внесла несколько правок, выделила желтой заливкой. Продублированы несколько пунктов и хочется, чтобы они исключили ограничение своей ответственности 10%. По тексту пометила",
+      "attachments": [
+        {
+          "fileId": 5031,
+          "physicalFileId": 6754,
+          "referenceType": "DISK_OBJECT",
+          "name": "Догоавор поставки оборудования Гольфстрим ИТОГ.docx",
+          "storedName": "t3t407hdt3jdwp32wuc7t56j9mbo06br.docx",
+          "subdir": "disk/333",
+          "path": "files/attachments/disk/333/t3t407hdt3jdwp32wuc7t56j9mbo06br.docx",
+          "size": 46538,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 16566,
+          "name": "FILE_ID",
+          "value": "5031",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Внесла несколько правок, выделила желтой заливкой. Продублированы несколько пунктов и хочется, чтобы они исключили ограничение своей ответственности 10%. По тексту пометила\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx\nДогоавор поставки оборудования Гольфстрим ИТОГ.docx (45.45 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5031&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B0%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BB%D1%8C%D1%84%D1%81%D1%82%D1%80%D0%B8%D0%BC%20%D0%98%D0%A2%D0%9E%D0%93.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20671,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-26 20:59:00",
+      "text": "Вера, все не критично. Дублированные пункты ничего, но ответственность они свою за нарушение сроков ограничили 10%.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20673,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-26 20:59:45",
+      "text": "Увидела - да , не критично, тем более что это будет на стороне лизинга",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20674,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-08-26 21:00:50",
+      "text": "По  остальным условиям все нормально, вопросов нет. Оплату этапность исправили",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23461,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-02 21:44:48",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5761,
+          "physicalFileId": 7840,
+          "referenceType": "DISK_OBJECT",
+          "name": "ДОГОВОР поставки  РМК.doc",
+          "storedName": "f0l4lqtoo5wka6b7fefi8lshzh2bi1it",
+          "subdir": "disk/eec",
+          "path": "files/attachments/disk/eec/f0l4lqtoo5wka6b7fefi8lshzh2bi1it",
+          "size": 129536,
+          "contentType": "application/msword"
+        }
+      ],
+      "params": [
+        {
+          "id": 19142,
+          "name": "FILE_ID",
+          "value": "5761",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "ДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc\nДОГОВОР поставки  РМК.doc (126.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5761&exact=N&fileName=%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%20%D0%A0%D0%9C%D0%9A.doc",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23462,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-02 21:45:14",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5762,
+          "physicalFileId": 7841,
+          "referenceType": "DISK_OBJECT",
+          "name": "договор поставки.docx",
+          "storedName": "nvlqybxrbu285zp4mfmd9foungxi23r0",
+          "subdir": "disk/bbc",
+          "path": "files/attachments/disk/bbc/nvlqybxrbu285zp4mfmd9foungxi23r0",
+          "size": 41114,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 19144,
+          "name": "FILE_ID",
+          "value": "5762",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "договор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx\nдоговор поставки.docx (40.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5762&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23466,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-02 21:50:52",
+      "text": "Добрый вечер!\n\nМарина, просьба оперативно посмотреть и согласовать подписание договоров с компаниями, у которых будем закупать сухие  пищевые добавки для приготовления теста.\n\nПо коммерческим условиям:\n1. Оплата - первые три заказа по предоплате, далее отсрочка платежа 14 кд.\n2. Доставка - самовывоз.\n\nЕсли возникнут вопросы, пиши, но нам завтра край надо согласовать подписание договора, так как срочно нужна поставка.\nСпасибо [USER=26]Марина Петрова[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19151,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 19152,
+          "name": "DATE_TS",
+          "value": "1788451200",
+          "json": null
+        },
+        {
+          "id": 19155,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23561,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-03 11:12:35",
+      "text": "Добрый день всем!\n[USER=26]Марина Петрова[/USER]  продублировала договора по e-mail, очень ждём, спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23605,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-03 13:00:45",
+      "text": "Добрый день!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23612,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-03 13:08:22",
+      "text": "По договорам: 1. В обоих случаях  Товар поставляется с остаточным сроком годности не менее, чем 50% от общего срока годности (маловато). 2. И в договоре с  ПраймФудИнгредиенты:  При перевозке товара должны быть выполнены следующие условия: температура не должна превышать 25С, относительная влажность воздуха не должна превышать 75%. Если в процессе транспортировки и хранения товара будут нарушены вышеперечисленные микроклиматические условия, то гарантийные обязательства Производителя и Поставщика по качеству товара не действуют п.2.8. Договора). В остальном все нормально, каких-либо жестких условий для нас в договорах нет.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23672,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-03 14:11:36",
+      "text": "Принято",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19333,
+          "name": "REPLY_ID",
+          "value": "23612",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23690,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-03 14:45:46",
+      "text": "[USER=16]Ольга Панина[/USER] оформляйте сегодня и давайте подписывать и оплачивать",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19349,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 19350,
+          "name": "DATE_TS",
+          "value": "1788451200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23694,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-03 14:47:16",
+      "text": "я сразу написала Фариде, хотели по ЭДО быстро подписать, но не читает...сейчас подписала в офисе и отправляю скан, чтобы ускорить процесс\n[USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19355,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25658,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-08 19:30:30",
+      "text": "[USER=12][/USER] пригласил в чат [USER=18][/USER], [USER=11][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 20975,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 20976,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 25659,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-08 19:30:59",
+      "text": "Письмо: \n [url=/mail/message/54543?source=chat&mail_uf_message_token=a40b1653db9234a79cdf32fb852c1a44%3A4d94a845acf2aa4118e3f536ff65b00b]Договор Лента[/url]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 20977,
+          "name": "ATTACH",
+          "value": "",
+          "json": "{\"ID\":1788885059,\"BLOCKS\":[{\"MESSAGE\":\"Получено: 7 сентября 2026, 18:44\"},{\"MESSAGE\":\"От: Александр Цаголов <tsagolov@bonumfood.ru>\"},{\"MESSAGE\":\"Кому: \\\"'Globenko Dmitry'\\\" <dg@bonumfood.ru>,\\t<e.broslav@bonumfood.ru>,\\t<kantri-marina@mail.ru>,\\t'Ирина Завьялова' <zavyalova@bonumfood.ru>,\\t'Артур Хачиров' <hachirov@bonumfood.ru>,\\t'Батиева Вера' <v.batieva@bonumfood.ru>\"},{\"MESSAGE\":\"Текст письма: Коллеги,\\r\\n\\r\\nЕлена заключает договор с Лентой.\\r\\n\\r\\nВ Ленту заводим 3 позиции:\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nНаименование\\r\\n\\r\\n цена без НДС\\r\\n\\r\\n НДС\\r\\n\\r\\n цена с НДС\\r\\n\\r\\n\\r\\nОсетинский пирог-мини с сыром 100г\\r\\n\\r\\n55\\r\\n\\r\\n10%\"}],\"DESCRIPTION\":\"\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28746,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-16 14:03:14",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7272,
+          "physicalFileId": 10135,
+          "referenceType": "DISK_OBJECT",
+          "name": "Договор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf",
+          "storedName": "5pstw2s9bh1291pa0l69e570wymnwbmf",
+          "subdir": "disk/f0e",
+          "path": "files/attachments/disk/f0e/5pstw2s9bh1291pa0l69e570wymnwbmf",
+          "size": 378841,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 23418,
+          "name": "FILE_ID",
+          "value": "7272",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Договор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf\nДоговор № ТВ - БФ от10.09.2026 бланк (ООО ТВ).pdf (369.96 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7272&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%96%20%D0%A2%D0%92%20-%20%D0%91%D0%A4%20%D0%BE%D1%8210.09.2026%20%D0%B1%D0%BB%D0%B0%D0%BD%D0%BA%20%28%D0%9E%D0%9E%D0%9E%20%D0%A2%D0%92%29.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28747,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-16 14:03:49",
+      "text": "[USER=26]Марина Петрова[/USER] прошу согласовать договор аутсорсинга персонала",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23419,
+          "name": "REPLY_ID",
+          "value": "28746",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28866,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-16 15:31:20",
+      "text": "Настя, добрый день! Сегодня чуть позже посмотрю, отпишусь",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23516,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 23517,
+          "name": "DATE_TS",
+          "value": "1789574400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30702,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-21 12:10:56",
+      "text": "Марина, здраувствуйте!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30703,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-21 12:11:30",
+      "text": "Посмотрите, пожалуйста, договор с агентским факторингом. Спасибо!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30704,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-21 12:11:34",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7713,
+          "physicalFileId": 10824,
+          "referenceType": "DISK_OBJECT",
+          "name": "result-tf-agent-faktoringdocxpdf.pdf",
+          "storedName": "vo0qbpmthj15m4kav6j8m4jd9ci53vhw.pdf",
+          "subdir": "disk/15f",
+          "path": "files/attachments/disk/15f/vo0qbpmthj15m4kav6j8m4jd9ci53vhw.pdf",
+          "size": 166815,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 25285,
+          "name": "FILE_ID",
+          "value": "7713",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "result-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf\nresult-tf-agent-faktoringdocxpdf.pdf (162.91 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7713&exact=N&fileName=result-tf-agent-faktoringdocxpdf.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30706,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-21 12:12:12",
+      "text": "Добрый день! Хорошо, отпишусь",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30922,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-21 18:46:19",
+      "text": "Отправила на почту",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30942,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-21 20:18:09",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31468,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-23 10:30:47",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7927,
+          "physicalFileId": 11132,
+          "referenceType": "DISK_OBJECT",
+          "name": "ДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf",
+          "storedName": "mse150xm5iefmay9o3mag9hctu9bnd47",
+          "subdir": "disk/8f5",
+          "path": "files/attachments/disk/8f5/mse150xm5iefmay9o3mag9hctu9bnd47",
+          "size": 282897,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 25835,
+          "name": "FILE_ID",
+          "value": "7927",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "ДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf\nДОУ ООО Бонум Фуд _ ИП Турханова О.В. от 23.09.2026 г .pdf (276.27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7927&exact=N&fileName=%D0%94%D0%9E%D0%A3%20%D0%9E%D0%9E%D0%9E%20%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20_%20%D0%98%D0%9F%20%D0%A2%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%9E.%D0%92.%20%D0%BE%D1%82%2023.09.2026%20%D0%B3%20.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31469,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-23 10:31:28",
+      "text": "[USER=26]Марина Петрова[/USER] доброе утро\nМарина, отправляю на согласование договор аутсорсинга \nПосмотри пожалуйста",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25836,
+          "name": "REPLY_ID",
+          "value": "31468",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31515,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-23 11:40:51",
+      "text": "Настя, по договору тоже протокол будет. Подскажи, СИЗ мы предоставляем или они сами обеспечивают",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31516,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-23 11:41:30",
+      "text": "СИЗами обеспечивают сами исполнителей\nМы не предоставляем\nСейчас вышлю в лс в формате ворда",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25862,
+          "name": "REPLY_ID",
+          "value": "31515",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31611,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-23 13:36:33",
+      "text": "Настя, протокол на почту отправила",
+      "attachments": [],
+      "params": [
+        {
+          "id": 25924,
+          "name": "LIKE",
+          "value": "10",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32320,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-24 16:56:11",
+      "text": "отправила вчера коллегам. жду ОС",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26452,
+          "name": "REPLY_ID",
+          "value": "31611",
+          "json": null
+        },
+        {
+          "id": 26453,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 26454,
+          "name": "DATE_TS",
+          "value": "1790179200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32322,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-24 16:57:21",
+      "text": "Добрый день. Прошу посмотреть договор аутсорсинга и при необходимости ждем протокол разногласий. Условия аналогичные прежним (спец.одеждой не обеспечиваем)",
+      "attachments": [
+        {
+          "fileId": 8179,
+          "physicalFileId": 11520,
+          "referenceType": "DISK_OBJECT",
+          "name": "договор ООО РОФТ 45.docx",
+          "storedName": "40q1z91km2eww1iek8aclogdwm9o5058.docx",
+          "subdir": "disk/dd9",
+          "path": "files/attachments/disk/dd9/40q1z91km2eww1iek8aclogdwm9o5058.docx",
+          "size": 68651,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 26455,
+          "name": "FILE_ID",
+          "value": "8179",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Добрый день. Прошу посмотреть договор аутсорсинга и при необходимости ждем протокол разногласий. Условия аналогичные прежним (спец.одеждой не обеспечиваем)\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx\nдоговор ООО РОФТ 45.docx (67.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8179&exact=N&fileName=%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D0%9E%D0%9E%D0%9E%20%D0%A0%D0%9E%D0%A4%D0%A2%2045.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32323,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-24 16:57:26",
+      "text": "[USER=26]Марина Петрова[/USER]",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32968,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-26 11:40:17",
+      "text": "[USER=26]Марина Петрова[/USER] [USER=12]Александр Цаголов[/USER] [USER=18]Елена Брослав[/USER] добрый день!\nПо договорам с ЯЛ и Партия еды:\n1. Можем ли подписать договор только с ЯЛ?\n2. Если мы сейчас подпишем договор который не хотим исполнять в части продукта пицца  и нам придет заявка на этот продукт, то какие риски? Или это работает как-то по другому?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32978,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-26 11:59:09",
+      "text": "Контракт нам открывает хби, они не могут его открыть только через ЯЛ, в др категорию нет согласованного продукта. В целом пока не проходим аудит и не подписываем спецификации, кодировку и тд, просто открыть никто не может продажи",
+      "attachments": [
+        {
+          "fileId": 8372,
+          "physicalFileId": 11827,
+          "referenceType": "DISK_OBJECT",
+          "name": "1790413011496.jpeg",
+          "storedName": "mppyy6kan3k0ccsaprnn0j62jobf5qcl.jpeg",
+          "subdir": "disk/1ac",
+          "path": "files/attachments/disk/1ac/mppyy6kan3k0ccsaprnn0j62jobf5qcl.jpeg",
+          "size": 349170,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 26931,
+          "name": "FILE_ID",
+          "value": "8372",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Контракт нам открывает хби, они не могут его открыть только через ЯЛ, в др категорию нет согласованного продукта. В целом пока не проходим аудит и не подписываем спецификации, кодировку и тд, просто открыть никто не может продажи\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg\n1790413011496.jpeg (340.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8372&exact=N&fileName=1790413011496.jpeg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32979,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-26 12:03:25",
+      "text": "По практике они не штрафуют , они закрывают поставки с постоянным плохими качеством. Но всегда есть исключения... \nНедопоставки все уйдут на штрафы, миллион за коммерческую тайну, модно поднять судебную практику по ЯЛ, посмотреть судебные прецеденты",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26932,
+          "name": "REPLY_ID",
+          "value": "32968",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32981,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-26 12:06:56",
+      "text": "[USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [
+        {
+          "fileId": 8374,
+          "physicalFileId": 11831,
+          "referenceType": "DISK_OBJECT",
+          "name": "Screenshot_20260926_120528_Yandex Telemost.jpg",
+          "storedName": "bb519mse8mxldlxc7njguma5rp46ll2o.jpg",
+          "subdir": "disk/9d9",
+          "path": "files/attachments/disk/9d9/bb519mse8mxldlxc7njguma5rp46ll2o.jpg",
+          "size": 401329,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 26934,
+          "name": "FILE_ID",
+          "value": "8374",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=20]Дмитрий Глобенко[/USER]\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg\nScreenshot_20260926_120528_Yandex Telemost.jpg (391.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8374&exact=N&fileName=Screenshot_20260926_120528_Yandex%20Telemost.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32982,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-26 12:08:50",
+      "text": "Я вижу как вариант подписать сейчас, потом не подписать спецификацию или переложить ответственность на коломенский цех сразу",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33009,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-26 13:02:25",
+      "text": "Что у них понимается под ПФ?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33012,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-26 13:12:50",
+      "text": "Полуфабрикат на доготовку. То, что они продадут как их фабрикак кухня.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33016,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-26 13:52:23",
+      "text": "Невыпеченный сырой пирог это ПФ, выпеченный пирог это готовая продукция",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33048,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-26 21:10:45",
+      "text": "Добрый вечер!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33049,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-26 21:10:55",
+      "text": "В  договоре поставки  с Партия Еды прям отдельного пункта об ответственности Поставщика именно за «отказ от заявки Покупателя» нет.  НО ответственность Поставщика в таком случае вытекает из нескольких взаимосвязанных положений договора.\n\nЕсли Поставщик не может исполнить Заявку или отказывается от её исполнения, для него наступают следующие последствия:\n\n1. Обязанность уведомить Покупателя\nСогласно п. 2.3, если товара нет и его нельзя приобрести, либо невозможно соблюсти иные условия Заявки, Поставщик обязан:\n\nв течение 1 рабочего дня с момента получения Заявки уведомить Покупателя о невозможности её исполнить;\n\nнезамедлительно сообщить, если это выяснилось после утверждения Заявки.\n\nТакже по п. 2.3.1 он должен предложить иные условия или аналогичный товар.\n\nЕсли Поставщик этого не делает, он нарушает договор.\n\n2. Право Покупателя отказаться от договора/Заявки\nПо п. 2.3.1 Покупатель в течение 2 календарных дней решает:\n\nсогласиться на изменённые условия,\nотказаться от Заявки,\nначать согласование новой Заявки.\n\nЕсли ответа нет — считается, что Покупатель отказался от Заявки (п. 2.3.2).\n\nПри этом Покупатель не лишается права на возмещение убытков и штрафных санкций (п. 2.3.3).\n\n3. Ответственность за непоставку/недопоставку\nОсновная ответственность за отказ от Заявки фактически реализуется через раздел 7 «Ответственность Сторон»:\n\nп. 7.1 — неустойка 0,5% от стоимости партии за каждый день нарушения сроков поставки или восполнения/замены товара;\nп. 7.2 — Покупатель вправе отказаться от договора в отношении партии товара целиком или в части;\nп. 7.10 — штрафы за нарушение сроков поставки и недопоставку:\nот 10% до 30% объёма Заявки — 10 000 руб.;\nот 30% до 60% — 50 000 руб.;\nот 60% до 90% — 100 000 руб.;\n\nполное неисполнение Заявки — двойная стоимость непоставленного товара + 100 000 руб.;\n\nп. 7.11 — если уровень выполнения заказа ниже 95% за месяц, штраф 10% от стоимости недопоставленного товара, но не менее 10 000 руб.\n\n4. Возмещение убытков\nПо п. 7.5 Поставщик возмещает Покупателю убытки способами, предусмотренными п. 1, 3 и 4 ст. 524 ГК РФ.\n\nТакже по п. 7.6 Поставщик возмещает имущественные потери Покупателя по ст. 406.1 ГК РФ, в том числе налоговые доначисления, претензии третьих лиц и т.п.\n\n5. Возврат аванса\nЕсли Покупатель отказался от Заявки или договора в части партии товара, Поставщик по п. 5.6 обязан вернуть аванс в течение 5 рабочих дней, с процентами в двойном размере ключевой ставки Банка России.\n\nИТОГ: \nПрямой формулировки «ответственность за отказ от заявки» в договоре нет, но отказ Поставщика от исполнения Заявки квалифицируется как нарушение сроков поставки/недопоставка/полное неисполнение Заявки. Это влечёт:\nнеустойку 0,5% в день,\nштрафы по п. 7.10 (до двойной стоимости товара + 100 000 руб.),\nштраф по п. 7.11,\nвозмещение убытков,\nвозврат аванса с процентами.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33058,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-27 08:22:25",
+      "text": "[USER=26]Марина Петрова[/USER] [USER=18]Елена Брослав[/USER] спецификация и заявка это одно и тоже?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26985,
+          "name": "REPLY_ID",
+          "value": "32982",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33076,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 10:42:28",
+      "text": "Добрый день!\nНет, заявка это заказ на поставку. Спецификация это согласование цены, состава, штрихкод как цифровое обозначение.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26995,
+          "name": "REPLY_ID",
+          "value": "33058",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33081,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-27 11:03:36",
+      "text": "Доброе утро! Не согласна с Еленой. В  данном случае заявку можно рассматривать как спецификацию. Поскольку в договоре понятие спецификации вообще отсутствует, а заявка  является приложением к договору и  имеет установленную форму. Также содержит наименование/ кол-во и тд. Спецификация обычно оформляется к договору, когда идет разовая поставка.  В таким случаях как этот, оформляются заявки на поставку.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33082,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-27 11:03:55",
+      "text": "Те подписание контракта это не ровно автоматическое подписание спецификации?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26998,
+          "name": "REPLY_ID",
+          "value": "33076",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33098,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 12:36:58",
+      "text": "Для любой заявки/спецификации нужно хоть как-то обозначить товар, нужно его закодировать. Контракт сам по себе не несет четких характеристик на скю",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27010,
+          "name": "REPLY_ID",
+          "value": "33082",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33100,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 12:40:01",
+      "text": "Не могут от руки написать  -\"нам пиццу и пирог с сыром\", нужно иметь какие-то согласованные вводные по продукту.\nХотя-бы штрихкод,  я пока ни-че-го не давала",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27012,
+          "name": "REPLY_ID",
+          "value": "33081",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33129,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-27 17:55:28",
+      "text": "[USER=18]Елена Брослав[/USER] [USER=26]Марина Петрова[/USER] мы подписываем пустую заявку так?",
+      "attachments": [
+        {
+          "fileId": 8425,
+          "physicalFileId": 11920,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8198.jpg",
+          "storedName": "cf5k194qypolnjs3yi8i7ve3n7s4uwc6.jpg",
+          "subdir": "disk/6fe",
+          "path": "files/attachments/disk/6fe/cf5k194qypolnjs3yi8i7ve3n7s4uwc6.jpg",
+          "size": 183866,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 27058,
+          "name": "FILE_ID",
+          "value": "8425",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=18]Елена Брослав[/USER] [USER=26]Марина Петрова[/USER] мы подписываем пустую заявку так?\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg\nIMG_8198.jpg (179.56 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8425&exact=N&fileName=IMG_8198.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33132,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-27 18:00:47",
+      "text": "Это просто образец заявки, как Приложение. В последующей  должна заполняться Покупателем и согласовываться",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33133,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-27 18:06:19",
+      "text": "Значит без заполнения можно подписать, но без подписания конкретного ассортимента сейчас.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33141,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-27 18:16:29",
+      "text": "Верно, направить нам заявку на  поставку они смогут только   после подписания договора. Елена  говорит  о спецификации, я до конца не понимаю, что это и в какой момент этот документ  подписывается и согласовывается. В договоре ничего нет. Если он фактически существует, то должен  быть Приложением к договору.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33151,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 18:20:27",
+      "text": "пример кодировки(спецификации) в самокат",
+      "attachments": [
+        {
+          "fileId": 8426,
+          "physicalFileId": 11922,
+          "referenceType": "DISK_OBJECT",
+          "name": "Шаблон_для_поставщика v4.5 -1.xlsx",
+          "storedName": "ab0a0681ba3a80e5e2f0da626f379412",
+          "subdir": "mail/message_attachment/2026-09-21/7c8/7aynjnhr1ezu8wn436gsrk0bfazv2qdi",
+          "path": "files/attachments/mail/message_attachment/2026-09-21/7c8/7aynjnhr1ezu8wn436gsrk0bfazv2qdi/ab0a0681ba3a80e5e2f0da626f379412",
+          "size": 2092467,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 27065,
+          "name": "FILE_ID",
+          "value": "8426",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "пример кодировки(спецификации) в самокат\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx\nШаблон_для_поставщика v4.5 -1.xlsx (2 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8426&exact=N&fileName=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20v4.5%20-1.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33157,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 18:23:37",
+      "text": "Приложение 2(партия еды)",
+      "attachments": [
+        {
+          "fileId": 8428,
+          "physicalFileId": 11925,
+          "referenceType": "DISK_OBJECT",
+          "name": "1790522577565.jpeg",
+          "storedName": "cpgzijn7f7i3n79p1n5stei8pwu2ofd0.jpeg",
+          "subdir": "disk/15e",
+          "path": "files/attachments/disk/15e/cpgzijn7f7i3n79p1n5stei8pwu2ofd0.jpeg",
+          "size": 699596,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 27071,
+          "name": "FILE_ID",
+          "value": "8428",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Приложение 2(партия еды)\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg\n1790522577565.jpeg (683.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=8428&exact=N&fileName=1790522577565.jpeg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33158,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-27 18:24:28",
+      "text": "Да, это форма как раз заполняется на продукт. Заказы оформляются по заявке",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33160,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 18:28:26",
+      "text": "Приложение 2 называется спецификация на продукт",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33161,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-27 18:35:47",
+      "text": "Это  про состав продукта, но не про поставку, согласование цены и штрихкодов. Там нет такого.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33164,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 18:50:25",
+      "text": "без спецификации нет согласованного к заказу товара",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27077,
+          "name": "REPLY_ID",
+          "value": "33161",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33165,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-09-27 18:55:59",
+      "text": "Более подробно напишу: договоре Приложение № 2 содержит технические требования к товару, а также, согласно п. 3.1, требования Покупателя к качеству. Однако предмет договора (наименование и количество товара) определяется не в нем, а в Заявке (п. 1.2, п. 2.1).\n\nСогласно ГК РФ и судебной практике, условие о товаре считается согласованным, если договор позволяет определить наименование и количество товара ( в нашем случае-это заявка). Если Спецификация (Приложение 2) не содержит этих данных, а лишь технические параметры (как в нашем случае), её отсутствие не делает автоматически незаключённым весь рамочный договор, но может создать проблемы при доказывании согласования качества конкретной партии. Договорной неустойки именно за не подписание Приложения № 2 договор не предусматривает. Однако отказ может быть квалифицирован по тем санкциям, которые я писала выше (п.3.1., п.2.4-2.5., п.7.10)\nКак будет на деле не понятно, будут они применять санкции, если мы не согласуем и не подпишем эти Приложения не понятно, но риски есть.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33178,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-27 19:34:43",
+      "text": "[USER=26]Марина Петрова[/USER] как вы себе представляете структуру яндекс лавки, ритейла?\nВзаимосвязь отделов, логику процессов?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33284,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-28 11:20:10",
+      "text": "Коллеги,  доброе утро!\n[USER=20]Дмитрий Глобенко[/USER] подписываем ЯЛ и ПЕ?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33298,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-28 11:33:31",
+      "text": "Да",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35331,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-02 13:11:21",
+      "text": "Коллеги,  добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35332,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-02 13:11:51",
+      "text": "[USER=13]Вера Батиева[/USER] у нас есть договор с Продтранс или работаем по договору-заявке?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35451,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-02 15:49:27",
+      "text": "По договору ЯЛ, нужно переподписать",
+      "attachments": [
+        {
+          "fileId": 9093,
+          "physicalFileId": 12873,
+          "referenceType": "DISK_OBJECT",
+          "name": "Screenshot_20261002_154811_Mail.jpg",
+          "storedName": "pxltryfobkrf9b6zsqs3r4ilumxudvpn.jpg",
+          "subdir": "disk/99d",
+          "path": "files/attachments/disk/99d/pxltryfobkrf9b6zsqs3r4ilumxudvpn.jpg",
+          "size": 265578,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 28847,
+          "name": "FILE_ID",
+          "value": "9093",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "По договору ЯЛ, нужно переподписать\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg\nScreenshot_20261002_154811_Mail.jpg (259.35 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9093&exact=N&fileName=Screenshot_20261002_154811_Mail.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35494,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-02 17:22:34",
+      "text": "[USER=18]Елена Брослав[/USER] Подготовь пожалуйста сколько необходимо экземпляров, положи Дмитрию в переговорке на стол.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35529,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-02 18:01:15",
+      "text": "Лен - да, по разовому договору-заявке",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28889,
+          "name": "REPLY_ID",
+          "value": "35332",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46702,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 13:02:18",
+      "text": "Договор Аир Бэйк",
+      "attachments": [
+        {
+          "fileId": 12749,
+          "physicalFileId": 18188,
+          "referenceType": "DISK_OBJECT",
+          "name": "Договор №36.07-26 ЕП от 30.07.26.pdf",
+          "storedName": "r2z55v9scts6wmhgbhb43j0wp9102muu.pdf",
+          "subdir": "disk/da6",
+          "path": "files/attachments/disk/da6/r2z55v9scts6wmhgbhb43j0wp9102muu.pdf",
+          "size": 200349,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 37051,
+          "name": "FILE_ID",
+          "value": "12749",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Договор Аир Бэйк\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf\nДоговор №36.07-26 ЕП от 30.07.26.pdf (195.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12749&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%E2%84%9636.07-26%20%D0%95%D0%9F%20%D0%BE%D1%82%2030.07.26.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46707,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-02 13:04:39",
+      "text": "[USER=26]Марина Петрова[/USER] посмотри пожалуйста договор. Поставщик сорвал все сроки поставки уже на 30 дней",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37053,
+          "name": "REPLY_ID",
+          "value": "46702",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46711,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-02 13:06:08",
+      "text": "https://crm.bonumfood.ru/company/personal/user/18/tasks/task/view/317/",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46712,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-02 13:06:33",
+      "text": "[USER=26]Марина Петрова[/USER] ссылка Лента",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46852,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-11-02 16:52:39",
+      "text": "Продавец обязуется поставить товар в срок 60 (шестьдесят) рабочих дней с момента\nвнесения первого платежа, не 30 дней и дни рабочие. Когда был первый платеж?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37128,
+          "name": "REPLY_ID",
+          "value": "46707",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47105,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-03 11:49:44",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47107,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-03 11:50:01",
+      "text": "[USER=26]Марина Петрова[/USER] вы посмотрели новы дог.ленты.\nЖдем ос",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47771,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-05 10:32:35",
+      "text": "Марина, привет!\nПлатеж был 04.08.2026",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37828,
+          "name": "REPLY_ID",
+          "value": "46852",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47781,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-05 10:42:42",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 13142,
+          "physicalFileId": 18775,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8668.jpg",
+          "storedName": "etz52movaelceubbadmkxti1t159n95g.jpg",
+          "subdir": "disk/f7b",
+          "path": "files/attachments/disk/f7b/etz52movaelceubbadmkxti1t159n95g.jpg",
+          "size": 156841,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 13143,
+          "physicalFileId": 18777,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_8669.jpg",
+          "storedName": "q8whi304waprspws01xsdxvaunaquzzd.jpg",
+          "subdir": "disk/10f",
+          "path": "files/attachments/disk/10f/q8whi304waprspws01xsdxvaunaquzzd.jpg",
+          "size": 205492,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 37835,
+          "name": "FILE_ID",
+          "value": "13142",
+          "json": null
+        },
+        {
+          "id": 37836,
+          "name": "FILE_ID",
+          "value": "13143",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "IMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg\nIMG_8668.jpg (153.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13142&exact=N&fileName=IMG_8668.jpg\n\nIMG_8669.jpg (200.68 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13143&exact=N&fileName=IMG_8669.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47783,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-11-05 10:45:07",
+      "text": "Дима, поставка должна была быть 27 октября. Вы только один платеж делали? второй платеж-40%  после уведомления о готовности к отгрузки в ваш адрес. Было ли какое-то уведомление? и кто с ними общается с нашей стороны по вопросу задержки поставки",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47785,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-11-05 10:46:38",
+      "text": "Уведомления не было. Я им сам звоню уже вторую неделю. Ничего внятного они не говорят. \nСсылаются на логистов, что груз застрял на границе с Польшей. \nЯ попросил встречу с логистами, кормят завтраками.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37837,
+          "name": "REPLY_ID",
+          "value": "47783",
+          "json": null
+        },
+        {
+          "id": 37838,
+          "name": "DATE_TEXT",
+          "value": "неделю",
+          "json": null
+        },
+        {
+          "id": 37839,
+          "name": "DATE_TEXT",
+          "value": "завтраками",
+          "json": null
+        },
+        {
+          "id": 37840,
+          "name": "DATE_TS",
+          "value": "1794153600",
+          "json": null
+        },
+        {
+          "id": 37841,
+          "name": "DATE_TS",
+          "value": "1793980800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47788,
+      "authorId": 26,
+      "author": "Марина Петрова",
+      "date": "2026-11-05 10:47:42",
+      "text": "Хорошо, я письмо подготовлю о задержке поставки.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56561,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-11-25 15:43:42",
+      "text": "[USER=26]Марина Петрова[/USER], доброго дня. Посмотри пожалуйста договор Ритейлика.",
+      "attachments": [
+        {
+          "fileId": 15648,
+          "physicalFileId": 22621,
+          "referenceType": "DISK_OBJECT",
+          "name": "Договор RETAILIQA.docx",
+          "storedName": "kbsk63ci8pv92tdv8qprr4x3pfpze122.docx",
+          "subdir": "disk/04c",
+          "path": "files/attachments/disk/04c/kbsk63ci8pv92tdv8qprr4x3pfpze122.docx",
+          "size": 48843,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 44374,
+          "name": "FILE_ID",
+          "value": "15648",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=26]Марина Петрова[/USER], доброго дня. Посмотри пожалуйста договор Ритейлика.\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx\nДоговор RETAILIQA.docx (47.7 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15648&exact=N&fileName=%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20RETAILIQA.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

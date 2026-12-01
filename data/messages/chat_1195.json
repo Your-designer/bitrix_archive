@@ -1,0 +1,433 @@
+{
+  "messages": [
+    {
+      "id": 47359,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-03 18:58:53",
+      "text": "[USER=19]Анна Самойлова[/USER] создал [URL=/workgroups/group/16/tasks/task/view/434/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37499,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49854,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-10 12:33:42",
+      "text": "[USER=19]Анна Самойлова[/USER] установил крайний срок задачи на [TIMESTAMP=1794931200 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1794931200 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39540,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52366,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-16 11:18:25",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил крайний срок задачи на [TIMESTAMP=1794844800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1794844800 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41280,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52368,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-16 11:19:37",
+      "text": "[USER=90]Валентин Нечаев[/USER] прошу прислать табель на уволенного работника",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52373,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-16 11:21:10",
+      "text": "Подписать приказ на увольнение",
+      "attachments": [
+        {
+          "fileId": 14448,
+          "physicalFileId": 20758,
+          "referenceType": "DISK_OBJECT",
+          "name": "Приказ об увольнении (Т-8) № ЗК-69 от 16.11.2026.pdf",
+          "storedName": "19h98io35jp5gpd5z724nlls2a9j31c3.pdf",
+          "subdir": "disk/f8b",
+          "path": "files/attachments/disk/f8b/19h98io35jp5gpd5z724nlls2a9j31c3.pdf",
+          "size": 69519,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 41284,
+          "name": "FILE_ID",
+          "value": "14448",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Подписать приказ на увольнение\nПриказ об увольнении (Т-8) № ЗК-69 от 16.11.2026.pdf (67.89 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14448&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D0%B1%20%D1%83%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8%20%28%D0%A2-8%29%20%E2%84%96%20%D0%97%D0%9A-69%20%D0%BE%D1%82%2016.11.2026.pdf\nПриказ об увольнении (Т-8) № ЗК-69 от 16.11.2026.pdf (67.89 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14448&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D0%B1%20%D1%83%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8%20%28%D0%A2-8%29%20%E2%84%96%20%D0%97%D0%9A-69%20%D0%BE%D1%82%2016.11.2026.pdf\nПриказ об увольнении (Т-8) № ЗК-69 от 16.11.2026.pdf (67.89 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14448&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D0%B1%20%D1%83%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8%20%28%D0%A2-8%29%20%E2%84%96%20%D0%97%D0%9A-69%20%D0%BE%D1%82%2016.11.2026.pdf\nПриказ об увольнении (Т-8) № ЗК-69 от 16.11.2026.pdf (67.89 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14448&exact=N&fileName=%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%BE%D0%B1%20%D1%83%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8%20%28%D0%A2-8%29%20%E2%84%96%20%D0%97%D0%9A-69%20%D0%BE%D1%82%2016.11.2026.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52411,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-16 11:59:50",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14467,
+          "physicalFileId": 20781,
+          "referenceType": "DISK_OBJECT",
+          "name": "20261116_115544.jpg",
+          "storedName": "r6fw8v2ox6wy8ljgthlt06mbgb6jr0gs.jpg",
+          "subdir": "disk/ff6",
+          "path": "files/attachments/disk/ff6/r6fw8v2ox6wy8ljgthlt06mbgb6jr0gs.jpg",
+          "size": 74245,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 41306,
+          "name": "FILE_ID",
+          "value": "14467",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "20261116_115544.jpg (72.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14467&exact=N&fileName=20261116_115544.jpg\n20261116_115544.jpg (72.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14467&exact=N&fileName=20261116_115544.jpg\n20261116_115544.jpg (72.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14467&exact=N&fileName=20261116_115544.jpg\n20261116_115544.jpg (72.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14467&exact=N&fileName=20261116_115544.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52412,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-16 12:04:34",
+      "text": "[USER=90]Валентин Нечаев[/USER] не внесены данные по 16.11.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52413,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-16 12:04:58",
+      "text": "если он пришел увольняться, это день считается как рабочий",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52416,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-16 12:06:47",
+      "text": "не рабочий",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52419,
+      "authorId": 19,
+      "author": "Анна Самойлова",
+      "date": "2026-11-16 12:11:15",
+      "text": "[USER=27]Лариса Денисова[/USER] Табель внесен, можно рассчитывать",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52420,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-16 12:11:47",
+      "text": "Ок, спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52702,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-16 19:00:01",
+      "text": "[USER=90]Валентин Нечаев[/USER], задача просрочена [TIMESTAMP=1794844800 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1794844800 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41547,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53884,
+      "authorId": 90,
+      "author": "Валентин Нечаев",
+      "date": "2026-11-19 11:53:33",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14984,
+          "physicalFileId": 21545,
+          "referenceType": "DISK_OBJECT",
+          "name": "Ноябрь ФАКТ 2026  (1) (2) (1).xlsx",
+          "storedName": "bx4c03l157k4h3rdheb67t03qg55ziji.xlsx",
+          "subdir": "disk/4aa",
+          "path": "files/attachments/disk/4aa/bx4c03l157k4h3rdheb67t03qg55ziji.xlsx",
+          "size": 476986,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 42383,
+          "name": "FILE_ID",
+          "value": "14984",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Ноябрь ФАКТ 2026  (1) (2) (1).xlsx (465.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14984&exact=N&fileName=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%20%D0%A4%D0%90%D0%9A%D0%A2%202026%20%20%281%29%20%282%29%20%281%29.xlsx\nНоябрь ФАКТ 2026  (1) (2) (1).xlsx (465.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14984&exact=N&fileName=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%20%D0%A4%D0%90%D0%9A%D0%A2%202026%20%20%281%29%20%282%29%20%281%29.xlsx\nНоябрь ФАКТ 2026  (1) (2) (1).xlsx (465.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14984&exact=N&fileName=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%20%D0%A4%D0%90%D0%9A%D0%A2%202026%20%20%281%29%20%282%29%20%281%29.xlsx\nНоябрь ФАКТ 2026  (1) (2) (1).xlsx (465.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14984&exact=N&fileName=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%20%D0%A4%D0%90%D0%9A%D0%A2%202026%20%20%281%29%20%282%29%20%281%29.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56244,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-24 21:28:23",
+      "text": "[USER=19]Анна Самойлова[/USER] изменил крайний срок задачи на [TIMESTAMP=1795622400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1795622400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44117,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56937,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 19:00:06",
+      "text": "[USER=90]Валентин Нечаев[/USER], задача просрочена [TIMESTAMP=1795622400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1795622400 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44819,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "messages": [
+    {
+      "id": 35213,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-02 09:40:45",
+      "text": "[USER=12]Александр Цаголов[/USER] создал [URL=/company/personal/user/12/tasks/task/view/396/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28652,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35453,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-02 15:58:20",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9095,
+          "physicalFileId": 12875,
+          "referenceType": "DISK_OBJECT",
+          "name": "Скан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf",
+          "storedName": "tx7ztsw04h9fasobr29e2asldgd9rl4k.pdf",
+          "subdir": "disk/31b",
+          "path": "files/attachments/disk/31b/tx7ztsw04h9fasobr29e2asldgd9rl4k.pdf",
+          "size": 4387973,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 28848,
+          "name": "FILE_ID",
+          "value": "9095",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Скан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf\nСкан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf\nСкан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf\nСкан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf\nСкан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf\nСкан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf\nСкан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf\nСкан Протокола эталона ГЕ Хачапури по-аджарски (лодочка) от 03.04.2025.pdf (4.18 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9095&exact=N&fileName=%D0%A1%D0%BA%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%8D%D1%82%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%D0%93%D0%95%20%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BF%D0%BE-%D0%B0%D0%B4%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%28%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%29%20%D0%BE%D1%82%2003.04.2025.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35461,
+      "authorId": 17,
+      "author": "Ирина Завьялова",
+      "date": "2026-10-02 16:04:55",
+      "text": "соотношение начинки и тестовой заготовки соответствует ПЭ (58% тестовая заготовка-42% начинка)",
+      "attachments": [
+        {
+          "fileId": 9097,
+          "physicalFileId": 12877,
+          "referenceType": "DISK_OBJECT",
+          "name": "хачапури лодочка начинка.jpg",
+          "storedName": "0joyjcj5jppv1s737p5coc363c2vuu8p.jpg",
+          "subdir": "disk/ae5",
+          "path": "files/attachments/disk/ae5/0joyjcj5jppv1s737p5coc363c2vuu8p.jpg",
+          "size": 179384,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 9098,
+          "physicalFileId": 12878,
+          "referenceType": "DISK_OBJECT",
+          "name": "хачапури лодочка тестовая заготовка.jpg",
+          "storedName": "aeletabt1yhfmbz6v49tl0lpu0bjq0l9.jpg",
+          "subdir": "disk/18d",
+          "path": "files/attachments/disk/18d/aeletabt1yhfmbz6v49tl0lpu0bjq0l9.jpg",
+          "size": 209820,
+          "contentType": "image/jpeg"
+        },
+        {
+          "fileId": 9096,
+          "physicalFileId": 12876,
+          "referenceType": "DISK_OBJECT",
+          "name": "хачапури лодочка масса нетто.jpg",
+          "storedName": "luaw3km739279lxdn30c2udr5yy5iv4g.jpg",
+          "subdir": "disk/17e",
+          "path": "files/attachments/disk/17e/luaw3km739279lxdn30c2udr5yy5iv4g.jpg",
+          "size": 215778,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 28851,
+          "name": "FILE_ID",
+          "value": "9097",
+          "json": null
+        },
+        {
+          "id": 28852,
+          "name": "FILE_ID",
+          "value": "9098",
+          "json": null
+        },
+        {
+          "id": 28853,
+          "name": "FILE_ID",
+          "value": "9096",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "соотношение начинки и тестовой заготовки соответствует ПЭ (58% тестовая заготовка-42% начинка)\nхачапури лодочка начинка.jpg (175.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9097&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0.jpg\n\nхачапури лодочка тестовая заготовка.jpg (204.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9098&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0.jpg\n\nхачапури лодочка масса нетто.jpg (210.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9096&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%20%D0%BD%D0%B5%D1%82%D1%82%D0%BE.jpg\nхачапури лодочка масса нетто.jpg (210.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9096&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%20%D0%BD%D0%B5%D1%82%D1%82%D0%BE.jpg\n\nхачапури лодочка начинка.jpg (175.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9097&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0.jpg\n\nхачапури лодочка тестовая заготовка.jpg (204.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9098&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0.jpg\nхачапури лодочка масса нетто.jpg (210.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9096&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%20%D0%BD%D0%B5%D1%82%D1%82%D0%BE.jpg\n\nхачапури лодочка начинка.jpg (175.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9097&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0.jpg\n\nхачапури лодочка тестовая заготовка.jpg (204.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9098&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0.jpg\nхачапури лодочка масса нетто.jpg (210.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9096&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%20%D0%BD%D0%B5%D1%82%D1%82%D0%BE.jpg\n\nхачапури лодочка начинка.jpg (175.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9097&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0.jpg\n\nхачапури лодочка тестовая заготовка.jpg (204.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9098&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0.jpg\nхачапури лодочка масса нетто.jpg (210.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9096&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%20%D0%BD%D0%B5%D1%82%D1%82%D0%BE.jpg\n\nхачапури лодочка начинка.jpg (175.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9097&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0.jpg\n\nхачапури лодочка тестовая заготовка.jpg (204.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9098&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0.jpg\nхачапури лодочка масса нетто.jpg (210.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9096&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%20%D0%BD%D0%B5%D1%82%D1%82%D0%BE.jpg\n\nхачапури лодочка начинка.jpg (175.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9097&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0.jpg\n\nхачапури лодочка тестовая заготовка.jpg (204.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9098&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0.jpg\nхачапури лодочка масса нетто.jpg (210.72 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9096&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%20%D0%BD%D0%B5%D1%82%D1%82%D0%BE.jpg\n\nхачапури лодочка начинка.jpg (175.18 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9097&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0.jpg\n\nхачапури лодочка тестовая заготовка.jpg (204.9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9098&exact=N&fileName=%D1%85%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35462,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-02 16:05:10",
+      "text": "[USER=17]Ирина Завьялова[/USER] завершила задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 28854,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

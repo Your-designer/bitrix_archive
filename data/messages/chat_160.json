@@ -1,0 +1,5658 @@
+{
+  "messages": [
+    {
+      "id": 221,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-16 17:35:49",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 210,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 416,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-16 17:55:16",
+      "text": "Я с вами в команде!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 405,
+          "name": "CODE",
+          "value": "USER_JOIN",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "#SKIP#",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private_system",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1609,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-22 19:29:44",
+      "text": "Добрый вечер.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1610,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-22 19:29:48",
+      "text": "БФ на завтра\nОтпускные =54045.22 через сбер. Хачиров, Ходжимуротова.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1243,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 1244,
+          "name": "DATE_TS",
+          "value": "1784822400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1630,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-22 20:03:58",
+      "text": "На 24.07.26 аванс Сбер= 1150884,04 Альфа= 681792,29 Итого=1832676,33",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1254,
+          "name": "DATE_TEXT",
+          "value": "24.07.26",
+          "json": null
+        },
+        {
+          "id": 1255,
+          "name": "DATE_TS",
+          "value": "1784908800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2281,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-23 16:16:02",
+      "text": "в 1с подготовлена кассовая ведомость 82 от 23.07.26 на отпускные Хачирова.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1854,
+          "name": "DATE_TEXT",
+          "value": "23.07.26",
+          "json": null
+        },
+        {
+          "id": 1855,
+          "name": "DATE_TS",
+          "value": "1784822400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 2292,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-23 16:20:10",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 676,
+          "physicalFileId": 885,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Хачиров Июль.xls",
+          "storedName": "0x484z0qx8m52ydvd94v9fhmmo8b7t62.xls",
+          "subdir": "disk/792",
+          "path": "files/attachments/disk/792/0x484z0qx8m52ydvd94v9fhmmo8b7t62.xls",
+          "size": 30720,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 1872,
+          "name": "FILE_ID",
+          "value": "676",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Хачиров Июль.xls (30 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=676&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D1%87%D0%B8%D1%80%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BB%D1%8C.xls\nКО Рлист Хачиров Июль.xls (30 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=676&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D1%87%D0%B8%D1%80%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BB%D1%8C.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 3222,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-24 17:28:22",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 860,
+          "physicalFileId": 1084,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Швеков Июнь.xls",
+          "storedName": "6dp2f5fyr1tvb0hueii4c04qbiav8988.xls",
+          "subdir": "disk/515",
+          "path": "files/attachments/disk/515/6dp2f5fyr1tvb0hueii4c04qbiav8988.xls",
+          "size": 15360,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 2594,
+          "name": "FILE_ID",
+          "value": "860",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Швеков Июнь.xls (15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=860&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A8%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BD%D1%8C.xls\nКО Рлист Швеков Июнь.xls (15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=860&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A8%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BD%D1%8C.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4014,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-27 10:05:19",
+      "text": "Вера, доброе утро.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4016,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-27 10:05:44",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4017,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-27 10:05:51",
+      "text": "Отчетность по Бонуму и ИП Глобенко готова.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4018,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-27 10:06:08",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4019,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-27 10:06:24",
+      "text": "У меня закончилось ЭЦП ИП Глобенко. Думаю вы его продлили?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4021,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-27 10:06:48",
+      "text": "Передал мне в четверг, еще не проверяла",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3141,
+          "name": "DATE_TEXT",
+          "value": "четверг",
+          "json": null
+        },
+        {
+          "id": 3142,
+          "name": "DATE_TS",
+          "value": "1785427200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4024,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-27 10:07:44",
+      "text": "Хорошо. Тогда отправьте отчетность.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4027,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-27 10:08:20",
+      "text": "Ведомости на аванс за июль по КО готовы на 27.07.26.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4037,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-07-27 10:12:06",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6427,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 15:17:04",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6428,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 15:17:23",
+      "text": "Сегодня увольнение: Султанмурадова=75139,31; Рустанов =72077,31 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4666,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 4667,
+          "name": "DATE_TS",
+          "value": "1785427200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6434,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 15:22:27",
+      "text": "Расчет увольнения по БФ",
+      "attachments": [
+        {
+          "fileId": 1584,
+          "physicalFileId": 2113,
+          "referenceType": "DISK_OBJECT",
+          "name": "БФ Рлист Рустанов Х. Ув..xls",
+          "storedName": "u3ou0cxavcbyn99fel00tzlsl7gchla2.xls",
+          "subdir": "disk/060",
+          "path": "files/attachments/disk/060/u3ou0cxavcbyn99fel00tzlsl7gchla2.xls",
+          "size": 27648,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 1585,
+          "physicalFileId": 2114,
+          "referenceType": "DISK_OBJECT",
+          "name": "БФ Рлист Султанмурадова Г. Ув..xls",
+          "storedName": "8lt04i0frncjvuvqa0pl53i83powlx7h.xls",
+          "subdir": "disk/917",
+          "path": "files/attachments/disk/917/8lt04i0frncjvuvqa0pl53i83powlx7h.xls",
+          "size": 27648,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 4669,
+          "name": "FILE_ID",
+          "value": "1584",
+          "json": null
+        },
+        {
+          "id": 4670,
+          "name": "FILE_ID",
+          "value": "1585",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Расчет увольнения по БФ\nБФ Рлист Рустанов Х. Ув..xls (27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1584&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%A5.%20%D0%A3%D0%B2..xls\n\nБФ Рлист Султанмурадова Г. Ув..xls (27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1585&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%BC%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%20%D0%93.%20%D0%A3%D0%B2..xls\nБФ Рлист Рустанов Х. Ув..xls (27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1584&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%A5.%20%D0%A3%D0%B2..xls\n\nБФ Рлист Султанмурадова Г. Ув..xls (27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1585&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%BC%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%20%D0%93.%20%D0%A3%D0%B2..xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6463,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 15:52:51",
+      "text": "Расчет увольнения по кассе",
+      "attachments": [
+        {
+          "fileId": 1624,
+          "physicalFileId": 2156,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Рустанов Х. Ув..xls",
+          "storedName": "xz9p4f49qwjgkpfi7222kwvhh779k311.xls",
+          "subdir": "disk/020",
+          "path": "files/attachments/disk/020/xz9p4f49qwjgkpfi7222kwvhh779k311.xls",
+          "size": 14848,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 1625,
+          "physicalFileId": 2157,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Султанмурадова Г. Ув..xls",
+          "storedName": "1yeq9usi1nkpes8h3eqpmfuj7yx9z91q.xls",
+          "subdir": "disk/888",
+          "path": "files/attachments/disk/888/1yeq9usi1nkpes8h3eqpmfuj7yx9z91q.xls",
+          "size": 14848,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 4682,
+          "name": "FILE_ID",
+          "value": "1624",
+          "json": null
+        },
+        {
+          "id": 4683,
+          "name": "FILE_ID",
+          "value": "1625",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Расчет увольнения по кассе\nКО Рлист Рустанов Х. Ув..xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1624&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%A5.%20%D0%A3%D0%B2..xls\n\nКО Рлист Султанмурадова Г. Ув..xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1625&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%BC%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%20%D0%93.%20%D0%A3%D0%B2..xls\nКО Рлист Рустанов Х. Ув..xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1624&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%A5.%20%D0%A3%D0%B2..xls\n\nКО Рлист Султанмурадова Г. Ув..xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1625&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%BC%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%20%D0%93.%20%D0%A3%D0%B2..xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6464,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 15:54:13",
+      "text": "Ведомость увольнение по кассе",
+      "attachments": [
+        {
+          "fileId": 1626,
+          "physicalFileId": 2159,
+          "referenceType": "DISK_OBJECT",
+          "name": "Ув.Рустанов,СултамурадоваПлатежная ведомость (Т-53) № ЗК-87 от 30.07.2026.xls",
+          "storedName": "27olslb4k03p079gnub7ymou6l1kdsda.xls",
+          "subdir": "disk/b81",
+          "path": "files/attachments/disk/b81/27olslb4k03p079gnub7ymou6l1kdsda.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 4684,
+          "name": "FILE_ID",
+          "value": "1626",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Ведомость увольнение по кассе\nУв.Рустанов,СултамурадоваПлатежная ведомость (Т-53) № ЗК-87 от 30.07.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1626&exact=N&fileName=%D0%A3%D0%B2.%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%2C%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BC%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-87%20%D0%BE%D1%82%2030.07.2026.xls\nУв.Рустанов,СултамурадоваПлатежная ведомость (Т-53) № ЗК-87 от 30.07.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1626&exact=N&fileName=%D0%A3%D0%B2.%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%2C%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BC%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-87%20%D0%BE%D1%82%2030.07.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6579,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 18:01:41",
+      "text": "Еще сегодня увольнение Сорокин К. = 56486,35 через Альфу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4730,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 4731,
+          "name": "DATE_TS",
+          "value": "1785427200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6591,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 18:10:51",
+      "text": "расчет увольнения по БФ",
+      "attachments": [
+        {
+          "fileId": 1648,
+          "physicalFileId": 2192,
+          "referenceType": "DISK_OBJECT",
+          "name": "БФ Рлист Сорокин Ув..xls",
+          "storedName": "rc434krreg0u72z8ayqoki0b1l8jqhpx.xls",
+          "subdir": "disk/d52",
+          "path": "files/attachments/disk/d52/rc434krreg0u72z8ayqoki0b1l8jqhpx.xls",
+          "size": 27648,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 4740,
+          "name": "FILE_ID",
+          "value": "1648",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "расчет увольнения по БФ\nБФ Рлист Сорокин Ув..xls (27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1648&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%20%D0%A3%D0%B2..xls\nБФ Рлист Сорокин Ув..xls (27 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1648&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%20%D0%A3%D0%B2..xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6620,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 18:44:11",
+      "text": "Расчет увольнения по кассе",
+      "attachments": [
+        {
+          "fileId": 1653,
+          "physicalFileId": 2201,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Сорокин Ув..xls",
+          "storedName": "mi3q2g635pntmytcti98gl1r3rppn01m.xls",
+          "subdir": "disk/2df",
+          "path": "files/attachments/disk/2df/mi3q2g635pntmytcti98gl1r3rppn01m.xls",
+          "size": 14848,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 4756,
+          "name": "FILE_ID",
+          "value": "1653",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Расчет увольнения по кассе\nКО Рлист Сорокин Ув..xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1653&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%20%D0%A3%D0%B2..xls\nКО Рлист Сорокин Ув..xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1653&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%20%D0%A3%D0%B2..xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 6621,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-07-30 18:44:29",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 1654,
+          "physicalFileId": 2202,
+          "referenceType": "DISK_OBJECT",
+          "name": "Ув.СорокинПлатежная ведомость (Т-53) № ЗК-88 от 30.07.2026.xls",
+          "storedName": "u286hbb274n3swhaukn6lpriobka2mw5.xls",
+          "subdir": "disk/eee",
+          "path": "files/attachments/disk/eee/u286hbb274n3swhaukn6lpriobka2mw5.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 4757,
+          "name": "FILE_ID",
+          "value": "1654",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Ув.СорокинПлатежная ведомость (Т-53) № ЗК-88 от 30.07.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1654&exact=N&fileName=%D0%A3%D0%B2.%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-88%20%D0%BE%D1%82%2030.07.2026.xls\nУв.СорокинПлатежная ведомость (Т-53) № ЗК-88 от 30.07.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=1654&exact=N&fileName=%D0%A3%D0%B2.%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-88%20%D0%BE%D1%82%2030.07.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11645,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-07 14:34:38",
+      "text": "На 10.08.26 БФ",
+      "attachments": [],
+      "params": [
+        {
+          "id": 8496,
+          "name": "DATE_TEXT",
+          "value": "10.08.26",
+          "json": null
+        },
+        {
+          "id": 8497,
+          "name": "DATE_TS",
+          "value": "1786377600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11648,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-07 14:35:19",
+      "text": "Зарплата Сбер = 1218682,35  Альфа= 778957,52  Итого = 1997639,87",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 11850,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-07 17:37:05",
+      "text": "Толибзода С. 245 часов то табелю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12155,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-10 10:14:55",
+      "text": "Доброе утро, Вера.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12156,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-10 10:15:33",
+      "text": "Виктория закрыла больничный, посмотрите в контуре до какого числа надо ответить?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12180,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-10 11:04:40",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12181,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-10 11:04:49",
+      "text": "Посмотрю , скажу",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12198,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-10 11:28:28",
+      "text": "ок",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12199,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-10 11:28:43",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2673,
+          "physicalFileId": 3613,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Хачиров Июль 26.xls",
+          "storedName": "e0aquyhxyldosnj0phvsdjjdnjv3d03v.xls",
+          "subdir": "disk/679",
+          "path": "files/attachments/disk/679/e0aquyhxyldosnj0phvsdjjdnjv3d03v.xls",
+          "size": 14848,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 9037,
+          "name": "FILE_ID",
+          "value": "2673",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Хачиров Июль 26.xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2673&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D1%87%D0%B8%D1%80%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BB%D1%8C%2026.xls\nКО Рлист Хачиров Июль 26.xls (14.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2673&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D1%87%D0%B8%D1%80%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BB%D1%8C%2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12285,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-10 13:34:02",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2694,
+          "physicalFileId": 3643,
+          "referenceType": "DISK_OBJECT",
+          "name": "БФ Рлист Хачиров Июль 26.pdf",
+          "storedName": "oirtsxq9gljhincqbkkzgz3zcsgbk52j.pdf",
+          "subdir": "disk/343",
+          "path": "files/attachments/disk/343/oirtsxq9gljhincqbkkzgz3zcsgbk52j.pdf",
+          "size": 60525,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 9088,
+          "name": "FILE_ID",
+          "value": "2694",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "БФ Рлист Хачиров Июль 26.pdf (59.11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2694&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D1%87%D0%B8%D1%80%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BB%D1%8C%2026.pdf\nБФ Рлист Хачиров Июль 26.pdf (59.11 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2694&exact=N&fileName=%D0%91%D0%A4%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D1%87%D0%B8%D1%80%D0%BE%D0%B2%20%D0%98%D1%8E%D0%BB%D1%8C%2026.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12890,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-11 16:21:34",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 2817,
+          "physicalFileId": 3812,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Низамудинзода Июль 26.xls",
+          "storedName": "jtaf8j4lm6n5or1ja2z853ghf2v17fkg.xls",
+          "subdir": "disk/165",
+          "path": "files/attachments/disk/165/jtaf8j4lm6n5or1ja2z853ghf2v17fkg.xls",
+          "size": 13312,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 9681,
+          "name": "FILE_ID",
+          "value": "2817",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Низамудинзода Июль 26.xls (13 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2817&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9D%D0%B8%D0%B7%D0%B0%D0%BC%D1%83%D0%B4%D0%B8%D0%BD%D0%B7%D0%BE%D0%B4%D0%B0%20%D0%98%D1%8E%D0%BB%D1%8C%2026.xls\nКО Рлист Низамудинзода Июль 26.xls (13 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2817&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9D%D0%B8%D0%B7%D0%B0%D0%BC%D1%83%D0%B4%D0%B8%D0%BD%D0%B7%D0%BE%D0%B4%D0%B0%20%D0%98%D1%8E%D0%BB%D1%8C%2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13183,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-12 12:35:13",
+      "text": "Ларис, Дима опять просит расчет увольнения по Дударевой. Выложи, пожалуйста.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13243,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-12 13:43:28",
+      "text": "в общем чате",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13997,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-13 17:03:44",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13998,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-13 17:04:25",
+      "text": "Сегодня увольнение Рахимова Шамсулло = 69473,57 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10729,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 10730,
+          "name": "DATE_TS",
+          "value": "1786636800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14036,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-13 17:54:19",
+      "text": "Начат звонок №82",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10750,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 10751,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 10752,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":82,\"MESSAGE_TEXT\":\"Начат звонок №82\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14037,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-13 17:54:32",
+      "text": "Лариса Денисова не отвечает",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10753,
+          "name": "NOTIFY",
+          "value": "Y",
+          "json": null
+        },
+        {
+          "id": 10754,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 10755,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"MISSED\",\"CALL_ID\":82,\"INITIATOR_ID\":13,\"MESSAGE_TEXT\":\"Лариса Денисова не отвечает\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15086,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-17 10:49:35",
+      "text": "доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15087,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-17 10:49:59",
+      "text": "сегодня отпускные Стадников = 39257,75 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11889,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 11890,
+          "name": "DATE_TS",
+          "value": "1786982400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15585,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-17 19:26:53",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 3724,
+          "physicalFileId": 4954,
+          "referenceType": "DISK_OBJECT",
+          "name": "Отсканированный документ 49.pdf",
+          "storedName": "mvq34le8lesaa7e7pq4sgud5z2j1anqf",
+          "subdir": "disk/3aa",
+          "path": "files/attachments/disk/3aa/mvq34le8lesaa7e7pq4sgud5z2j1anqf",
+          "size": 1560686,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 12317,
+          "name": "FILE_ID",
+          "value": "3724",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Отсканированный документ 49.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3724&exact=N&fileName=%D0%9E%D1%82%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B8%CC%86%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2049.pdf\nОтсканированный документ 49.pdf (1.49 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3724&exact=N&fileName=%D0%9E%D1%82%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B8%CC%86%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2049.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15586,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-17 19:27:17",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 3725,
+          "physicalFileId": 4955,
+          "referenceType": "DISK_OBJECT",
+          "name": "Отсканированный документ 50.pdf",
+          "storedName": "8k364umlsu6sqi2woeud2l3ftqncn47l",
+          "subdir": "disk/c8d",
+          "path": "files/attachments/disk/c8d/8k364umlsu6sqi2woeud2l3ftqncn47l",
+          "size": 1180758,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 12318,
+          "name": "FILE_ID",
+          "value": "3725",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Отсканированный документ 50.pdf (1.13 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3725&exact=N&fileName=%D0%9E%D1%82%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B8%CC%86%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2050.pdf\nОтсканированный документ 50.pdf (1.13 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3725&exact=N&fileName=%D0%9E%D1%82%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B8%CC%86%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2050.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15587,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-17 19:29:14",
+      "text": "Ларис, табель на маматкулову - отпуск , на засееву - завтра последний день - его тоже внесли. Посчитай засееву кассу, пожалуйста - у нее белой нет, так что только расчет за отработанные дни в августе",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12319,
+          "name": "DATE_TEXT",
+          "value": "завтра последний",
+          "json": null
+        },
+        {
+          "id": 12320,
+          "name": "DATE_TS",
+          "value": "1787155200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15590,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-17 19:49:50",
+      "text": "Пока ждала табель отехала.  Буду у компа всё сделаю.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15676,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-18 09:25:58",
+      "text": "Доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15677,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-18 09:26:48",
+      "text": "Увольнение Маматкуловой = 80772,53 через сбер",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15682,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-18 09:29:39",
+      "text": "Засееву пока посчитать не могу так как в 1с  нет приказа на увольнение и табель на нее не проведен",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15683,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-18 09:30:27",
+      "text": "Попросите Анну сделать приказ и ввести табель",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16339,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-18 19:02:54",
+      "text": "Пересчитала июль",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16340,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-18 19:04:37",
+      "text": "и доп.ведомость от сегодняшнего числа сделана.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12863,
+          "name": "DATE_TEXT",
+          "value": "сегодняшнего",
+          "json": null
+        },
+        {
+          "id": 12864,
+          "name": "DATE_TS",
+          "value": "1787068800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16347,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-18 19:46:39",
+      "text": ":f09fa5b3:",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12871,
+          "name": "LARGE_FONT",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16348,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-18 19:46:48",
+      "text": "большое спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 16349,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-18 19:47:01",
+      "text": "сделала Диме отчет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18149,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-21 12:44:20",
+      "text": "Добрый день.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18150,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-21 12:44:45",
+      "text": "Сегодня уволнение Саттаровой = 57684,17 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 14291,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 14292,
+          "name": "DATE_TS",
+          "value": "1787328000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18155,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-21 12:49:34",
+      "text": "Ларис, очень жду суммы по Абудовым",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18156,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-21 12:49:50",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 18158,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-21 12:51:35",
+      "text": "Я делаю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19444,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-24 17:01:42",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 4773,
+          "physicalFileId": 6446,
+          "referenceType": "DISK_OBJECT",
+          "name": "eca4cdd77a1fb035453dd66580916a27.jpg",
+          "storedName": "6nvtcxqmp87pojt8xp5zj23qqiqqidqw.jpg",
+          "subdir": "disk/569",
+          "path": "files/attachments/disk/569/6nvtcxqmp87pojt8xp5zj23qqiqqidqw.jpg",
+          "size": 284287,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 15354,
+          "name": "FILE_ID",
+          "value": "4773",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "eca4cdd77a1fb035453dd66580916a27.jpg (277.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4773&exact=N&fileName=eca4cdd77a1fb035453dd66580916a27.jpg\neca4cdd77a1fb035453dd66580916a27.jpg (277.62 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4773&exact=N&fileName=eca4cdd77a1fb035453dd66580916a27.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19447,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-08-24 17:02:40",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 4774,
+          "physicalFileId": 6448,
+          "referenceType": "DISK_OBJECT",
+          "name": "Отсканированный документ 64.pdf",
+          "storedName": "qzlkkon0bvx4ohfxo6ripdkdqgrjh7tq",
+          "subdir": "disk/0af",
+          "path": "files/attachments/disk/0af/qzlkkon0bvx4ohfxo6ripdkdqgrjh7tq",
+          "size": 2037474,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 15355,
+          "name": "FILE_ID",
+          "value": "4774",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Отсканированный документ 64.pdf (1.94 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4774&exact=N&fileName=%D0%9E%D1%82%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B8%CC%86%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2064.pdf\nОтсканированный документ 64.pdf (1.94 МБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4774&exact=N&fileName=%D0%9E%D1%82%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B8%CC%86%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%2064.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19454,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-24 17:17:59",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 4776,
+          "physicalFileId": 6451,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Орзикулов Д. Июль +Совмещ..xls",
+          "storedName": "u9m3bcc0aaxwckff7uy37xsp51in5hb6.xls",
+          "subdir": "disk/d96",
+          "path": "files/attachments/disk/d96/u9m3bcc0aaxwckff7uy37xsp51in5hb6.xls",
+          "size": 29696,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 4777,
+          "physicalFileId": 6452,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Халатов Х. Июль +Совмещ..xls",
+          "storedName": "4p6x0wcpha57v0s5fn1m05q8t5xv1pdb.xls",
+          "subdir": "disk/101",
+          "path": "files/attachments/disk/101/4p6x0wcpha57v0s5fn1m05q8t5xv1pdb.xls",
+          "size": 29696,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 4778,
+          "physicalFileId": 6453,
+          "referenceType": "DISK_OBJECT",
+          "name": "Орзикулов Д.,Халатов Х.Июль.Совмещ.Платежная ведомость (Т-53) № ЗК-102 от 24.08.2026.xls",
+          "storedName": "e392oed4z8t1n2jp9n76evk33l1n4iq0.xls",
+          "subdir": "disk/fbe",
+          "path": "files/attachments/disk/fbe/e392oed4z8t1n2jp9n76evk33l1n4iq0.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 15360,
+          "name": "FILE_ID",
+          "value": "4776",
+          "json": null
+        },
+        {
+          "id": 15361,
+          "name": "FILE_ID",
+          "value": "4777",
+          "json": null
+        },
+        {
+          "id": 15362,
+          "name": "FILE_ID",
+          "value": "4778",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Орзикулов Д. Июль +Совмещ..xls (29 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4776&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9E%D1%80%D0%B7%D0%B8%D0%BA%D1%83%D0%BB%D0%BE%D0%B2%20%D0%94.%20%D0%98%D1%8E%D0%BB%D1%8C%20%2B%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%89..xls\n\nКО Рлист Халатов Х. Июль +Совмещ..xls (29 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4777&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%20%D0%A5.%20%D0%98%D1%8E%D0%BB%D1%8C%20%2B%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%89..xls\n\nОрзикулов Д.,Халатов Х.Июль.Совмещ.Платежная ведомость (Т-53) № ЗК-102 от 24.08.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4778&exact=N&fileName=%D0%9E%D1%80%D0%B7%D0%B8%D0%BA%D1%83%D0%BB%D0%BE%D0%B2%20%D0%94.%2C%D0%A5%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%20%D0%A5.%D0%98%D1%8E%D0%BB%D1%8C.%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%89.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-102%20%D0%BE%D1%82%2024.08.2026.xls\nКО Рлист Орзикулов Д. Июль +Совмещ..xls (29 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4776&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9E%D1%80%D0%B7%D0%B8%D0%BA%D1%83%D0%BB%D0%BE%D0%B2%20%D0%94.%20%D0%98%D1%8E%D0%BB%D1%8C%20%2B%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%89..xls\n\nКО Рлист Халатов Х. Июль +Совмещ..xls (29 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4777&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%20%D0%A5.%20%D0%98%D1%8E%D0%BB%D1%8C%20%2B%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%89..xls\n\nОрзикулов Д.,Халатов Х.Июль.Совмещ.Платежная ведомость (Т-53) № ЗК-102 от 24.08.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4778&exact=N&fileName=%D0%9E%D1%80%D0%B7%D0%B8%D0%BA%D1%83%D0%BB%D0%BE%D0%B2%20%D0%94.%2C%D0%A5%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%20%D0%A5.%D0%98%D1%8E%D0%BB%D1%8C.%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%89.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-102%20%D0%BE%D1%82%2024.08.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 19470,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-24 18:04:35",
+      "text": "На завтра БФ Сбер = 1151809,34  Альфа = 809923,62  Итого=1961732,96",
+      "attachments": [],
+      "params": [
+        {
+          "id": 15376,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 15377,
+          "name": "DATE_TS",
+          "value": "1787673600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21125,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-27 17:02:17",
+      "text": "Завтра увольнение Халатова М. = 39826,26 через Альфу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 16901,
+          "name": "DATE_TEXT",
+          "value": "Завтра",
+          "json": null
+        },
+        {
+          "id": 16902,
+          "name": "DATE_TS",
+          "value": "1787932800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21576,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-28 14:04:09",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21577,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-08-28 14:04:24",
+      "text": "Сегодня увольнение Ходжимуротовой Б. = 13016,80 это компенсация отпуска. Через Сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17229,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 17230,
+          "name": "DATE_TS",
+          "value": "1787932800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23902,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 17:41:24",
+      "text": "Лариса, не забудь, плиз, на завтра ведомость на Настины отпускные и кассу и банк",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19580,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 19581,
+          "name": "DATE_TS",
+          "value": "1788537600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23905,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 17:43:38",
+      "text": "Хорошо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23943,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 18:05:05",
+      "text": "Не знаю сможем ли мы сегодня оплатить увольнение Тошева по банку =88 239,26 через Сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19602,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 19603,
+          "name": "DATE_TS",
+          "value": "1788451200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23944,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 18:05:25",
+      "text": "ну можем, да",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23946,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 18:05:43",
+      "text": "если дима подпишет)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23947,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 18:06:11",
+      "text": "В эту сумму входит Зп = 51848 за август; Зп=7070,59 за сентябрь, Компенсация отпуска= 29320,67",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23993,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 18:44:44",
+      "text": "Отпускные Анастасии по банку = 169 070,99 через Альфу",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24055,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 20:57:36",
+      "text": "Отпускные",
+      "attachments": [
+        {
+          "fileId": 5985,
+          "physicalFileId": 8124,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Завьялова Отп..xls",
+          "storedName": "g3o0tldiaj8zgof8ab82gwkoctfwuzwt.xls",
+          "subdir": "disk/e28",
+          "path": "files/attachments/disk/e28/g3o0tldiaj8zgof8ab82gwkoctfwuzwt.xls",
+          "size": 34304,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 5986,
+          "physicalFileId": 8125,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Максимов С. Отп..xls",
+          "storedName": "a321t54v9zanlbfgwmlb0j3fctygk0hi.xls",
+          "subdir": "disk/72a",
+          "path": "files/attachments/disk/72a/a321t54v9zanlbfgwmlb0j3fctygk0hi.xls",
+          "size": 31232,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 5987,
+          "physicalFileId": 8126,
+          "referenceType": "DISK_OBJECT",
+          "name": "Отп.Заявьялова, Максимов С.Платежная ведомость (Т-53) № ЗК-113 от 04.09.2026.xls",
+          "storedName": "snyh9gafevqz3twzhvms6cpasbbbvbq3.xls",
+          "subdir": "disk/75e",
+          "path": "files/attachments/disk/75e/snyh9gafevqz3twzhvms6cpasbbbvbq3.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 19710,
+          "name": "FILE_ID",
+          "value": "5985",
+          "json": null
+        },
+        {
+          "id": 19711,
+          "name": "FILE_ID",
+          "value": "5986",
+          "json": null
+        },
+        {
+          "id": 19712,
+          "name": "FILE_ID",
+          "value": "5987",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Отпускные\nКО Рлист Завьялова Отп..xls (33.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5985&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%9E%D1%82%D0%BF..xls\n\nКО Рлист Максимов С. Отп..xls (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5986&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%20%D0%9E%D1%82%D0%BF..xls\n\nОтп.Заявьялова, Максимов С.Платежная ведомость (Т-53) № ЗК-113 от 04.09.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5987&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%97%D0%B0%D1%8F%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%2C%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-113%20%D0%BE%D1%82%2004.09.2026.xls\nКО Рлист Завьялова Отп..xls (33.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5985&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%9E%D1%82%D0%BF..xls\n\nКО Рлист Максимов С. Отп..xls (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5986&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%20%D0%9E%D1%82%D0%BF..xls\n\nОтп.Заявьялова, Максимов С.Платежная ведомость (Т-53) № ЗК-113 от 04.09.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5987&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%97%D0%B0%D1%8F%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%2C%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-113%20%D0%BE%D1%82%2004.09.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24074,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 21:17:41",
+      "text": "Лариса, а почему она при зарплате 180 получает отпускные 120 за 2 недели?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19724,
+          "name": "DATE_TEXT",
+          "value": "недели",
+          "json": null
+        },
+        {
+          "id": 19725,
+          "name": "DATE_TS",
+          "value": "1788710400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24076,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 21:31:07",
+      "text": "Вот общий расчет ЗП за сентябрь",
+      "attachments": [
+        {
+          "fileId": 5996,
+          "physicalFileId": 8136,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Завьялова Отп.общий.xls",
+          "storedName": "l463x58j2v3wxvg0maynenvhaa6q2d98.xls",
+          "subdir": "disk/84b",
+          "path": "files/attachments/disk/84b/l463x58j2v3wxvg0maynenvhaa6q2d98.xls",
+          "size": 27136,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 19728,
+          "name": "FILE_ID",
+          "value": "5996",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Вот общий расчет ЗП за сентябрь\nКО Рлист Завьялова Отп.общий.xls (26.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5996&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%9E%D1%82%D0%BF.%D0%BE%D0%B1%D1%89%D0%B8%D0%B9.xls\nКО Рлист Завьялова Отп.общий.xls (26.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5996&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%9E%D1%82%D0%BF.%D0%BE%D0%B1%D1%89%D0%B8%D0%B9.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24077,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 21:33:52",
+      "text": "При начислении полной ЗП в 180 тыс и удержании офиц.отп. и остатка зп остается сумма 67800.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24078,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 21:35:33",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 5997,
+          "physicalFileId": 8137,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Максимов Отп.общий.xls",
+          "storedName": "z1uwduperf6b7fnrjekovvbz2nt3dfir.xls",
+          "subdir": "disk/0bc",
+          "path": "files/attachments/disk/0bc/z1uwduperf6b7fnrjekovvbz2nt3dfir.xls",
+          "size": 13824,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 19729,
+          "name": "FILE_ID",
+          "value": "5997",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Максимов Отп.общий.xls (13.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5997&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%9E%D1%82%D0%BF.%D0%BE%D0%B1%D1%89%D0%B8%D0%B9.xls\nКО Рлист Максимов Отп.общий.xls (13.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5997&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%9E%D1%82%D0%BF.%D0%BE%D0%B1%D1%89%D0%B8%D0%B9.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24079,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 21:35:57",
+      "text": "Рл Максимов общий расчет за сентябрь",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24081,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 21:38:55",
+      "text": "Если они будут спрашивать РЛ, предоставьте с общим расчетом.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24086,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 21:47:53",
+      "text": "Может быть я начисление сделала и не правильное. Просто сложив остаток с офиц.отпуском.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19737,
+          "name": "REPLY_ID",
+          "value": "24074",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24091,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 22:02:09",
+      "text": "Я так подумала - зп 180, идет на 2 нед, значит должна получить 90, что как бы логично:f09f9180:",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24092,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 22:04:42",
+      "text": "я решила полностью сразу просчитать, чтобы не получилась переплата по безналу как у Артура.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24093,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 22:06:25",
+      "text": "Как ранее говорил Александр, что сотрудник находясь в отпуске не должен получать больше чем договоренной зарплаты по УТ.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24094,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 22:06:49",
+      "text": "Так она счас и потребует у меня все 67 за сентябрь) а морда не треснет у нее? Я до сих пор июль не получила, между прочим",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24095,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 22:07:16",
+      "text": "Дада, ага. Вот например Панина, да?))))",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19742,
+          "name": "REPLY_ID",
+          "value": "24093",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24097,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 22:11:31",
+      "text": "Давайте так сделаем 90 тыс. минус 53 147,30 = 36 800 выдадим, а 31000 в зп получит.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24098,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 22:15:29",
+      "text": "Тогда и Максимова давайте сделаем так 62500 минус 20000 удержание за машину = 42500 минус 29217,48 офиц.отп.=13200 отпуск.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24099,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 22:15:44",
+      "text": "Согласна",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24100,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-03 22:15:47",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24101,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 22:15:48",
+      "text": "ок",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24106,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-03 22:35:10",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 6000,
+          "physicalFileId": 8140,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Завьялова Отп..xls",
+          "storedName": "qzc2fq3jflm8szyquj5q4rzc1yn5ocyt.xls",
+          "subdir": "disk/8a7",
+          "path": "files/attachments/disk/8a7/qzc2fq3jflm8szyquj5q4rzc1yn5ocyt.xls",
+          "size": 26624,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 5998,
+          "physicalFileId": 8138,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Максимов С. Отп..xls",
+          "storedName": "mxoa163oy66alvbl40ef86ps7v0p56pl.xls",
+          "subdir": "disk/f4d",
+          "path": "files/attachments/disk/f4d/mxoa163oy66alvbl40ef86ps7v0p56pl.xls",
+          "size": 27136,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 5999,
+          "physicalFileId": 8139,
+          "referenceType": "DISK_OBJECT",
+          "name": "Отп.Завьялова, Максимов С.Платежная ведомость (Т-53) № ЗК-113 от 04.09.2026 (2).xls",
+          "storedName": "lkza7emc4fqin21adfvohjf61rqc4rr7.xls",
+          "subdir": "disk/97e",
+          "path": "files/attachments/disk/97e/lkza7emc4fqin21adfvohjf61rqc4rr7.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 19744,
+          "name": "FILE_ID",
+          "value": "6000",
+          "json": null
+        },
+        {
+          "id": 19745,
+          "name": "FILE_ID",
+          "value": "5998",
+          "json": null
+        },
+        {
+          "id": 19746,
+          "name": "FILE_ID",
+          "value": "5999",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Завьялова Отп. (1).xls (26 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6000&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%9E%D1%82%D0%BF.%20%281%29.xls\n\nКО Рлист Максимов С. Отп. (1).xls (26.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5998&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%20%D0%9E%D1%82%D0%BF.%20%281%29.xls\n\nОтп.Завьялова, Максимов С.Платежная ведомость (Т-53) № ЗК-113 от 04.09.2026 (2).xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5999&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%2C%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-113%20%D0%BE%D1%82%2004.09.2026%20%282%29.xls\nКО Рлист Максимов С. Отп. (1).xls (26.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5998&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%20%D0%9E%D1%82%D0%BF.%20%281%29.xls\n\nОтп.Завьялова, Максимов С.Платежная ведомость (Т-53) № ЗК-113 от 04.09.2026 (2).xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=5999&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%2C%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%20%D0%A1.%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-113%20%D0%BE%D1%82%2004.09.2026%20%282%29.xls\n\nКО Рлист Завьялова Отп. (1).xls (26 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=6000&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%97%D0%B0%D0%B2%D1%8C%D1%8F%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%9E%D1%82%D0%BF.%20%281%29.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24840,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-07 12:11:36",
+      "text": "Вера, добрый день.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24841,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-07 12:12:07",
+      "text": "Не в курсе Дмитрий одобрил отпуск Дзуцовой ?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24846,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-07 12:12:55",
+      "text": "Если Да, тогда сегодня надо оплатить 59 605,55 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 20344,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 20345,
+          "name": "DATE_TS",
+          "value": "1788796800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 24887,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-07 13:17:54",
+      "text": "Все согласовали. Тогда к оплате 59 605,55 через сбер",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 26532,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-10 20:21:14",
+      "text": "Завтра у меня выходной все вопросы в понедельник.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 21641,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 21642,
+          "name": "DATE_TS",
+          "value": "1789401600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28904,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-16 17:39:18",
+      "text": "Вера, в 1с зуп подготовлен отчет Персонифицированные сведения о физических лицах за Август. Отправьте пожалуйста в налоговую.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30280,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-18 15:24:34",
+      "text": "Максимов Сергей одной суммой бонус за июнь и июль  64991",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30281,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-18 15:24:43",
+      "text": "принято",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30282,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-18 15:24:47",
+      "text": "Спасибо!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30290,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-18 15:30:20",
+      "text": "ведомость в общем чате",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 31978,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-24 09:56:03",
+      "text": "БФ аванс на завтра 25.09\nСбер =1107319.79\nАльфа = 817183.25\nИтого = 1924503.04",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26201,
+          "name": "DATE_TEXT",
+          "value": "25.09",
+          "json": null
+        },
+        {
+          "id": 26202,
+          "name": "DATE_TS",
+          "value": "1790352000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33590,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-28 17:04:04",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33592,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-28 17:04:20",
+      "text": "Сегодня Жураев отпускные = 23 287,02 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27453,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 27454,
+          "name": "DATE_TS",
+          "value": "1790611200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34484,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-30 14:45:10",
+      "text": "Ларааа",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34486,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-30 14:45:13",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34487,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-30 14:45:43",
+      "text": "Надо на больничный ответить. Сможешь пожалуйста?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34494,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-09-30 14:59:27",
+      "text": "У кого больничный?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34495,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-30 14:59:39",
+      "text": "Ивкин",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35497,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-02 17:24:50",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9109,
+          "physicalFileId": 12889,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рлист Ананьина Сен.26.xls",
+          "storedName": "uwxz8xv4jwy8y1erlp5voxlghhp7go1a.xls",
+          "subdir": "disk/50d",
+          "path": "files/attachments/disk/50d/uwxz8xv4jwy8y1erlp5voxlghhp7go1a.xls",
+          "size": 14336,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 28879,
+          "name": "FILE_ID",
+          "value": "9109",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рлист Ананьина Сен.26.xls (14 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9109&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%90%D0%BD%D0%B0%D0%BD%D1%8C%D0%B8%D0%BD%D0%B0%20%D0%A1%D0%B5%D0%BD.26.xls\nКО Рлист Ананьина Сен.26.xls (14 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9109&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%D0%B8%D1%81%D1%82%20%D0%90%D0%BD%D0%B0%D0%BD%D1%8C%D0%B8%D0%BD%D0%B0%20%D0%A1%D0%B5%D0%BD.26.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36059,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-05 15:33:55",
+      "text": "Добрый день.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36060,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-05 15:34:41",
+      "text": "Смотрели Стадников закрыл больничный ?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36076,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-05 16:42:37",
+      "text": "Привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36077,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-05 16:43:20",
+      "text": "Больничный с 18 до 2/10. Отправить ответ до 07/10",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36471,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-06 15:30:16",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9374,
+          "physicalFileId": 13254,
+          "referenceType": "DISK_OBJECT",
+          "name": "СаттароваПлатежная ведомость (Т-53) № ЗК-101 от 21.08.2026.xls",
+          "storedName": "fsej53huf4icydb20x2qol9lzg3zxl2n.xls",
+          "subdir": "disk/536",
+          "path": "files/attachments/disk/536/fsej53huf4icydb20x2qol9lzg3zxl2n.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 29611,
+          "name": "FILE_ID",
+          "value": "9374",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "СаттароваПлатежная ведомость (Т-53) № ЗК-101 от 21.08.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9374&exact=N&fileName=%D0%A1%D0%B0%D1%82%D1%82%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-101%20%D0%BE%D1%82%2021.08.2026.xls\nСаттароваПлатежная ведомость (Т-53) № ЗК-101 от 21.08.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9374&exact=N&fileName=%D0%A1%D0%B0%D1%82%D1%82%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-101%20%D0%BE%D1%82%2021.08.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36511,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-06 17:22:46",
+      "text": "Отправила и вышла",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36512,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-06 17:22:57",
+      "text": "спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36783,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-07 12:29:56",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9476,
+          "physicalFileId": 13383,
+          "referenceType": "DISK_OBJECT",
+          "name": "АнаньинаПлатежная ведомость (Т-53) № ЗК-141 от 07.10.2026.xls",
+          "storedName": "w664p3swnch15k11kbxe5dwuzvxsoqnu.xls",
+          "subdir": "disk/ac5",
+          "path": "files/attachments/disk/ac5/w664p3swnch15k11kbxe5dwuzvxsoqnu.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 29820,
+          "name": "FILE_ID",
+          "value": "9476",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "АнаньинаПлатежная ведомость (Т-53) № ЗК-141 от 07.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9476&exact=N&fileName=%D0%90%D0%BD%D0%B0%D0%BD%D1%8C%D0%B8%D0%BD%D0%B0%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-141%20%D0%BE%D1%82%2007.10.2026.xls\nАнаньинаПлатежная ведомость (Т-53) № ЗК-141 от 07.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9476&exact=N&fileName=%D0%90%D0%BD%D0%B0%D0%BD%D1%8C%D0%B8%D0%BD%D0%B0%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-141%20%D0%BE%D1%82%2007.10.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37124,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-07 17:57:00",
+      "text": "Завтра увольнение Абдурахмоновой Д. Сумма 49 445,11 через Альфу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 30075,
+          "name": "DATE_TEXT",
+          "value": "Завтра",
+          "json": null
+        },
+        {
+          "id": 30076,
+          "name": "DATE_TS",
+          "value": "1791475200",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37468,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-08 16:59:26",
+      "text": "Бф зарплата\nСбер = 1284965.10\nАльфа = 801450.05\nИтого = 2986415.15",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37803,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-09 16:05:40",
+      "text": "Насардинов отпускные = 26874,88",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 37804,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-09 16:05:49",
+      "text": "через Альфу",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39194,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 15:43:28",
+      "text": "Вера, вы про меня забыли?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39195,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 15:43:53",
+      "text": "В общем чате Дмитрий выложил расчет с Настей.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39196,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 15:45:05",
+      "text": "Настя пишет что остаток за август = 20100. Я не пойму почему 20100 если я оформляла ведомость за август 21300",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39202,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 15:52:14",
+      "text": "и еще за сентябрь она же ничего не получала еще?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39291,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-14 19:36:32",
+      "text": "это какой то день из ряда вон",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39292,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-14 19:36:40",
+      "text": "извини, даже не успела позвонить",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39293,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-14 19:37:00",
+      "text": "21300 - да, я ей столько и выдала",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39296,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 19:38:14",
+      "text": "А она пишет что остаток 20100. А сентябрь она не получала, правильно?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31600,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39297,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-14 19:38:32",
+      "text": "нет пока, только на карту",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39298,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 19:39:46",
+      "text": "ясно, тогда завтра поможете ответить Дмитрию",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31601,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 31602,
+          "name": "DATE_TS",
+          "value": "1792080000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39300,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-14 19:41:47",
+      "text": "А остальное сошлось с ее расчетами?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39301,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 19:42:53",
+      "text": "почти на какую-то 1000 разница получилась",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39302,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-14 19:43:28",
+      "text": "завтра напишем",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31603,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 31604,
+          "name": "DATE_TS",
+          "value": "1792080000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39303,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 19:43:36",
+      "text": "ну да",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39304,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-14 19:43:44",
+      "text": "спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39305,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-14 19:43:57",
+      "text": "тебе спасибо за терпение",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39973,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-16 10:07:18",
+      "text": "Доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39974,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-16 10:07:22",
+      "text": "Сегодня увольнение Якубова = 33911,85 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32109,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 32110,
+          "name": "DATE_TS",
+          "value": "1792166400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40432,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-16 18:01:07",
+      "text": "Зп перенесла в 1с бухгалтерию",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 40433,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-16 18:01:19",
+      "text": "спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41028,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-19 11:34:22",
+      "text": "Вера, добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41029,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-19 11:35:04",
+      "text": "Пришлите мне на почту пожалуйста декретный больничный из Контура Анастасии.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41141,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-19 14:39:47",
+      "text": "Киньте мне на почту  все что я сохранила в загрузки",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41191,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-19 15:52:57",
+      "text": "Вышла",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41306,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-19 17:35:15",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 10729,
+          "physicalFileId": 15314,
+          "referenceType": "DISK_OBJECT",
+          "name": "АнастасияПлатежная ведомость (Т-53) № ЗК-141 от 07.10.2026 (2).xls",
+          "storedName": "h896bcokxwmti1gaxw887izflyo6atei.xls",
+          "subdir": "disk/3dc",
+          "path": "files/attachments/disk/3dc/h896bcokxwmti1gaxw887izflyo6atei.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 33119,
+          "name": "FILE_ID",
+          "value": "10729",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "АнастасияПлатежная ведомость (Т-53) № ЗК-141 от 07.10.2026 (2).xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10729&exact=N&fileName=%D0%90%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D1%81%D0%B8%D1%8F%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-141%20%D0%BE%D1%82%2007.10.2026%20%282%29.xls\nАнастасияПлатежная ведомость (Т-53) № ЗК-141 от 07.10.2026 (2).xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10729&exact=N&fileName=%D0%90%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D1%81%D0%B8%D1%8F%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-141%20%D0%BE%D1%82%2007.10.2026%20%282%29.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41509,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-20 11:14:09",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 10759,
+          "physicalFileId": 15364,
+          "referenceType": "DISK_OBJECT",
+          "name": "Отп.ДзуцоваПроизводствоПлатежная ведомость (Т-53) № ЗК-154 от 20.10.2026.xls",
+          "storedName": "vmto3716u3mrw77c0sopt8bnv3ea7s2f.xls",
+          "subdir": "disk/7e1",
+          "path": "files/attachments/disk/7e1/vmto3716u3mrw77c0sopt8bnv3ea7s2f.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 33216,
+          "name": "FILE_ID",
+          "value": "10759",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Отп.ДзуцоваПроизводствоПлатежная ведомость (Т-53) № ЗК-154 от 20.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10759&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%94%D0%B7%D1%83%D1%86%D0%BE%D0%B2%D0%B0%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-154%20%D0%BE%D1%82%2020.10.2026.xls\nОтп.ДзуцоваПроизводствоПлатежная ведомость (Т-53) № ЗК-154 от 20.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10759&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%94%D0%B7%D1%83%D1%86%D0%BE%D0%B2%D0%B0%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-154%20%D0%BE%D1%82%2020.10.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 41511,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-20 11:14:19",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 10760,
+          "physicalFileId": 15365,
+          "referenceType": "DISK_OBJECT",
+          "name": "Отп.Жураев М.СкладПлатежная ведомость (Т-53) № ЗК-155 от 20.10.2026.xls",
+          "storedName": "0wt7c18qjyiw3lr0y6b7o5u926xoe9v0.xls",
+          "subdir": "disk/87c",
+          "path": "files/attachments/disk/87c/0wt7c18qjyiw3lr0y6b7o5u926xoe9v0.xls",
+          "size": 20992,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 33217,
+          "name": "FILE_ID",
+          "value": "10760",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Отп.Жураев М.СкладПлатежная ведомость (Т-53) № ЗК-155 от 20.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10760&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%96%D1%83%D1%80%D0%B0%D0%B5%D0%B2%20%D0%9C.%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-155%20%D0%BE%D1%82%2020.10.2026.xls\nОтп.Жураев М.СкладПлатежная ведомость (Т-53) № ЗК-155 от 20.10.2026.xls (20.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=10760&exact=N&fileName=%D0%9E%D1%82%D0%BF.%D0%96%D1%83%D1%80%D0%B0%D0%B5%D0%B2%20%D0%9C.%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%9F%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%A2-53%29%20%E2%84%96%20%D0%97%D0%9A-155%20%D0%BE%D1%82%2020.10.2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 42110,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-21 12:50:55",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 42113,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-21 12:51:11",
+      "text": "Сегодня отпускные Урмонов = 12796,40 через Альфу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 33685,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 33686,
+          "name": "DATE_TS",
+          "value": "1792598400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 42779,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-22 12:06:44",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 42780,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-22 12:07:09",
+      "text": "Сегодня увольнение Урмонова = 21747,10 через альфу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34199,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 34200,
+          "name": "DATE_TS",
+          "value": "1792684800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43075,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-22 19:26:51",
+      "text": "Завтра БФ аванс\nСбер = 1440795.45\nАльфа = 778500.59\nИтого = 2219296.04",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34445,
+          "name": "FORWARD_ID",
+          "value": "43074",
+          "json": null
+        },
+        {
+          "id": 34446,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "15:27/43074",
+          "json": null
+        },
+        {
+          "id": 34447,
+          "name": "FORWARD_USER_ID",
+          "value": "27",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43898,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-26 09:57:56",
+      "text": "Доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43899,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-26 09:58:20",
+      "text": "Отчетность по ИП Глобенко готова отправляйте",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43900,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-26 09:58:44",
+      "text": "По БФ отправляйте пока 1-фсс и РСВ.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45993,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-30 11:43:56",
+      "text": "Вера, добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45994,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-10-30 11:44:10",
+      "text": "Посмотрите РСВ прошла?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46077,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-30 13:22:01",
+      "text": "привет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46218,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-30 17:07:03",
+      "text": "опять не принят отчет",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46594,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-02 10:42:17",
+      "text": "Доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46595,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-02 10:42:28",
+      "text": "Проверьте пожалуйста РСВ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46871,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 17:34:57",
+      "text": "Наименование Банка получателя: Филиал № 7701 Банка ВТБ (публичное акционерное общество) в г. Москве\n\nБИК Банка получателя: 044525745\n\nИНН Банка получателя: 7702070139\n\nКПП Банка получателя: 770943003\n\nК/С Банка получателя: 30101810345250000745\n\nПолучатель: Хачиров Артур Муратович\n\nСчет получателя в банке получателя: 40817810909254045001",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37129,
+          "name": "FORWARD_ID",
+          "value": "46869",
+          "json": null
+        },
+        {
+          "id": 37130,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "13:21/46869",
+          "json": null
+        },
+        {
+          "id": 37131,
+          "name": "FORWARD_USER_ID",
+          "value": "21",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46872,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 17:35:17",
+      "text": "Привет! Это Хачиров.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46873,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-02 17:36:10",
+      "text": "Смотрели?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37132,
+          "name": "REPLY_ID",
+          "value": "46595",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46875,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 17:53:36",
+      "text": "Ага",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46876,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-02 17:53:51",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 12775,
+          "physicalFileId": 18224,
+          "referenceType": "DISK_OBJECT",
+          "name": "9a5c8b8554be5f0c9ba74e2564f7f339.jpg",
+          "storedName": "hh9kwsvz80jedkhs1fiblbeebywlgymd.jpg",
+          "subdir": "disk/ae3",
+          "path": "files/attachments/disk/ae3/hh9kwsvz80jedkhs1fiblbeebywlgymd.jpg",
+          "size": 250609,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 37134,
+          "name": "FILE_ID",
+          "value": "12775",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "9a5c8b8554be5f0c9ba74e2564f7f339.jpg (244.74 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12775&exact=N&fileName=9a5c8b8554be5f0c9ba74e2564f7f339.jpg\n9a5c8b8554be5f0c9ba74e2564f7f339.jpg (244.74 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12775&exact=N&fileName=9a5c8b8554be5f0c9ba74e2564f7f339.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46879,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-02 18:02:07",
+      "text": "Фу, сдан",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47850,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-05 11:13:43",
+      "text": "Вера, доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47851,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-05 11:14:01",
+      "text": "Посмотрите больничный  Максимова Андрея",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47897,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-05 12:06:23",
+      "text": "Сегодня увольнение Акрамзода = 41571,08 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 38014,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 38015,
+          "name": "DATE_TS",
+          "value": "1793894400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49434,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-09 13:56:19",
+      "text": "Вера, добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49437,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-09 13:56:59",
+      "text": "Посмотрите нет ли больничного на Низамудинова",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49556,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-09 17:38:49",
+      "text": "На завтра Бф зп\nСбер = 1439669.37\nАльфа = 771620.96\nИтого = 2211290.33",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39304,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 39305,
+          "name": "DATE_TS",
+          "value": "1794326400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 49557,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-09 17:39:17",
+      "text": "спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51628,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-13 13:39:30",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51630,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-13 13:39:45",
+      "text": "Сегодня увольнение Хасановой Д. = 15883,04 через сбер",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40817,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 40818,
+          "name": "DATE_TS",
+          "value": "1794585600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52483,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-16 12:44:24",
+      "text": "Добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52484,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-16 12:44:38",
+      "text": "Сегодня увольнение Суфиева М. = 40701,44 через Альфу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41370,
+          "name": "DATE_TEXT",
+          "value": "Сегодня",
+          "json": null
+        },
+        {
+          "id": 41371,
+          "name": "DATE_TS",
+          "value": "1794844800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54017,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-19 16:10:58",
+      "text": "С сотрудников при увольнение, необходимо удержать по 5000 руб. с каждого Авгонзода Бободжон Курбон и Холиков Навруз Махмазарифович .",
+      "attachments": [],
+      "params": [
+        {
+          "id": 42486,
+          "name": "FORWARD_ID",
+          "value": "54013",
+          "json": null
+        },
+        {
+          "id": 42487,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "27:90/54013",
+          "json": null
+        },
+        {
+          "id": 42488,
+          "name": "FORWARD_USER_ID",
+          "value": "90",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54327,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-20 13:01:49",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15106,
+          "physicalFileId": 21731,
+          "referenceType": "DISK_OBJECT",
+          "name": "КО Рл Брослав Октябрь 26.xls",
+          "storedName": "078orrez1h99zuk31o1b451qvc3nikc6.xls",
+          "subdir": "disk/57e",
+          "path": "files/attachments/disk/57e/078orrez1h99zuk31o1b451qvc3nikc6.xls",
+          "size": 19456,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 42670,
+          "name": "FILE_ID",
+          "value": "15106",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "КО Рл Брослав Октябрь 26.xls (19 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15106&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%20%D0%91%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%2026.xls\nКО Рл Брослав Октябрь 26.xls (19 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15106&exact=N&fileName=%D0%9A%D0%9E%20%D0%A0%D0%BB%20%D0%91%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%2026.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54329,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-20 13:03:19",
+      "text": "Вера, посмотрите РЛ Брослав после перерасчета. У меня остался остаток в сумме 51330. Может быть так и оставим или сделать ведомость Зп на 1300?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54330,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-20 13:05:18",
+      "text": "Я изменила Авансовую ведомость 164 от 27.10.26. Была сумма 76300 сейчас 51300",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56312,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 09:28:21",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15590,
+          "physicalFileId": 22513,
+          "referenceType": "DISK_OBJECT",
+          "name": "Заявление о перечислении ЗП.doc",
+          "storedName": "1137lzq3pnjd7r958dewkgt2syqd1e4j.doc",
+          "subdir": "disk/0d4",
+          "path": "files/attachments/disk/0d4/1137lzq3pnjd7r958dewkgt2syqd1e4j.doc",
+          "size": 31232,
+          "contentType": "application/msword"
+        }
+      ],
+      "params": [
+        {
+          "id": 44172,
+          "name": "FORWARD_ID",
+          "value": "56304",
+          "json": null
+        },
+        {
+          "id": 44173,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "13:16/56304",
+          "json": null
+        },
+        {
+          "id": 44174,
+          "name": "FORWARD_USER_ID",
+          "value": "16",
+          "json": null
+        },
+        {
+          "id": 44175,
+          "name": "FILE_ID",
+          "value": "15590",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Заявление о перечислении ЗП.doc (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15590&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%97%D0%9F.doc\nЗаявление о перечислении ЗП.doc (30.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15590&exact=N&fileName=%D0%97%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%97%D0%9F.doc",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56313,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 09:28:34",
+      "text": "Доброе утро!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56315,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 09:29:30",
+      "text": "Если не сильно напряжет, то Оля просит на новую карту сегодня",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44176,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 44177,
+          "name": "DATE_TS",
+          "value": "1795622400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56316,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-25 09:30:36",
+      "text": "Хорошо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56317,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-25 09:30:41",
+      "text": "доброе утро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56318,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 09:32:22",
+      "text": "Спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56492,
+      "authorId": 27,
+      "author": "Лариса Денисова",
+      "date": "2026-11-25 13:41:54",
+      "text": "Вера, отправьте пожалуйста СЕГОДНЯ в налоговую отчет за октябрь ПСФЛ.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44327,
+          "name": "DATE_TEXT",
+          "value": "СЕГОДНЯ",
+          "json": null
+        },
+        {
+          "id": 44328,
+          "name": "DATE_TS",
+          "value": "1795622400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56501,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 14:06:24",
+      "text": "Извини, была на встрече",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56502,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-25 14:06:37",
+      "text": "Хорошо",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44337,
+          "name": "REPLY_ID",
+          "value": "56492",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "private",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

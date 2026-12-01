@@ -1,0 +1,3778 @@
+{
+  "messages": [
+    {
+      "id": 1524,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-22 18:06:39",
+      "text": "[USER=12][/USER] создал чат",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1190,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1525,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-22 18:06:39",
+      "text": "Групповой чат. Общайтесь, делитесь файлами, комментируйте сообщения коллег и ставьте лайки",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1191,
+          "name": "COMPONENT_ID",
+          "value": "ChatCreationMessage",
+          "json": null
+        },
+        {
+          "id": 1192,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1526,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-22 18:06:39",
+      "text": "[USER=12][/USER] пригласил в чат [USER=14][/USER], [USER=15][/USER], [USER=18][/USER], [USER=11][/USER], [USER=13][/USER], [USER=16][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1193,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 1194,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4479,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-07-27 15:38:28",
+      "text": "https://docs.google.com/spreadsheets/d/1e4Q7-SRI9PN6l18-i8ZGaawxaOqBa_BbPcXNYpj7k-U/edit?usp=drive_link\n[USER=15]Инна Касьянчук[/USER]  операционные показатели переехали сюда",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 8830,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-03 22:35:58",
+      "text": "[USER=11]Сергей Максимов[/USER]  акция в Мясницком Ряду началась 19 07? Инна говорит что отгрузка 17 07 должна быть по акционной цене. Уточни пожалуйста.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 9242,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-08-04 14:46:41",
+      "text": "[USER=12]Александр Цаголов[/USER] во вложении промо в ДА с 6.08 по 19.08",
+      "attachments": [
+        {
+          "fileId": 2113,
+          "physicalFileId": 2856,
+          "referenceType": "DISK_OBJECT",
+          "name": "Бонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx",
+          "storedName": "03sa78teh2slbe8a0yolf260mmajriwy.xlsx",
+          "subdir": "disk/947",
+          "path": "files/attachments/disk/947/03sa78teh2slbe8a0yolf260mmajriwy.xlsx",
+          "size": 18682,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 6856,
+          "name": "FILE_ID",
+          "value": "2113",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=12]Александр Цаголов[/USER] во вложении промо в ДА с 6.08 по 19.08\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx (18.24 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2113&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx (18.24 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2113&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx (18.24 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2113&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx (18.24 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2113&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx (18.24 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2113&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx (18.24 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2113&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО.xlsx (18.24 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2113&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15223,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-08-17 13:00:55",
+      "text": "[USER=14]Виктория Салло[/USER]  \nможете пожалуйста прислать актуальную калькуляцию на пирог с  карт и сыром 80 и 100г и пирог с курицей сыром и грибами 80 и 100г\nТакже можете пожалуйста прислать путь в 1С по которому собирать этот отчет, чтобы я каждый раз Вас не дергал?)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15239,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-08-17 13:15:30",
+      "text": "На осетинский с курицей, грибами и сыром, 80 г не было ТТК для просчета",
+      "attachments": [
+        {
+          "fileId": 3656,
+          "physicalFileId": 4874,
+          "referenceType": "DISK_OBJECT",
+          "name": "Пирог осетинский с курицей, грибами и сыром, 100 г.xls",
+          "storedName": "nqjfkxmgvq3jo7eft9sr8f6cy3apy3k7.xls",
+          "subdir": "disk/fc6",
+          "path": "files/attachments/disk/fc6/nqjfkxmgvq3jo7eft9sr8f6cy3apy3k7.xls",
+          "size": 12288,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 3657,
+          "physicalFileId": 4875,
+          "referenceType": "DISK_OBJECT",
+          "name": "Пирог осетинский с картофелем и сыром, 100 г.xls",
+          "storedName": "7shwdcb4jwh7ltbzt31kj643eyn3hush.xls",
+          "subdir": "disk/f20",
+          "path": "files/attachments/disk/f20/7shwdcb4jwh7ltbzt31kj643eyn3hush.xls",
+          "size": 10240,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 3658,
+          "physicalFileId": 4876,
+          "referenceType": "DISK_OBJECT",
+          "name": "Лепёшка с картофелем и сыром, 80 г, зам., ДА.xls",
+          "storedName": "qg8dzc6lq0my8ewov8t5z9nobn24g5kn.xls",
+          "subdir": "disk/0d8",
+          "path": "files/attachments/disk/0d8/qg8dzc6lq0my8ewov8t5z9nobn24g5kn.xls",
+          "size": 9216,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 12051,
+          "name": "FILE_ID",
+          "value": "3656",
+          "json": null
+        },
+        {
+          "id": 12052,
+          "name": "FILE_ID",
+          "value": "3657",
+          "json": null
+        },
+        {
+          "id": 12053,
+          "name": "FILE_ID",
+          "value": "3658",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "На осетинский с курицей, грибами и сыром, 80 г не было ТТК для просчета\nПирог осетинский с курицей, грибами и сыром, 100 г.xls (12 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3656&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%B3%D1%80%D0%B8%D0%B1%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nПирог осетинский с картофелем и сыром, 100 г.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3657&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nЛепёшка с картофелем и сыром, 80 г, зам., ДА.xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3658&exact=N&fileName=%D0%9B%D0%B5%D0%BF%D1%91%D1%88%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с курицей, грибами и сыром, 100 г.xls (12 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3656&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%B3%D1%80%D0%B8%D0%B1%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nПирог осетинский с картофелем и сыром, 100 г.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3657&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nЛепёшка с картофелем и сыром, 80 г, зам., ДА.xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3658&exact=N&fileName=%D0%9B%D0%B5%D0%BF%D1%91%D1%88%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с курицей, грибами и сыром, 100 г.xls (12 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3656&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%B3%D1%80%D0%B8%D0%B1%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nПирог осетинский с картофелем и сыром, 100 г.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3657&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nЛепёшка с картофелем и сыром, 80 г, зам., ДА.xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3658&exact=N&fileName=%D0%9B%D0%B5%D0%BF%D1%91%D1%88%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с курицей, грибами и сыром, 100 г.xls (12 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3656&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%B3%D1%80%D0%B8%D0%B1%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nПирог осетинский с картофелем и сыром, 100 г.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3657&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nЛепёшка с картофелем и сыром, 80 г, зам., ДА.xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3658&exact=N&fileName=%D0%9B%D0%B5%D0%BF%D1%91%D1%88%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с курицей, грибами и сыром, 100 г.xls (12 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3656&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%B3%D1%80%D0%B8%D0%B1%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nПирог осетинский с картофелем и сыром, 100 г.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3657&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nЛепёшка с картофелем и сыром, 80 г, зам., ДА.xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3658&exact=N&fileName=%D0%9B%D0%B5%D0%BF%D1%91%D1%88%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с курицей, грибами и сыром, 100 г.xls (12 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3656&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%B3%D1%80%D0%B8%D0%B1%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nПирог осетинский с картофелем и сыром, 100 г.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3657&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nЛепёшка с картофелем и сыром, 80 г, зам., ДА.xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3658&exact=N&fileName=%D0%9B%D0%B5%D0%BF%D1%91%D1%88%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с курицей, грибами и сыром, 100 г.xls (12 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3656&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%B3%D1%80%D0%B8%D0%B1%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nПирог осетинский с картофелем и сыром, 100 г.xls (10 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3657&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20100%20%D0%B3.xls\n\nЛепёшка с картофелем и сыром, 80 г, зам., ДА.xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3658&exact=N&fileName=%D0%9B%D0%B5%D0%BF%D1%91%D1%88%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15243,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-08-17 13:21:25",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 3660,
+          "physicalFileId": 4879,
+          "referenceType": "DISK_OBJECT",
+          "name": "Пирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls",
+          "storedName": "xpqsriuulzreoytf2frp6nn1xgbh9i2w.xls",
+          "subdir": "disk/c0b",
+          "path": "files/attachments/disk/c0b/xpqsriuulzreoytf2frp6nn1xgbh9i2w.xls",
+          "size": 9728,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 12056,
+          "name": "FILE_ID",
+          "value": "3660",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Пирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3660&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3660&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3660&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3660&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3660&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3660&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls\nПирог осетинский с картофелем и сыром, 80 г, зам., ДА.xls (9.5 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=3660&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%2080%20%D0%B3%2C%20%D0%B7%D0%B0%D0%BC.%2C%20%D0%94%D0%90.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17831,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-08-21 08:04:48",
+      "text": "Коллеги, доброе утро!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 17832,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-08-21 08:06:30",
+      "text": "[USER=12]Александр Цаголов[/USER] доброе утро! прошу согласовать промо в Да в каталог сентября",
+      "attachments": [
+        {
+          "fileId": 4226,
+          "physicalFileId": 5671,
+          "referenceType": "DISK_OBJECT",
+          "name": "Бонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx",
+          "storedName": "fq0w4g3mcxejkrv210xozzt3dsqr3l9p.xlsx",
+          "subdir": "disk/7c1",
+          "path": "files/attachments/disk/7c1/fq0w4g3mcxejkrv210xozzt3dsqr3l9p.xlsx",
+          "size": 20302,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 14078,
+          "name": "FILE_ID",
+          "value": "4226",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=12]Александр Цаголов[/USER] доброе утро! прошу согласовать промо в Да в каталог сентября\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx (19.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4226&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E%2003.09.2026.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx (19.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4226&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E%2003.09.2026.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx (19.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4226&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E%2003.09.2026.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx (19.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4226&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E%2003.09.2026.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx (19.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4226&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E%2003.09.2026.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx (19.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4226&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E%2003.09.2026.xlsx\nБонум Фуд Приложение № 1 (Спецификация)_ПРОМО 03.09.2026.xlsx (19.83 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=4226&exact=N&fileName=%D0%91%D0%BE%D0%BD%D1%83%D0%BC%20%D0%A4%D1%83%D0%B4%20%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201%20%28%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%29_%D0%9F%D0%A0%D0%9E%D0%9C%D0%9E%2003.09.2026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28565,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-16 11:10:47",
+      "text": "[USER=14]Виктория Салло[/USER] по этой позиции списывается 1500 в неделю а продажи 36 шт в месяц. Можете пожалуйста посмотреть где ошибка.",
+      "attachments": [
+        {
+          "fileId": 7249,
+          "physicalFileId": 10098,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "4thy758xxmgggxak0zal7ln6rsb4xc8d.png",
+          "subdir": "disk/535",
+          "path": "files/attachments/disk/535/4thy758xxmgggxak0zal7ln6rsb4xc8d.png",
+          "size": 251088,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 23279,
+          "name": "FILE_ID",
+          "value": "7249",
+          "json": null
+        },
+        {
+          "id": 23280,
+          "name": "DATE_TEXT",
+          "value": "неделю",
+          "json": null
+        },
+        {
+          "id": 23281,
+          "name": "DATE_TEXT",
+          "value": "месяц",
+          "json": null
+        },
+        {
+          "id": 23282,
+          "name": "DATE_TS",
+          "value": "1789747200",
+          "json": null
+        },
+        {
+          "id": 23283,
+          "name": "DATE_TS",
+          "value": "1790784000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=14]Виктория Салло[/USER] по этой позиции списывается 1500 в неделю а продажи 36 шт в месяц. Можете пожалуйста посмотреть где ошибка.\nimage.png (245.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7249&exact=N&fileName=image.png\nimage.png (245.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7249&exact=N&fileName=image.png\nimage.png (245.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7249&exact=N&fileName=image.png\nimage.png (245.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7249&exact=N&fileName=image.png\nimage.png (245.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7249&exact=N&fileName=image.png\nimage.png (245.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7249&exact=N&fileName=image.png\nimage.png (245.2 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7249&exact=N&fileName=image.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28566,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-16 11:10:54",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 7250,
+          "physicalFileId": 10099,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "0rhu3iqpjqjrg3gr5j2pbl25jxw4yr82.png",
+          "subdir": "disk/25f",
+          "path": "files/attachments/disk/25f/0rhu3iqpjqjrg3gr5j2pbl25jxw4yr82.png",
+          "size": 192495,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 23284,
+          "name": "FILE_ID",
+          "value": "7250",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "image (1).png (187.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7250&exact=N&fileName=image%20%281%29.png\nimage (1).png (187.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7250&exact=N&fileName=image%20%281%29.png\nimage (1).png (187.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7250&exact=N&fileName=image%20%281%29.png\nimage (1).png (187.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7250&exact=N&fileName=image%20%281%29.png\nimage (1).png (187.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7250&exact=N&fileName=image%20%281%29.png\nimage (1).png (187.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7250&exact=N&fileName=image%20%281%29.png\nimage (1).png (187.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7250&exact=N&fileName=image%20%281%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28600,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-09-16 12:00:38",
+      "text": "Сейчас разберусь",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23300,
+          "name": "REPLY_ID",
+          "value": "28565",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28622,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-09-16 12:22:12",
+      "text": "Внесла корректировку",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23317,
+          "name": "REPLY_ID",
+          "value": "28565",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28627,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-09-16 12:23:45",
+      "text": "пересорт с какой позицией был в ТК?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23320,
+          "name": "REPLY_ID",
+          "value": "28622",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28631,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-09-16 12:26:52",
+      "text": "В тетраде было написано \"шпинат\", Пирог осетинский с сыром и шпинатом зам. Долина Солнца, 250 г с Хачапури по-мегрельски с сыром Сулугуни, зеленью и грецким орехом, 250 г, охл., \"Select\"",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28632,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-09-16 12:27:10",
+      "text": "[USER=16]Ольга Панина[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23321,
+          "name": "REPLY_ID",
+          "value": "28631",
+          "json": null
+        },
+        {
+          "id": 23323,
+          "name": "LIKE",
+          "value": "16",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28648,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-16 12:49:15",
+      "text": "[USER=14]Виктория Салло[/USER]  подумайте, пожалуйста, как это исключить? Сделайте им шаблон в котором будут указаны правильные наименования с артикулами. Чтобы это не рукописно Вам давалось.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 28652,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-09-16 12:55:20",
+      "text": "Так Производство вносит данные по выпускам в таблицу План производства, пока Анжелы нет, они не успевают этого делать и я информацию беру из тетради, поэтому возникла ошибка",
+      "attachments": [],
+      "params": [
+        {
+          "id": 23333,
+          "name": "REPLY_ID",
+          "value": "28648",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 29590,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-17 17:34:51",
+      "text": "[USER=15]Инна Касьянчук[/USER]  посчитай пожалуйста Уровень Сервиса за сентябрь - стоимость заказов, которая выполнена / стоимость заказов которые пришли. На какую сумму мы не выполнили заказы по причине недовоз, возврат и пр",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 29595,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-09-17 17:37:28",
+      "text": "Сейчас попробую высчитать.. но это не быстро.. мне прийдется поднимать все заказы.. и все отгрузки, по которым были недовозы и возвраты..",
+      "attachments": [],
+      "params": [
+        {
+          "id": 24185,
+          "name": "REPLY_ID",
+          "value": "29590",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 29596,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-17 17:37:44",
+      "text": "Это важно но не срочно",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 29608,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-17 17:45:17",
+      "text": "Сделал строку в ОП - просьба в неё вписывать сумму недопоставок и возвратов.",
+      "attachments": [
+        {
+          "fileId": 7450,
+          "physicalFileId": 10386,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "kgma9kw28cc42mtcma2x2ieo72cp40gz.png",
+          "subdir": "disk/401",
+          "path": "files/attachments/disk/401/kgma9kw28cc42mtcma2x2ieo72cp40gz.png",
+          "size": 88882,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 24195,
+          "name": "FILE_ID",
+          "value": "7450",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Сделал строку в ОП - просьба в неё вписывать сумму недопоставок и возвратов.\nimage (2).png (86.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7450&exact=N&fileName=image%20%282%29.png\nimage (2).png (86.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7450&exact=N&fileName=image%20%282%29.png\nimage (2).png (86.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7450&exact=N&fileName=image%20%282%29.png\nimage (2).png (86.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7450&exact=N&fileName=image%20%282%29.png\nimage (2).png (86.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7450&exact=N&fileName=image%20%282%29.png\nimage (2).png (86.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7450&exact=N&fileName=image%20%282%29.png\nimage (2).png (86.8 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=7450&exact=N&fileName=image%20%282%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30661,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-21 10:52:48",
+      "text": "[USER=16]Ольга Панина[/USER]  юрлицо ООО \"СЭЙПЭЙ ФАКТОРИНГ\"\n[USER=13]Вера Батиева[/USER]  пришли также их ИНН",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 30707,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-21 12:13:25",
+      "text": "ИНН9726056730",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32353,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-24 17:32:57",
+      "text": "[USER=13]Вера Батиева[/USER]  запрашивали у Металлинвест факторинг по Самокату (скрытый)?\nТакже нужно по Верному запросить (скрытый)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32355,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 17:33:43",
+      "text": "самокатфинансирует альфа - подали заявку",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32356,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 17:33:53",
+      "text": "верный - какое юр лицо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32357,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 17:36:15",
+      "text": "а почему скрытый?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32379,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-24 18:04:56",
+      "text": "Они не подпишут",
+      "attachments": [],
+      "params": [
+        {
+          "id": 26524,
+          "name": "REPLY_ID",
+          "value": "32357",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32380,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-24 18:05:42",
+      "text": "Верный мне с утра нервы делает...\nОни тоже не подпишут",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32385,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-24 18:09:51",
+      "text": "какое юр лицо у Верного",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 32396,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-24 18:17:05",
+      "text": "ООО «Союз Св. Иоанна Война»",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33279,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-28 10:58:22",
+      "text": "Коллеги,  добрый день",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33280,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-09-28 10:58:45",
+      "text": "[USER=13]Вера Батиева[/USER] поторопи, пожалуйста,  альфу по самокату",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33391,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-28 13:38:46",
+      "text": "Альфа банк работает с скрытому факторингу с Самокатом. Но у них есть определенные правила работы с такими поставщиками: 1 и основное - финансирование начинается только после того, как пройдет не менее 6 оплат от покупателя. Далее открывается отдельный счет в банке, доступа к которому мы не имеем - только просмотр - переводим покупателя на обороты только по этому счету, после чего можем работать с факторингом. Так что это очень не быстрая история и финансирование будет получено не скоро",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33399,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-28 13:49:47",
+      "text": "Рови факторинг тоже работает. Условия чуть мягче -3 поставки должны быть оплачены напрямую",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33401,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-28 13:51:48",
+      "text": "но ставка выше",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33410,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-28 13:57:39",
+      "text": "в целом это стандартные условия работы по скрытому факторингу: ставка 25-30%, условие -открытие казначейского счета и допуск к финансированию после поступления оплат за 3-6 поставок",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33446,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-28 14:46:33",
+      "text": "А Металинвест?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 33917,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-29 14:07:05",
+      "text": "[USER=13]Вера Батиева[/USER] [USER=18]Елена Брослав[/USER] [USER=11]Сергей Максимов[/USER] [USER=16]Ольга Панина[/USER] \nДавайте в 15ч встретимся на 30 мин по доходности и ценообразованию.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 27745,
+          "name": "LIKE",
+          "value": "16",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35673,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-04 13:12:07",
+      "text": "[USER=15]Инна Касьянчук[/USER] [USER=11]Сергей Максимов[/USER]  после 27 08 продаж по Хореке не было, это правильно?",
+      "attachments": [
+        {
+          "fileId": 9165,
+          "physicalFileId": 12956,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "wvhggf5ao5stosjfhsm713641mlmni0w.png",
+          "subdir": "disk/667",
+          "path": "files/attachments/disk/667/wvhggf5ao5stosjfhsm713641mlmni0w.png",
+          "size": 64584,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 29018,
+          "name": "FILE_ID",
+          "value": "9165",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "image (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png\nimage (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png\nimage (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png\nimage (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png\nimage (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png\nimage (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png\nimage (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png\nimage (3).png (63.07 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9165&exact=N&fileName=image%20%283%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35675,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-04 13:29:23",
+      "text": "да, это правильно.. заказов на Хореку больше не было))",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29021,
+          "name": "REPLY_ID",
+          "value": "35673",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35679,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-10-04 13:33:02",
+      "text": "Источник: Пятёрочка. https://share.google/pX1NKeYJeJk6LvQCV",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35947,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-05 11:51:11",
+      "text": "[USER=15]Инна Касьянчук[/USER] \nНужна такая информация:\nВ личных кабинетах фактора (Сбер Факторинга и Альфа-Банка):\nнужны два отчёта: «Реестр уступленных требований» (или «Отчёт о состоянии расчётов») и остаток финансирования на конец каждого месяца 2026. Плюс договорные условия: лимит, процент финансирования и комиссия.\nМожешь прислать такую информацию?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 29241,
+          "name": "DATE_TEXT",
+          "value": "месяца",
+          "json": null
+        },
+        {
+          "id": 29242,
+          "name": "DATE_TS",
+          "value": "1792080000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35954,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-05 11:56:15",
+      "text": "В Альфе есть такой отчет.. Посмотрите подойдет..",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35955,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-05 11:56:26",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9207,
+          "physicalFileId": 13013,
+          "referenceType": "DISK_OBJECT",
+          "name": "Дебиторская задолженность по принятым поставкам (3).xlsx",
+          "storedName": "20baupp9oliosh1yni6pc21heqbhpyeg.xlsx",
+          "subdir": "disk/b50",
+          "path": "files/attachments/disk/b50/20baupp9oliosh1yni6pc21heqbhpyeg.xlsx",
+          "size": 13377,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 29246,
+          "name": "FILE_ID",
+          "value": "9207",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Дебиторская задолженность по принятым поставкам (3).xlsx (13.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9207&exact=N&fileName=%D0%94%D0%B5%D0%B1%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%20%283%29.xlsx\nДебиторская задолженность по принятым поставкам (3).xlsx (13.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9207&exact=N&fileName=%D0%94%D0%B5%D0%B1%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%20%283%29.xlsx\nДебиторская задолженность по принятым поставкам (3).xlsx (13.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9207&exact=N&fileName=%D0%94%D0%B5%D0%B1%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%20%283%29.xlsx\nДебиторская задолженность по принятым поставкам (3).xlsx (13.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9207&exact=N&fileName=%D0%94%D0%B5%D0%B1%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%20%283%29.xlsx\nДебиторская задолженность по принятым поставкам (3).xlsx (13.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9207&exact=N&fileName=%D0%94%D0%B5%D0%B1%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%20%283%29.xlsx\nДебиторская задолженность по принятым поставкам (3).xlsx (13.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9207&exact=N&fileName=%D0%94%D0%B5%D0%B1%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%20%283%29.xlsx\nДебиторская задолженность по принятым поставкам (3).xlsx (13.06 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9207&exact=N&fileName=%D0%94%D0%B5%D0%B1%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%20%283%29.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 36056,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-05 15:23:01",
+      "text": "[USER=12]Александр Цаголов[/USER] в ОП нужно добавить Самокат(РЕГИОНЫ) чтоб я могла вносить заказы. так как цены везде разные. потом сумма не сойдется.. Например как Перекресток или как ВВ чтоб внизу все сумировалось..",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38490,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-12 16:55:00",
+      "text": "[USER=13]Вера Батиева[/USER]",
+      "attachments": [
+        {
+          "fileId": 9981,
+          "physicalFileId": 14195,
+          "referenceType": "DISK_OBJECT",
+          "name": "attach.xml",
+          "storedName": "9l5mefknd9hue7xc71gd1g1lnu3mzim9.xml",
+          "subdir": "disk/dd9",
+          "path": "files/attachments/disk/dd9/9l5mefknd9hue7xc71gd1g1lnu3mzim9.xml",
+          "size": 175,
+          "contentType": "text/xml"
+        },
+        {
+          "fileId": 9982,
+          "physicalFileId": 14196,
+          "referenceType": "DISK_OBJECT",
+          "name": "req_preview.pdf",
+          "storedName": "fkmlvs6yeq92c968obrmczooz8hmh44y.pdf",
+          "subdir": "disk/337",
+          "path": "files/attachments/disk/337/fkmlvs6yeq92c968obrmczooz8hmh44y.pdf",
+          "size": 45385,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 31042,
+          "name": "FILE_ID",
+          "value": "9981",
+          "json": null
+        },
+        {
+          "id": 31043,
+          "name": "FILE_ID",
+          "value": "9982",
+          "json": null
+        },
+        {
+          "id": 31044,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "attach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf\nattach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf\nattach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf\nattach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf\nattach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf\nattach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf\nattach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf\nattach.xml (175 Б)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9981&exact=N&fileName=attach.xml\n\nreq_preview.pdf (44.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9982&exact=N&fileName=req_preview.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38492,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-12 16:56:35",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 9983,
+          "physicalFileId": 14197,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "2h8lmfo9o95hxsjm9iow7eggmr0483ub.png",
+          "subdir": "disk/875",
+          "path": "files/attachments/disk/875/2h8lmfo9o95hxsjm9iow7eggmr0483ub.png",
+          "size": 130584,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 31045,
+          "name": "FILE_ID",
+          "value": "9983",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "image (4).png (127.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9983&exact=N&fileName=image%20%284%29.png\nimage (4).png (127.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9983&exact=N&fileName=image%20%284%29.png\nimage (4).png (127.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9983&exact=N&fileName=image%20%284%29.png\nimage (4).png (127.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9983&exact=N&fileName=image%20%284%29.png\nimage (4).png (127.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9983&exact=N&fileName=image%20%284%29.png\nimage (4).png (127.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9983&exact=N&fileName=image%20%284%29.png\nimage (4).png (127.52 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=9983&exact=N&fileName=image%20%284%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 38495,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-10-12 17:11:01",
+      "text": "Саша, спасибо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39744,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-15 16:25:50",
+      "text": "[USER=15]Инна Касьянчук[/USER]  сегодня очень маленький приход. Можешь посмотреть в чем причина - они что-то недоплатили или так по поставкам... не поймем",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31930,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 31931,
+          "name": "DATE_TS",
+          "value": "1792080000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39772,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-15 16:56:09",
+      "text": "все доплатили... в эти дни были маленькие заказы... сегодня оплата была за 5 и 6 октября..",
+      "attachments": [],
+      "params": [
+        {
+          "id": 31959,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 31960,
+          "name": "DATE_TS",
+          "value": "1792080000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39941,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-16 09:37:01",
+      "text": "[USER=11]Сергей Максимов[/USER]  уточни пожалуйста",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39942,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-16 09:37:01",
+      "text": "Доброе утро! Александр, узнайте пожалуйста... от ВВ еще нет заказа... Почему?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32068,
+          "name": "FORWARD_ID",
+          "value": "39939",
+          "json": null
+        },
+        {
+          "id": 32069,
+          "name": "FORWARD_CONTEXT_ID",
+          "value": "12:15/39939",
+          "json": null
+        },
+        {
+          "id": 32070,
+          "name": "FORWARD_USER_ID",
+          "value": "15",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 39958,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-16 10:00:13",
+      "text": "Я написала им письмо.. заказ пришел мне на почту) Спасибо.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 32084,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43306,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-23 12:00:06",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 11329,
+          "physicalFileId": 16213,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "7qmn8849yvs9rjz8ew179ymonds462e2.png",
+          "subdir": "disk/6b3",
+          "path": "files/attachments/disk/6b3/7qmn8849yvs9rjz8ew179ymonds462e2.png",
+          "size": 82477,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 34639,
+          "name": "FILE_ID",
+          "value": "11329",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "image (5).png (80.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11329&exact=N&fileName=image%20%285%29.png\nimage (5).png (80.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11329&exact=N&fileName=image%20%285%29.png\nimage (5).png (80.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11329&exact=N&fileName=image%20%285%29.png\nimage (5).png (80.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11329&exact=N&fileName=image%20%285%29.png\nimage (5).png (80.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11329&exact=N&fileName=image%20%285%29.png\nimage (5).png (80.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11329&exact=N&fileName=image%20%285%29.png\nimage (5).png (80.54 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11329&exact=N&fileName=image%20%285%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43307,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-23 12:00:34",
+      "text": "[USER=15]Инна Касьянчук[/USER]  разберись пожалуйста в чем проблема",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43322,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-23 12:12:48",
+      "text": "Вам нужно подтвердить основной номер.. он не подтвержден.. а дополнительные номера (нужно сфотографировать и отправить Наталье-менеджеру) на почту..",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43323,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-10-23 12:13:05",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 11331,
+          "physicalFileId": 16216,
+          "referenceType": "DISK_OBJECT",
+          "name": "handled_2026-10-23_10-21-51_1080_1920_80.jpg",
+          "storedName": "m42i88oltqkk6kq0u3svdk9vysamk3h9",
+          "subdir": "disk/8b0",
+          "path": "files/attachments/disk/8b0/m42i88oltqkk6kq0u3svdk9vysamk3h9",
+          "size": 132930,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 34644,
+          "name": "FILE_ID",
+          "value": "11331",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "handled_2026-10-23_10-21-51_1080_1920_80.jpg (129.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11331&exact=N&fileName=handled_2026-10-23_10-21-51_1080_1920_80.jpg\nhandled_2026-10-23_10-21-51_1080_1920_80.jpg (129.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11331&exact=N&fileName=handled_2026-10-23_10-21-51_1080_1920_80.jpg\nhandled_2026-10-23_10-21-51_1080_1920_80.jpg (129.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11331&exact=N&fileName=handled_2026-10-23_10-21-51_1080_1920_80.jpg\nhandled_2026-10-23_10-21-51_1080_1920_80.jpg (129.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11331&exact=N&fileName=handled_2026-10-23_10-21-51_1080_1920_80.jpg\nhandled_2026-10-23_10-21-51_1080_1920_80.jpg (129.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11331&exact=N&fileName=handled_2026-10-23_10-21-51_1080_1920_80.jpg\nhandled_2026-10-23_10-21-51_1080_1920_80.jpg (129.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11331&exact=N&fileName=handled_2026-10-23_10-21-51_1080_1920_80.jpg\nhandled_2026-10-23_10-21-51_1080_1920_80.jpg (129.81 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=11331&exact=N&fileName=handled_2026-10-23_10-21-51_1080_1920_80.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43331,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-23 12:22:06",
+      "text": "[USER=11]Сергей Максимов[/USER]  вышли Инне фото симок или что нужно.\n[USER=15]Инна Касьянчук[/USER]  в госуслугах были только эти 2 номера, которые не активировались. Если нужно другой активировать - просьба продублировать запрос.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 43334,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-23 12:29:19",
+      "text": "[USER=15]Инна Касьянчук[/USER] отказано в предоставлении основного номера. Посмотри причину, проясни в чем дело с Верой.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 34663,
+          "name": "REPLY_ID",
+          "value": "43306",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44864,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-28 09:58:07",
+      "text": "[USER=11]Сергей Максимов[/USER]  проверь пожалуйста цены Мясницкого Ряда - в октябре до 20го была акция, с 20го базовая цена, правильно?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 44868,
+      "authorId": 11,
+      "author": "Сергей Максимов",
+      "date": "2026-10-28 09:59:28",
+      "text": "Проверим",
+      "attachments": [],
+      "params": [
+        {
+          "id": 35790,
+          "name": "REPLY_ID",
+          "value": "44864",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45816,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-10-29 22:13:11",
+      "text": "[USER=13]Вера Батиева[/USER] [USER=16]Ольга Панина[/USER] [USER=14]Виктория Салло[/USER] [USER=15]Инна Касьянчук[/USER] давайте решим как наладить контроль закупочных цен, чтобы поставщики тихой сапой не поднимали нам цены. Как в случае с курицей. Ознакомьтесь с этим предложением. Сможем его реализовать организационно? (технически сможем наверняка).",
+      "attachments": [
+        {
+          "fileId": 12504,
+          "physicalFileId": 17788,
+          "referenceType": "DISK_OBJECT",
+          "name": "Контроль закупочных цен в 1С.docx",
+          "storedName": "w23wv8gydbf787z1y5dmp6zkru38s1fl.docx",
+          "subdir": "disk/38a",
+          "path": "files/attachments/disk/38a/w23wv8gydbf787z1y5dmp6zkru38s1fl.docx",
+          "size": 6767,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 36429,
+          "name": "FILE_ID",
+          "value": "12504",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "давайте решим как наладить контроль закупочных цен, чтобы поставщики тихой сапой не поднимали нам цены. Как в случае с курицей.\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx\nКонтроль закупочных цен в 1С.docx (6.61 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12504&exact=N&fileName=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%86%D0%B5%D0%BD%20%D0%B2%201%D0%A1.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45817,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-29 22:21:02",
+      "text": "Я готова подключиться к процессу, если это возможно технически. \nЕсть предложения, давайте обсудим, так как этот вопрос хотели воплотить давно.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36430,
+          "name": "REPLY_ID",
+          "value": "45816",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45882,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-30 10:07:21",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 12516,
+          "physicalFileId": 17808,
+          "referenceType": "DISK_OBJECT",
+          "name": "УПД (статус 1) № 457 от 16 октября 2026 г.pdf",
+          "storedName": "d5jyavzphr9iouew9s6pdnz82rj0fph4",
+          "subdir": "disk/f77",
+          "path": "files/attachments/disk/f77/d5jyavzphr9iouew9s6pdnz82rj0fph4",
+          "size": 62120,
+          "contentType": "application/pdf"
+        }
+      ],
+      "params": [
+        {
+          "id": 36488,
+          "name": "FILE_ID",
+          "value": "12516",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "УПД (статус 1) № 457 от 16 октября 2026 г.pdf (60.66 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12516&exact=N&fileName=%D0%A3%D0%9F%D0%94%20%28%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%201%29%20%E2%84%96%20457%20%D0%BE%D1%82%2016%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%202026%20%D0%B3.pdf\nУПД (статус 1) № 457 от 16 октября 2026 г.pdf (60.66 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12516&exact=N&fileName=%D0%A3%D0%9F%D0%94%20%28%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%201%29%20%E2%84%96%20457%20%D0%BE%D1%82%2016%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%202026%20%D0%B3.pdf\nУПД (статус 1) № 457 от 16 октября 2026 г.pdf (60.66 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12516&exact=N&fileName=%D0%A3%D0%9F%D0%94%20%28%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%201%29%20%E2%84%96%20457%20%D0%BE%D1%82%2016%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%202026%20%D0%B3.pdf\nУПД (статус 1) № 457 от 16 октября 2026 г.pdf (60.66 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12516&exact=N&fileName=%D0%A3%D0%9F%D0%94%20%28%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%201%29%20%E2%84%96%20457%20%D0%BE%D1%82%2016%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%202026%20%D0%B3.pdf\nУПД (статус 1) № 457 от 16 октября 2026 г.pdf (60.66 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12516&exact=N&fileName=%D0%A3%D0%9F%D0%94%20%28%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%201%29%20%E2%84%96%20457%20%D0%BE%D1%82%2016%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%202026%20%D0%B3.pdf\nУПД (статус 1) № 457 от 16 октября 2026 г.pdf (60.66 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12516&exact=N&fileName=%D0%A3%D0%9F%D0%94%20%28%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%201%29%20%E2%84%96%20457%20%D0%BE%D1%82%2016%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%202026%20%D0%B3.pdf\nУПД (статус 1) № 457 от 16 октября 2026 г.pdf (60.66 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12516&exact=N&fileName=%D0%A3%D0%9F%D0%94%20%28%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%201%29%20%E2%84%96%20457%20%D0%BE%D1%82%2016%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%202026%20%D0%B3.pdf",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45883,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-30 10:08:21",
+      "text": "Добрый день всем!\n\n[USER=14]Виктория Салло[/USER]  прилагаю упд от Авагян с нашей верной ценой, просьба перепровести документ ☝️",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 45959,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-10-30 11:17:17",
+      "text": "Добрый день, готово.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36536,
+          "name": "REPLY_ID",
+          "value": "45883",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46008,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-30 12:15:35",
+      "text": "[USER=11]Сергей Максимов[/USER]  надо срочно согласовать переход на трехточку коробок Пер Селект, в то Арбат ставят перед фактом и не будут нам изготавливать, пока не оплатим долги.\nВ данной ситуации по оплатам, это не клиентоориентированный производитель и навстречу не идут.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46010,
+      "authorId": 11,
+      "author": "Сергей Максимов",
+      "date": "2026-10-30 12:16:53",
+      "text": "Станислав образцы подготавливает?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36553,
+          "name": "REPLY_ID",
+          "value": "46008",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46011,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-30 12:16:54",
+      "text": "[USER=15]Инна Касьянчук[/USER] [USER=13]Вера Батиева[/USER] у нас будет возможность сегодня им оплатить два заказа? Письмо отправила Инне",
+      "attachments": [
+        {
+          "fileId": 12546,
+          "physicalFileId": 17840,
+          "referenceType": "DISK_OBJECT",
+          "name": "IMG_6810.PNG",
+          "storedName": "ybqgkxi49r92nck4ran85jwgb2vv6plf.PNG",
+          "subdir": "disk/f84",
+          "path": "files/attachments/disk/f84/ybqgkxi49r92nck4ran85jwgb2vv6plf.PNG",
+          "size": 209070,
+          "contentType": "image/png"
+        }
+      ],
+      "params": [
+        {
+          "id": 36554,
+          "name": "FILE_ID",
+          "value": "12546",
+          "json": null
+        },
+        {
+          "id": 36555,
+          "name": "DATE_TEXT",
+          "value": "сегодня",
+          "json": null
+        },
+        {
+          "id": 36556,
+          "name": "DATE_TS",
+          "value": "1793376000",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=15]Инна Касьянчук[/USER] [USER=13]Вера Батиева[/USER] у нас будет возможность сегодня им оплатить два заказа? Письмо отправила Инне\nIMG_6810.PNG (204.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12546&exact=N&fileName=IMG_6810.PNG\nIMG_6810.PNG (204.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12546&exact=N&fileName=IMG_6810.PNG\nIMG_6810.PNG (204.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12546&exact=N&fileName=IMG_6810.PNG\nIMG_6810.PNG (204.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12546&exact=N&fileName=IMG_6810.PNG\nIMG_6810.PNG (204.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12546&exact=N&fileName=IMG_6810.PNG\nIMG_6810.PNG (204.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12546&exact=N&fileName=IMG_6810.PNG\nIMG_6810.PNG (204.17 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=12546&exact=N&fileName=IMG_6810.PNG",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46015,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-10-30 12:17:46",
+      "text": "Да, отправили только макеты на 200 гр, а 400 гр пока у Екатерины в работе.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36559,
+          "name": "REPLY_ID",
+          "value": "46010",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 46017,
+      "authorId": 11,
+      "author": "Сергей Максимов",
+      "date": "2026-10-30 12:18:58",
+      "text": "Во вторник буду в перекрестке. Если в понедельник успеем получить. Возьму с собой",
+      "attachments": [],
+      "params": [
+        {
+          "id": 36560,
+          "name": "DATE_TEXT",
+          "value": "вторник",
+          "json": null
+        },
+        {
+          "id": 36561,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 36562,
+          "name": "DATE_TS",
+          "value": "1793721600",
+          "json": null
+        },
+        {
+          "id": 36563,
+          "name": "DATE_TS",
+          "value": "1793635200",
+          "json": null
+        },
+        {
+          "id": 36564,
+          "name": "LIKE",
+          "value": "16",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47569,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-04 13:16:21",
+      "text": "[USER=11]Сергей Максимов[/USER] привет, напомни, по каким дням заказ-доставка Ярче Зам и на какой РЦ?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47606,
+      "authorId": 11,
+      "author": "Сергей Максимов",
+      "date": "2026-11-04 14:58:09",
+      "text": "Добрый день! \n\nПонедельник — заказ\nПятница — отгрузка \n\nЧетверг — заказ \nПонедельник — отгрузка \n\nРЦ Обухово (Атлант Парк)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37697,
+          "name": "REPLY_ID",
+          "value": "47569",
+          "json": null
+        },
+        {
+          "id": 37698,
+          "name": "DATE_TEXT",
+          "value": "Понедельник",
+          "json": null
+        },
+        {
+          "id": 37699,
+          "name": "DATE_TEXT",
+          "value": "Пятница",
+          "json": null
+        },
+        {
+          "id": 37700,
+          "name": "DATE_TEXT",
+          "value": "Четверг",
+          "json": null
+        },
+        {
+          "id": 37701,
+          "name": "DATE_TS",
+          "value": "1794240000",
+          "json": null
+        },
+        {
+          "id": 37702,
+          "name": "DATE_TS",
+          "value": "1793980800",
+          "json": null
+        },
+        {
+          "id": 37703,
+          "name": "DATE_TS",
+          "value": "1793894400",
+          "json": null
+        },
+        {
+          "id": 37705,
+          "name": "LIKE",
+          "value": "12",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47650,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-04 21:01:07",
+      "text": "[USER=13]Вера Батиева[/USER] реализация по Самокату не проведена в 1С, так?\nСамокат за октябрь. По «Операционным показателям» ему отгружено 4,30 млн, а в 1С реализаций Самокату с 01.10 нет — похоже, документы ещё не проведены. В календарь взял отгрузки из «Операционных показателей». Вере стоит провести реализации.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37739,
+          "name": "DATE_TEXT",
+          "value": "01.10",
+          "json": null
+        },
+        {
+          "id": 37740,
+          "name": "DATE_TS",
+          "value": "1790870400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47652,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-04 21:08:11",
+      "text": "Мы связались с их бухгалтерией, отправили акт сверки,  несколько регионов были расхождения",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37741,
+          "name": "REPLY_ID",
+          "value": "47650",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47653,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-04 21:10:13",
+      "text": "Самокат- это Умный Ритейл.. все проведено",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37742,
+          "name": "REPLY_ID",
+          "value": "47650",
+          "json": null
+        },
+        {
+          "id": 37743,
+          "name": "LIKE",
+          "value": "18",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47654,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-04 21:10:52",
+      "text": "Даже ноябрь отгрузки проведены.. которые уже уехали в ноябре)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47655,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-04 21:13:05",
+      "text": "[USER=15]Инна Касьянчук[/USER]  разобрались?",
+      "attachments": [
+        {
+          "fileId": 13104,
+          "physicalFileId": 18721,
+          "referenceType": "DISK_OBJECT",
+          "name": "Screenshot_20261104_211230_Mail.jpg",
+          "storedName": "1obbeil2fa2r62els8fut9792emeg40d.jpg",
+          "subdir": "disk/18f",
+          "path": "files/attachments/disk/18f/1obbeil2fa2r62els8fut9792emeg40d.jpg",
+          "size": 461978,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 37744,
+          "name": "FILE_ID",
+          "value": "13104",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=15]Инна Касьянчук[/USER]  разобрались?\nScreenshot_20261104_211230_Mail.jpg (451.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13104&exact=N&fileName=Screenshot_20261104_211230_Mail.jpg\nScreenshot_20261104_211230_Mail.jpg (451.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13104&exact=N&fileName=Screenshot_20261104_211230_Mail.jpg\nScreenshot_20261104_211230_Mail.jpg (451.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13104&exact=N&fileName=Screenshot_20261104_211230_Mail.jpg\nScreenshot_20261104_211230_Mail.jpg (451.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13104&exact=N&fileName=Screenshot_20261104_211230_Mail.jpg\nScreenshot_20261104_211230_Mail.jpg (451.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13104&exact=N&fileName=Screenshot_20261104_211230_Mail.jpg\nScreenshot_20261104_211230_Mail.jpg (451.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13104&exact=N&fileName=Screenshot_20261104_211230_Mail.jpg\nScreenshot_20261104_211230_Mail.jpg (451.15 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13104&exact=N&fileName=Screenshot_20261104_211230_Mail.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47656,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-04 21:13:19",
+      "text": "Все расхождения и корректировки за октябрь уже проведены.. сумма в 1С по Самокату верная.. со стороны бухгалтерии Самоката жду подтверждения акта сверки..",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37745,
+          "name": "REPLY_ID",
+          "value": "47652",
+          "json": null
+        },
+        {
+          "id": 37746,
+          "name": "LIKE",
+          "value": "18",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47657,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-04 21:14:25",
+      "text": "А как же… конечно все вчера разобрали)))",
+      "attachments": [],
+      "params": [
+        {
+          "id": 37747,
+          "name": "REPLY_ID",
+          "value": "47655",
+          "json": null
+        },
+        {
+          "id": 37748,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 37749,
+          "name": "DATE_TS",
+          "value": "1793721600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 47658,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-04 21:14:36",
+      "text": "Супер",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48810,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-06 17:40:33",
+      "text": "-хачапури по-мегрельски 200 зам Ярче:\nhttps://docs.google.com/spreadsheets/d/1wJebIi1lYcnQfA7nFZNSpjX1Y4JuwT9ZqDvo9MUtIe0/edit?usp=sharing\nЗдесь чек лист на Ярче, первая поставка в пн 9 11,\nвопросы:\n[USER=13]Вера Батиева[/USER]  факторинг по Ярче работает? Был Металлинвест в прошлом году.\n[USER=15]Инна Касьянчук[/USER]  - паллетный паспорт подготовишь?\n[USER=15]Инна Касьянчук[/USER] [USER=11]Сергей Максимов[/USER]  где действующий договор? Можно прислать?",
+      "attachments": [],
+      "params": [
+        {
+          "id": 38755,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48817,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-06 17:53:47",
+      "text": "[USER=14]Виктория Салло[/USER] , вот калькуляция на хачапури по-мегрельски 200г в Ярче. Заведите пожалуйста, и далее согласуем с производством.",
+      "attachments": [
+        {
+          "fileId": 13371,
+          "physicalFileId": 19181,
+          "referenceType": "DISK_OBJECT",
+          "name": "Калькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx",
+          "storedName": "rzefzp7vn4y9ywes8ukipdtmycs3i195.xlsx",
+          "subdir": "disk/19d",
+          "path": "files/attachments/disk/19d/rzefzp7vn4y9ywes8ukipdtmycs3i195.xlsx",
+          "size": 10228,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 38723,
+          "name": "FILE_ID",
+          "value": "13371",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Виктория, вот калькуляция на хачапури по-мегрельски 200г в Ярче. Заведите пожалуйста, и далее согласуем с производством.\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx (9.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13371&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 48842,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-06 18:09:54",
+      "text": "Правильный (без сух молока)",
+      "attachments": [
+        {
+          "fileId": 13383,
+          "physicalFileId": 19199,
+          "referenceType": "DISK_OBJECT",
+          "name": "Калькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026.xlsx",
+          "storedName": "0vdz64lr7fyzydxsnwbmyxh7roajeeds.xlsx",
+          "subdir": "disk/633",
+          "path": "files/attachments/disk/633/0vdz64lr7fyzydxsnwbmyxh7roajeeds.xlsx",
+          "size": 10172,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 38741,
+          "name": "FILE_ID",
+          "value": "13383",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Правильный (без сух молока)\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026 (1).xlsx (9.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13383&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026%20%281%29.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026 (1).xlsx (9.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13383&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026%20%281%29.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026 (1).xlsx (9.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13383&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026%20%281%29.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026 (1).xlsx (9.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13383&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026%20%281%29.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026 (1).xlsx (9.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13383&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026%20%281%29.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026 (1).xlsx (9.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13383&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026%20%281%29.xlsx\nКалькуляция_Хачапури_по-мегрельски_200г_ЗАМ_06.11.2026 (1).xlsx (9.93 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13383&exact=N&fileName=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_200%D0%B3_%D0%97%D0%90%D0%9C_06.11.2026%20%281%29.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50136,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 19:20:05",
+      "text": "Можете пожалуйста подсказать НДС на карт хлопья 10% или 22%? В 1с стоит 22% - это точно?\nИ на картофельное пюре готовое нужно посмотреть нДС?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50164,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-10 19:58:44",
+      "text": "Картофельные хлопья ндс 22 %, все верно в 1С\n\nКартофельное пюре готовое ндс 22%\n\n[USER=12]Александр Цаголов[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39747,
+          "name": "REPLY_ID",
+          "value": "50136",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50173,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 20:43:41",
+      "text": "[USER=18]Елена Брослав[/USER]  цену ВВ вендинги на осетинский пирог с картофелем и сыром 250г и 500г предлагаем 165р и 272р (с НДС)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50175,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 20:49:48",
+      "text": "20% разницы",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50178,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 20:53:36",
+      "text": "Да, так получается, наша прибыль при этм всего 10%, плюс даёт:\nкарт пюре вместо хлопьев\nзакладываем рост цены на сыр с 431р до 500р с НДС на 2027 как просит Оля,\nисходим из текущей экономике по постоянным затратам\nзакладываем чистую прибыль компании 10%\n[USER=14]Виктория Салло[/USER] , сделайте калькуляцию  - сырьевую себестоимость по этим 2м пирогам из расчета карт пюре вместо хлопья, сверимся.",
+      "attachments": [
+        {
+          "fileId": 13755,
+          "physicalFileId": 19778,
+          "referenceType": "DISK_OBJECT",
+          "name": "Расчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx",
+          "storedName": "ywbowlyiuj3ej119lz6uusd7o2uz96yz.xlsx",
+          "subdir": "disk/7c5",
+          "path": "files/attachments/disk/7c5/ywbowlyiuj3ej119lz6uusd7o2uz96yz.xlsx",
+          "size": 33779,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 39764,
+          "name": "FILE_ID",
+          "value": "13755",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Да, так получается, наша прибыль при этм всего 10%, плюс даёт:\nкарт пюре вместо хлопьев\nзакладываем рост цены на сыр с 431р до 500р с НДС на 2027 как просит Оля,\nисходим из текущей экономике по постоянным затратам\nзакладываем чистую прибыль компании 10%\nВиктория, сделайте калькуляцию  - сырьевую себестоимость по этим 2м пирогам из расчета карт пюре вместо хлопья, сверимся.\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx\nРасчёт_цены_ВкусВилл_вендинг_Пирог_картофель-сыр_250_500_v6_11.11.2026.xlsx (32.99 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13755&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%92%D0%BA%D1%83%D1%81%D0%92%D0%B8%D0%BB%D0%BB_%D0%B2%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3_%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C-%D1%81%D1%8B%D1%80_250_500_v6_11.11.2026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50180,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 20:57:25",
+      "text": "[USER=15]Инна Касьянчук[/USER] [USER=14]Виктория Салло[/USER]  пожалуйста пишите в программе и документах везде без ошибок \"по-мегрельски\", \"Е\", а не \"И\" после \"М\", это наш основной продукт, нехорошо когда от нас ошибка проскакивает.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50182,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-10 21:02:06",
+      "text": "я проверила в 1С везде стоит \"Е\".. где ошибка? подскажите, чтоб исправить)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39767,
+          "name": "REPLY_ID",
+          "value": "50180",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50183,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 21:04:30",
+      "text": "НАЧИНКА НА ХАЧАПУРИ ПО-МИГРЕЛЬСКИ С СЫРОМ ПФ",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50187,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 21:08:15",
+      "text": "[USER=18]Елена Брослав[/USER]  хачапури 100г предлагай 60р без НДС, 66р с НДС\n[USER=14]Виктория Салло[/USER] проверьте пожалуйста калькуляцию  - фудкост",
+      "attachments": [
+        {
+          "fileId": 13756,
+          "physicalFileId": 19779,
+          "referenceType": "DISK_OBJECT",
+          "name": "Расчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx",
+          "storedName": "5y7la4865pz1txtiivat4n5bn8ni03zc.xlsx",
+          "subdir": "disk/4d4",
+          "path": "files/attachments/disk/4d4/5y7la4865pz1txtiivat4n5bn8ni03zc.xlsx",
+          "size": 21419,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 39770,
+          "name": "FILE_ID",
+          "value": "13756",
+          "json": null
+        },
+        {
+          "id": 39771,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Лена хачапури 100г предлагай 60р без НДС, 66р с НДС\nВиктория проверьте пожалуйста калькуляцию  - фудкост\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx (20.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13756&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100%D0%B3_%D1%80%D0%BE%D1%81%D1%81%D1%8B%D0%BF%D1%8C%D1%8E_80%D1%88%D1%82_v5_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx (20.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13756&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100%D0%B3_%D1%80%D0%BE%D1%81%D1%81%D1%8B%D0%BF%D1%8C%D1%8E_80%D1%88%D1%82_v5_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx (20.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13756&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100%D0%B3_%D1%80%D0%BE%D1%81%D1%81%D1%8B%D0%BF%D1%8C%D1%8E_80%D1%88%D1%82_v5_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx (20.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13756&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100%D0%B3_%D1%80%D0%BE%D1%81%D1%81%D1%8B%D0%BF%D1%8C%D1%8E_80%D1%88%D1%82_v5_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx (20.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13756&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100%D0%B3_%D1%80%D0%BE%D1%81%D1%81%D1%8B%D0%BF%D1%8C%D1%8E_80%D1%88%D1%82_v5_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx (20.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13756&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100%D0%B3_%D1%80%D0%BE%D1%81%D1%81%D1%8B%D0%BF%D1%8C%D1%8E_80%D1%88%D1%82_v5_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100г_россыпью_80шт_v5_11.11.2026.xlsx (20.92 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13756&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100%D0%B3_%D1%80%D0%BE%D1%81%D1%81%D1%8B%D0%BF%D1%8C%D1%8E_80%D1%88%D1%82_v5_11.11.2026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50188,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 21:08:45",
+      "text": "",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39772,
+          "name": "STICKER_PARAMS",
+          "value": "",
+          "json": "{\"ID\":7,\"PACK_ID\":8,\"PACK_TYPE\":\"vendor\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50189,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 21:08:47",
+      "text": "А 150, а 200?))",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50190,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 21:10:34",
+      "text": "Насколько корректно пересчитать по пропорции в граммаже? + 10%",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39773,
+          "name": "REPLY_ID",
+          "value": "50187",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50191,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 21:11:15",
+      "text": "не понимаю",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50192,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 21:12:16",
+      "text": "((60/100)*150)*1.1))*1.1",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50193,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 21:13:31",
+      "text": "150 гр = 108.9 с ндс",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50194,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 21:14:28",
+      "text": "Скажи что именно нужно посчитать я посчитаю в Клоде. А так я не понимаю, что ты хочешь) Промт напиши мне ))",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39774,
+          "name": "LIKE",
+          "value": "18",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50195,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 21:16:47",
+      "text": "[USER=12]Александр Цаголов[/USER] нужна цена хачапури по-мегрельски 150гр с ндс(групп короб в расчёт на 60шт), 200гр с ндс, (групп короб в расчёт 40шт). Этикетка 1шт, пакет 1 шт",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50197,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-10 21:21:02",
+      "text": "Забрала",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39776,
+          "name": "REPLY_ID",
+          "value": "50196",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50199,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-10 21:27:17",
+      "text": "Пересчитал с НДС 150г:110,55р\t200г: 138,60р",
+      "attachments": [
+        {
+          "fileId": 13758,
+          "physicalFileId": 19781,
+          "referenceType": "DISK_OBJECT",
+          "name": "Расчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx",
+          "storedName": "j1269cecqpk05oz7own5binr4px7xulo.xlsx",
+          "subdir": "disk/814",
+          "path": "files/attachments/disk/814/j1269cecqpk05oz7own5binr4px7xulo.xlsx",
+          "size": 28647,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 39777,
+          "name": "FILE_ID",
+          "value": "13758",
+          "json": null
+        },
+        {
+          "id": 39778,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Пересчитал с НДС 150г:110,55р\t138,60р\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx\nРасчёт_цены_ХБИ_Хачапури_по-мегрельски_100_150_200г_v7_11.11.2026.xlsx (27.98 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13758&exact=N&fileName=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82_%D1%86%D0%B5%D0%BD%D1%8B_%D0%A5%D0%91%D0%98_%D0%A5%D0%B0%D1%87%D0%B0%D0%BF%D1%83%D1%80%D0%B8_%D0%BF%D0%BE-%D0%BC%D0%B5%D0%B3%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8_100_150_200%D0%B3_v7_11.11.2026.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50221,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-10 22:19:12",
+      "text": "Исправлю.. начинка в накладных ни где не видна.. :f09fa4a6:‍♀️",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39795,
+          "name": "REPLY_ID",
+          "value": "50183",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50354,
+      "authorId": 14,
+      "author": "Виктория Салло",
+      "date": "2026-11-11 10:20:45",
+      "text": "СС сырьевая по пирогам с готовым картофелем. [USER=12]Александр Цаголов[/USER]",
+      "attachments": [
+        {
+          "fileId": 13813,
+          "physicalFileId": 19867,
+          "referenceType": "DISK_OBJECT",
+          "name": "Пирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls",
+          "storedName": "bibdl9z8w9am5mpitkn5aecalawh7il4.xls",
+          "subdir": "disk/2d8",
+          "path": "files/attachments/disk/2d8/bibdl9z8w9am5mpitkn5aecalawh7il4.xls",
+          "size": 9216,
+          "contentType": "application/vnd.ms-excel"
+        },
+        {
+          "fileId": 13814,
+          "physicalFileId": 19868,
+          "referenceType": "DISK_OBJECT",
+          "name": "Пирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls",
+          "storedName": "o0zzkhtjkegizrm9bneesuszhbsq1wpt.xls",
+          "subdir": "disk/4d7",
+          "path": "files/attachments/disk/4d7/o0zzkhtjkegizrm9bneesuszhbsq1wpt.xls",
+          "size": 9216,
+          "contentType": "application/vnd.ms-excel"
+        }
+      ],
+      "params": [
+        {
+          "id": 39888,
+          "name": "FILE_ID",
+          "value": "13813",
+          "json": null
+        },
+        {
+          "id": 39889,
+          "name": "FILE_ID",
+          "value": "13814",
+          "json": null
+        },
+        {
+          "id": 39890,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "СС сырьевая по пирогам с готовым картофелем.\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\nПирог осетинский с картофелем и сыром, 500 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13813&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20500%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls\n\nПирог осетинский с картофелем и сыром, 250 г (Гот. отварной картофель).xls (9 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=13814&exact=N&fileName=%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%20%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%B8%20%D1%81%D1%8B%D1%80%D0%BE%D0%BC%2C%20250%20%D0%B3%20%28%D0%93%D0%BE%D1%82.%20%D0%BE%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C%29.xls",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50363,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-11 10:26:17",
+      "text": "[USER=16]Ольга Панина[/USER]  готовое пюре цена 200р с НДС?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50366,
+      "authorId": 16,
+      "author": "Ольга Панина",
+      "date": "2026-11-11 10:29:38",
+      "text": "Да",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39897,
+          "name": "REPLY_ID",
+          "value": "50363",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50373,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-11 10:38:37",
+      "text": "[USER=18]Елена Брослав[/USER]  тогда корректируем:\n250г 141 без НДС, 155,1 с НДС\n500г 229 без НДС 251,9 с НДС",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39898,
+          "name": "REPLY_ID",
+          "value": "50173",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50374,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-11 10:39:26",
+      "text": "И коробку возьмем на 10 шт",
+      "attachments": [],
+      "params": [
+        {
+          "id": 39899,
+          "name": "REPLY_ID",
+          "value": "50373",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50376,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-11 10:39:57",
+      "text": "Не надо пересчитывать",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 50377,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-11 10:40:33",
+      "text": "В ял ввожу грицко, себе оставляем пироги/хачапури/бао",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 51265,
+      "authorId": 18,
+      "author": "Елена Брослав",
+      "date": "2026-11-12 17:09:40",
+      "text": "Коллеги [USER=12]Александр Цаголов[/USER] [USER=11]Сергей Максимов[/USER]  Согласована встреча 13.11.2026 в 12:00\n\nПо адресу г. Москва ул. Кировоградская д.23А ООО Фреш Маркет.\nБц , с собой паспорт\n\n ",
+      "attachments": [],
+      "params": [
+        {
+          "id": 40527,
+          "name": "DATE_TEXT",
+          "value": "13.11.2026 в 12:00",
+          "json": null
+        },
+        {
+          "id": 40528,
+          "name": "DATE_TS",
+          "value": "1794560400",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52843,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-17 10:52:52",
+      "text": "[USER=16]Ольга Панина[/USER] \nЗдесь инструкция как получить нужные отчеты по поставщикам. Посмотри, если нужны другие отчеты - напиши",
+      "attachments": [
+        {
+          "fileId": 14605,
+          "physicalFileId": 21012,
+          "referenceType": "DISK_OBJECT",
+          "name": "Инструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx",
+          "storedName": "dq0qutvimpjvx34go487i88hztbxwjbh.docx",
+          "subdir": "disk/711",
+          "path": "files/attachments/disk/711/dq0qutvimpjvx34go487i88hztbxwjbh.docx",
+          "size": 13974,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 41610,
+          "name": "FILE_ID",
+          "value": "14605",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=16]Ольга Панина[/USER] \nЗдесь инструкция как получить нужные отчеты по поставщикам. Посмотри, если нужны другие отчеты - напиши\nИнструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx (13.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14605&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B5_%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D1%8B_%D0%B8_%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8B_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC_17.11.2026.docx\nИнструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx (13.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14605&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B5_%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D1%8B_%D0%B8_%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8B_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC_17.11.2026.docx\nИнструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx (13.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14605&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B5_%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D1%8B_%D0%B8_%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8B_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC_17.11.2026.docx\nИнструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx (13.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14605&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B5_%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D1%8B_%D0%B8_%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8B_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC_17.11.2026.docx\nИнструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx (13.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14605&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B5_%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D1%8B_%D0%B8_%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8B_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC_17.11.2026.docx\nИнструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx (13.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14605&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B5_%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D1%8B_%D0%B8_%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8B_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC_17.11.2026.docx\nИнструкция_Ольге_Оплаты_и_авансы_поставщикам_17.11.2026.docx (13.65 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14605&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B5_%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D1%8B_%D0%B8_%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8B_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC_17.11.2026.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52848,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-17 10:55:42",
+      "text": "[USER=15]Инна Касьянчук[/USER] [USER=13]Вера Батиева[/USER]  обратите внимание:\n•\tЧасто оплата зачитывается не на ту поставку и висит авансом (пример ИП Авагян). Чтобы статус по каждой поставке был точным, бухгалтеру нужно регулярно делать зачёт авансов.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52853,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-17 11:10:33",
+      "text": "[USER=15]Инна Касьянчук[/USER]  паллетный паспорт Ярче готов по этой ссылке, проверь пожалуйста:\nhttps://docs.google.com/spreadsheets/d/1OMpQ4hPb-AELtHyZeO_N4eEStJOqCnFJ_klrkVxk7TA/edit?usp=sharing",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52859,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-11-17 11:15:43",
+      "text": "Зачитывается туда, куда надо - по ааагяну два разных договора и зачет идет строго в разрезе договоров. Помпокупаелям на факторинге зачет идет вообще точно по накладной - регулярность тут не причем",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41621,
+          "name": "REPLY_ID",
+          "value": "52848",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52868,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-17 11:42:55",
+      "text": "СПАСИБО ОГРОМНОЕ!",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41623,
+          "name": "REPLY_ID",
+          "value": "52853",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56338,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-25 10:17:18",
+      "text": "[USER=15]Инна Касьянчук[/USER] [USER=11]Сергей Максимов[/USER] \nНапоминаю,\nзвонили из Перекрестка и сказали, что за ИП Глобенко числиться штраф 140 тыс \nПросьба написать в сервисный центр, прояснить этот вопрос.",
+      "attachments": [
+        {
+          "fileId": 15599,
+          "physicalFileId": 22530,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "stflo4usdb60sqmr7l6ijfyrzpax2t62.png",
+          "subdir": "disk/73c",
+          "path": "files/attachments/disk/73c/stflo4usdb60sqmr7l6ijfyrzpax2t62.png",
+          "size": 66144,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 44194,
+          "name": "FILE_ID",
+          "value": "15599",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=15]Инна Касьянчук[/USER] [USER=11]Сергей Максимов[/USER] \nНапоминаю,\nзвонили из Перекрестка и сказали, что за ИП Глобенко числиться штраф 140 тыс \nПросьба написать в сервисный центр, прояснить этот вопрос.\nimage (6).png (64.59 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15599&exact=N&fileName=image%20%286%29.png\nimage (6).png (64.59 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15599&exact=N&fileName=image%20%286%29.png\nimage (6).png (64.59 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15599&exact=N&fileName=image%20%286%29.png\nimage (6).png (64.59 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15599&exact=N&fileName=image%20%286%29.png\nimage (6).png (64.59 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15599&exact=N&fileName=image%20%286%29.png\nimage (6).png (64.59 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15599&exact=N&fileName=image%20%286%29.png\nimage (6).png (64.59 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15599&exact=N&fileName=image%20%286%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 56340,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-25 10:18:22",
+      "text": "------------------------------------------------------\nАлександр Цаголов [сегодня в 10:17] #chat444/56338\n[USER=15]Инна Касьянчук[/USER] [USER=11]Сергей Максимов[/USER] \nНапоминаю,\nзвонили из Перекрестка и сказали, что за ИП Глобенко числиться штраф 140 тыс \nПросьба написать в сервисный центр, прояснить этот вопрос. [image (6).png] \n------------------------------------------------------\n[USER=12][/USER] создал [URL=https://crm.bonumfood.ru/company/personal/user/0/tasks/task/view/465/]задачу[/URL] на основании [CONTEXT=chat444/56338]сообщения[/CONTEXT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 44196,
+          "name": "CLASS",
+          "value": "bx-messenger-content-item-system",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

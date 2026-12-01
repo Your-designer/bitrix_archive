@@ -1,0 +1,575 @@
+{
+  "messages": [
+    {
+      "id": 10172,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-05 15:58:21",
+      "text": "[USER=10]Анастасия Ананьина[/USER] создала [URL=/company/personal/user/10/tasks/task/view/145/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 7336,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 10178,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-05 15:59:05",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] , прошу согласовать СЗ от руководителя ОКК Завьялова И. о премировании сотрудника цеха пиццы",
+      "attachments": [
+        {
+          "fileId": 2251,
+          "physicalFileId": 3049,
+          "referenceType": "DISK_OBJECT",
+          "name": "Служебная_Записка 14.docx",
+          "storedName": "439f5ce56b5a2e66a7f2d55b20f2ea8e",
+          "subdir": "mail/message_attachment/2026-08-05/b24/ximirj3sc5u1wwwichzygrdq3rit4s4k",
+          "path": "files/attachments/mail/message_attachment/2026-08-05/b24/ximirj3sc5u1wwwichzygrdq3rit4s4k/439f5ce56b5a2e66a7f2d55b20f2ea8e",
+          "size": 33328,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "params": [
+        {
+          "id": 7345,
+          "name": "FILE_ID",
+          "value": "2251",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "[USER=20]Дмитрий Глобенко[/USER] , прошу согласовать СЗ от руководителя ОКК Завьялова И. о премировании сотрудника цеха пиццы\nСлужебная_Записка 14.docx (32.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2251&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F_%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%2014.docx\nСлужебная_Записка 14.docx (32.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2251&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F_%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%2014.docx\nСлужебная_Записка 14.docx (32.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2251&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F_%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%2014.docx\nСлужебная_Записка 14.docx (32.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2251&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F_%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%2014.docx\nСлужебная_Записка 14.docx (32.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2251&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F_%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%2014.docx\nСлужебная_Записка 14.docx (32.55 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=2251&exact=N&fileName=%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F_%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%2014.docx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 10179,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-05 15:59:07",
+      "text": "[USER=10]Анастасия Ананьина[/USER] начала выполнять задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 7346,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 12986,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-11 19:00:00",
+      "text": "[USER=10]Анастасия Ананьина[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1786550400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786550400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 9781,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13450,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-12 19:00:48",
+      "text": "[USER=10]Анастасия Ананьина[/USER], задача просрочена [TIMESTAMP=1786550400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786550400 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10188,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13466,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 01:07:28",
+      "text": "[USER=10]Анастасия Ананьина[/USER] изменила крайний срок задачи на [TIMESTAMP=1786982400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786982400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10199,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13966,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-13 16:19:10",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] прошу согласовать СЗ о премировании сотрудника цеха пиццы",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10691,
+          "name": "REPLY_ID",
+          "value": "10178",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13967,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:20:14",
+      "text": "[USER=10]Анастасия Ананьина[/USER] изменила исполнителя с [USER=10]Анастасия Ананьина[/USER] на [USER=20]Дмитрий Глобенко[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10692,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13968,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:20:14",
+      "text": "[USER=10]Анастасия Ананьина[/USER] приостановила выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10693,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 13969,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-13 16:20:18",
+      "text": "[USER=10]Анастасия Ананьина[/USER] продолжила выполнение задачи",
+      "attachments": [],
+      "params": [
+        {
+          "id": 10694,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 14829,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-16 19:04:04",
+      "text": "[USER=20]Дмитрий Глобенко[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1786982400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786982400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 11526,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 15568,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-17 19:00:01",
+      "text": "[USER=20]Дмитрий Глобенко[/USER], задача просрочена [TIMESTAMP=1786982400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1786982400 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 12301,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20919,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-27 13:27:50",
+      "text": "[USER=10]Анастасия Ананьина[/USER] изменила крайний срок задачи на [TIMESTAMP=1788192000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788192000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 16732,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 20922,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-08-27 13:28:17",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] прошу согласовать доплату сотруднику.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 21958,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-30 19:03:26",
+      "text": "[USER=20]Дмитрий Глобенко[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1788192000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788192000 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 17579,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22311,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-08-31 19:00:00",
+      "text": "[USER=20]Дмитрий Глобенко[/USER], задача просрочена [TIMESTAMP=1788192000 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1788192000 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18039,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22810,
+      "authorId": 20,
+      "author": "Дмитрий Глобенко",
+      "date": "2026-09-02 05:55:20",
+      "text": "Согласовано!",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22811,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-02 05:55:42",
+      "text": "[USER=20]Дмитрий Глобенко[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18525,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22829,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-02 06:54:03",
+      "text": "[USER=10]Анастасия Ананьина[/USER] добавила наблюдателя(ей) [USER=27]Лариса Денисова[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 18542,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 22831,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-02 06:54:21",
+      "text": "[USER=27]Лариса Денисова[/USER] прошу учесть при начислении зп августа",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

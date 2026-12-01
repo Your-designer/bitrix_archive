@@ -1,0 +1,213 @@
+{
+  "messages": [
+    {
+      "id": 23341,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-02 16:55:30",
+      "text": "[USER=10][/USER] создала видеоконференцию",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19016,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23342,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-02 16:55:30",
+      "text": "[USER=10][/USER] пригласила в чат [USER=12][/USER], [USER=20][/USER], [USER=13][/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19017,
+          "name": "CODE",
+          "value": "CHAT_JOIN",
+          "json": null
+        },
+        {
+          "id": 19018,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23343,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-02 16:55:30",
+      "text": "[b]Видеоконференция[/b]\nОтправьте ссылку на конференцию внешним участникам или сразу начинайте звонок.",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19019,
+          "name": "COMPONENT_ID",
+          "value": "ConferenceCreationMessage",
+          "json": null
+        },
+        {
+          "id": 19020,
+          "name": "ATTACH",
+          "value": "FIRST_MESSAGE",
+          "json": "{\"ID\":1788357330,\"BLOCKS\":[{\"MESSAGE\":\"Публичная ссылка: [URL]https:\\/\\/crm.bonumfood.ru\\/video\\/3Vbk5VOK[\\/URL][BR]\"}],\"DESCRIPTION\":\"FIRST_MESSAGE\",\"COLOR\":\"#64a513\"}"
+        },
+        {
+          "id": 19021,
+          "name": "KEYBOARD",
+          "value": "",
+          "json": "[{\"BOT_ID\":0,\"TYPE\":\"BUTTON\",\"ACTION\":\"COPY\",\"ACTION_VALUE\":\"https:\\/\\/crm.bonumfood.ru\\/video\\/3Vbk5VOK\",\"TEXT\":\"Скопировать ссылку\",\"VOTE\":\"N\",\"BLOCK\":\"N\",\"WAIT\":\"N\",\"CONTEXT\":\"ALL\",\"DISABLED\":\"N\",\"DISPLAY\":\"LINE\",\"BG_COLOR\":\"#A4C31E\",\"BG_COLOR_TOKEN\":\"base\",\"TEXT_COLOR\":\"#FFF\"}]"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23344,
+      "authorId": 10,
+      "author": "Анастасия Ананьина",
+      "date": "2026-09-02 16:56:07",
+      "text": "Начат звонок №173",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19022,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 19023,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 19024,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"START\",\"CALL_ID\":173,\"MESSAGE_TEXT\":\"Начат звонок №173\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23347,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-09-02 17:03:10",
+      "text": "Также прикладываем список задач, которые были выполнены в рамках технической поддержки, с указанием автора обращения.  Обращаем внимание, работаем с Вами очень активно, рады что сотрудники так усердно пользуются инструментом.\n\n\nСписок: \n1.\tВ большинстве случаев не удаётся запустить видеозвонок на десктопном приложении — Александр Цаголов (26.08)\n2.\tПосле создания видеоконференции создаётся чат с участниками, но встреча в календаре не отображается — Анастасия Ананьина (26.08)\n3.\tВопросы по работе с Битриксом — Ирина Завьялова (24.08)\n4.\tКак пригласить гостя в коллабу? — Александр Цаголов (24.08)\n5.\tС десктопного приложения не получается участвовать в конференциях (видео-аудио) — Александр Цаголов (19.08)\n6.\tНе получается найти Диск в мобильном приложении — Александр Цаголов (17.08)\n7.\tКак пригласить контрагента в коллабу — не указано (11.08)\n8.\tБаза знаний — как начать её собирать, какой первый шаг? — Александр Цаголов (11.08)\n9.\tПредоставление прав — не указано (07.08)\n10.\tКак отредактировать название коллабы? — Александр Цаголов (07.08)\n11.\tКонсультация по функционалу задач — не указано (06.08)\n12.\tКонсультация по Битрикс Документы — Ирина Завьялова (06.08)\n13.\tКонсультация по видеозвонку и постановке встречи в календаре — Анастасия Ананьина (05.08)\n14.\tЗапись совещания — не получилось сформировать саммари — Дмитрий Глобенко (05.08)\n15.\tНастройка автоматизации: новому сотруднику на портале создаётся задача со ссылками на инструкции — Анастасия Ананьина (31.07)\n16.\tПредоставление прав доступа к каналу «Новости компании» (31.07)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 23362,
+      "authorId": 13,
+      "author": "Вера Батиева",
+      "date": "2026-09-02 17:28:37",
+      "text": "Звонок завершён (32 мин 30 сек)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 19044,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        },
+        {
+          "id": 19045,
+          "name": "COMPONENT_ID",
+          "value": "CallMessage",
+          "json": null
+        },
+        {
+          "id": 19046,
+          "name": "COMPONENT_PARAMS",
+          "value": "",
+          "json": "{\"MESSAGE_TYPE\":\"FINISH\",\"CALL_ID\":173,\"INITIATOR_ID\":13,\"MESSAGE_TEXT\":\"Звонок завершён (32 мин 30 сек)\"}"
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

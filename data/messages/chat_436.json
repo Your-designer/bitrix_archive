@@ -1,0 +1,265 @@
+{
+  "messages": [
+    {
+      "id": 910,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-21 06:16:01",
+      "text": "[USER=25]Екатерина Яковлева[/USER] создал [URL=/company/personal/user/25/tasks/task/view/9/]задачу[/URL]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 795,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 911,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-21 06:20:47",
+      "text": "[USER=25]Екатерина Яковлева[/USER] добавил наблюдателя(ей) [USER=13]Вера Батиева[/USER], [USER=15]Инна Касьянчук[/USER]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 796,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 914,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-21 06:22:27",
+      "text": "[USER=25]Екатерина Яковлева[/USER] изменил крайний срок задачи на [TIMESTAMP=1784732400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1784732400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 801,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1193,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-21 18:00:09",
+      "text": "[USER=25]Екатерина Яковлева[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1784732400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1784732400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1005,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 1511,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-22 18:00:00",
+      "text": "[USER=25]Екатерина Яковлева[/USER], задача просрочена [TIMESTAMP=1784732400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1784732400 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 1186,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 3067,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-24 15:16:19",
+      "text": "[USER=25]Екатерина Яковлева[/USER] изменил крайний срок задачи на [TIMESTAMP=1785164400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1785164400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 2458,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 3862,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-26 18:00:46",
+      "text": "[USER=25]Екатерина Яковлева[/USER], задача почти просрочена. Крайний срок задачи [TIMESTAMP=1785164400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1785164400 FORMAT=SHORT_TIME_FORMAT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3063,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 4594,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-27 18:00:01",
+      "text": "[USER=25]Екатерина Яковлева[/USER], задача просрочена [TIMESTAMP=1785164400 FORMAT=LONG_DATE_FORMAT], [TIMESTAMP=1785164400 FORMAT=SHORT_TIME_FORMAT]\nЗавершите её как можно скорее или измените крайний срок",
+      "attachments": [],
+      "params": [
+        {
+          "id": 3446,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 5508,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-07-29 11:25:11",
+      "text": "[USER=25]Екатерина Яковлева[/USER] завершил задачу",
+      "attachments": [],
+      "params": [
+        {
+          "id": 4038,
+          "name": "NOTIFY",
+          "value": "N",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "N",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}

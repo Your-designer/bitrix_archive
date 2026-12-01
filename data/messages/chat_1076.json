@@ -1,0 +1,854 @@
+{
+  "messages": [
+    {
+      "id": 34446,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-30 13:58:37",
+      "text": "Валентин Нечаев вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 34448,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-09-30 13:59:28",
+      "text": "Александр Цаголов добавил [URL=/company/personal/user/12/blog/21/]сообщение[/URL] в ленту",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 35310,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-10-02 12:24:35",
+      "text": "Ирина Завьялова вступила в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52565,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-16 14:46:26",
+      "text": "Инна Касьянчук вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52573,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-16 14:48:31",
+      "text": "Виктория Салло вступил(а) в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52852,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-17 11:06:25",
+      "text": "Коллеги, давайте посмотрим эти материалы которые клод подготовил по итогам нашей встречи вчера. \nВОт основной файл Планирование и Учёт: https://docs.google.com/spreadsheets/d/1SlJCdGJe4s57kZ_K3QbRQjSTwlbIPKz6dNdKFggfLcU/edit?usp=sharing\nа в приложенных файлах - регламент и инструкции.\n[USER=15]Инна Касьянчук[/USER] пожалуйста попробуй завести заказы. Насколько удобно/неудобно (или непривычно). Напиши что поменять.",
+      "attachments": [
+        {
+          "fileId": 14607,
+          "physicalFileId": 21013,
+          "referenceType": "DISK_OBJECT",
+          "name": "РГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx",
+          "storedName": "a8c7fnxc3zrqgt9nemlhl4jx39mnwqke.docx",
+          "subdir": "disk/c96",
+          "path": "files/attachments/disk/c96/a8c7fnxc3zrqgt9nemlhl4jx39mnwqke.docx",
+          "size": 15690,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "fileId": 14608,
+          "physicalFileId": 21014,
+          "referenceType": "DISK_OBJECT",
+          "name": "Инструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx",
+          "storedName": "h4m42eyi48zqyxhn3170l9ptqhh7ov67.docx",
+          "subdir": "disk/d08",
+          "path": "files/attachments/disk/d08/h4m42eyi48zqyxhn3170l9ptqhh7ov67.docx",
+          "size": 15403,
+          "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "fileId": 14609,
+          "physicalFileId": 21015,
+          "referenceType": "DISK_OBJECT",
+          "name": "Нормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx",
+          "storedName": "lysiyk7wrybz2pmw8k9waqj001ervsth.xlsx",
+          "subdir": "disk/b58",
+          "path": "files/attachments/disk/b58/lysiyk7wrybz2pmw8k9waqj001ervsth.xlsx",
+          "size": 35104,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        }
+      ],
+      "params": [
+        {
+          "id": 41611,
+          "name": "FILE_ID",
+          "value": "14607",
+          "json": null
+        },
+        {
+          "id": 41612,
+          "name": "FILE_ID",
+          "value": "14608",
+          "json": null
+        },
+        {
+          "id": 41613,
+          "name": "FILE_ID",
+          "value": "14609",
+          "json": null
+        },
+        {
+          "id": 41614,
+          "name": "DATE_TEXT",
+          "value": "вчера",
+          "json": null
+        },
+        {
+          "id": 41615,
+          "name": "DATE_TS",
+          "value": "1794844800",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Коллеги, давайте посмотрим эти материалы которые клод подготовил по итогам нашей встречи вчера. \nВОт основной файл Планирование и Учёт: https://docs.google.com/spreadsheets/d/1SlJCdGJe4s57kZ_K3QbRQjSTwlbIPKz6dNdKFggfLcU/edit?usp=sharing\nа в приложенных файлах - регламент и инструкции.\nРГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx (15.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14607&exact=N&fileName=%D0%A0%D0%93-%D0%A2%D0%A3-01_%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%B8_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D1%80%D0%B5%D0%B42_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nИнструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx (15.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14608&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D1%80%D0%BE%D0%BB%D1%8F%D0%BC_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%83%D1%87%D1%91%D1%82_%D1%80%D0%B5%D0%B43_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nНормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx (34.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14609&exact=N&fileName=%D0%9D%D0%BE%D1%80%D0%BC%D1%8B_%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0_SKU_v1_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.xlsx\nРГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx (15.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14607&exact=N&fileName=%D0%A0%D0%93-%D0%A2%D0%A3-01_%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%B8_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D1%80%D0%B5%D0%B42_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nИнструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx (15.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14608&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D1%80%D0%BE%D0%BB%D1%8F%D0%BC_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%83%D1%87%D1%91%D1%82_%D1%80%D0%B5%D0%B43_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nНормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx (34.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14609&exact=N&fileName=%D0%9D%D0%BE%D1%80%D0%BC%D1%8B_%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0_SKU_v1_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.xlsx\nРГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx (15.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14607&exact=N&fileName=%D0%A0%D0%93-%D0%A2%D0%A3-01_%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%B8_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D1%80%D0%B5%D0%B42_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nИнструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx (15.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14608&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D1%80%D0%BE%D0%BB%D1%8F%D0%BC_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%83%D1%87%D1%91%D1%82_%D1%80%D0%B5%D0%B43_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nНормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx (34.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14609&exact=N&fileName=%D0%9D%D0%BE%D1%80%D0%BC%D1%8B_%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0_SKU_v1_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.xlsx\nРГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx (15.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14607&exact=N&fileName=%D0%A0%D0%93-%D0%A2%D0%A3-01_%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%B8_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D1%80%D0%B5%D0%B42_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nИнструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx (15.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14608&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D1%80%D0%BE%D0%BB%D1%8F%D0%BC_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%83%D1%87%D1%91%D1%82_%D1%80%D0%B5%D0%B43_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nНормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx (34.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14609&exact=N&fileName=%D0%9D%D0%BE%D1%80%D0%BC%D1%8B_%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0_SKU_v1_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.xlsx\nРГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx (15.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14607&exact=N&fileName=%D0%A0%D0%93-%D0%A2%D0%A3-01_%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%B8_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D1%80%D0%B5%D0%B42_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nИнструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx (15.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14608&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D1%80%D0%BE%D0%BB%D1%8F%D0%BC_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%83%D1%87%D1%91%D1%82_%D1%80%D0%B5%D0%B43_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nНормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx (34.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14609&exact=N&fileName=%D0%9D%D0%BE%D1%80%D0%BC%D1%8B_%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0_SKU_v1_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.xlsx\nРГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx (15.32 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14607&exact=N&fileName=%D0%A0%D0%93-%D0%A2%D0%A3-01_%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%83%D1%87%D1%91%D1%82%D0%B0_%D0%B8_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D1%80%D0%B5%D0%B42_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nИнструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx (15.04 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14608&exact=N&fileName=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE_%D1%80%D0%BE%D0%BB%D1%8F%D0%BC_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%83%D1%87%D1%91%D1%82_%D1%80%D0%B5%D0%B43_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.docx\n\nНормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx (34.28 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14609&exact=N&fileName=%D0%9D%D0%BE%D1%80%D0%BC%D1%8B_%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0_SKU_v1_16.11.2026%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.xlsx",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52888,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-17 12:02:23",
+      "text": "Это конечно пипец))) все выбирать в ручную.. и дату и покупателя и наименование… :f09fa4a6:‍♀️ занесла заказ ВВ сегодняшний.. он упал на доставку на завтра.. - это не правильно.. он должен быть на 19.11",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41634,
+          "name": "DATE_TEXT",
+          "value": "сегодняшний",
+          "json": null
+        },
+        {
+          "id": 41635,
+          "name": "DATE_TEXT",
+          "value": "завтра",
+          "json": null
+        },
+        {
+          "id": 41636,
+          "name": "DATE_TS",
+          "value": "1794931200",
+          "json": null
+        },
+        {
+          "id": 41637,
+          "name": "DATE_TS",
+          "value": "1795017600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52890,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-17 12:02:57",
+      "text": "А как удобно, можешь сформулировать?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52891,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-17 12:05:09",
+      "text": "Еще не поняла… попробую еще пару заказов внести.. посмотрю что не так.. где я могу ошибиться.. ( скорей всего в выборе наименования продукции)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52893,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-17 12:20:56",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 14647,
+          "physicalFileId": 21057,
+          "referenceType": "DISK_OBJECT",
+          "name": "04ed422aab58c75c34a11ca8af147ac6.jpg",
+          "storedName": "5hry60kocva4eagr4qe154cjkic8znv4.jpg",
+          "subdir": "disk/824",
+          "path": "files/attachments/disk/824/5hry60kocva4eagr4qe154cjkic8znv4.jpg",
+          "size": 235371,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 41639,
+          "name": "FILE_ID",
+          "value": "14647",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "04ed422aab58c75c34a11ca8af147ac6.jpg (229.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14647&exact=N&fileName=04ed422aab58c75c34a11ca8af147ac6.jpg\n04ed422aab58c75c34a11ca8af147ac6.jpg (229.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14647&exact=N&fileName=04ed422aab58c75c34a11ca8af147ac6.jpg\n04ed422aab58c75c34a11ca8af147ac6.jpg (229.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14647&exact=N&fileName=04ed422aab58c75c34a11ca8af147ac6.jpg\n04ed422aab58c75c34a11ca8af147ac6.jpg (229.85 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14647&exact=N&fileName=04ed422aab58c75c34a11ca8af147ac6.jpg",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52988,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-17 14:18:15",
+      "text": "[USER=15]Инна Касьянчук[/USER] , добавил тебе ожидаемые заказы прямо на лист \"заказы\".",
+      "attachments": [
+        {
+          "fileId": 14683,
+          "physicalFileId": 21112,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "kkfsqi05cs2ti3mbhvkwb1l21zxr27pg.png",
+          "subdir": "disk/5b4",
+          "path": "files/attachments/disk/5b4/kkfsqi05cs2ti3mbhvkwb1l21zxr27pg.png",
+          "size": 314704,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 41695,
+          "name": "FILE_ID",
+          "value": "14683",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "Инна, добавил тебе ожидаемые заказы прямо на лист \"заказы\".\nimage.png (307.33 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14683&exact=N&fileName=image.png\nimage.png (307.33 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14683&exact=N&fileName=image.png\nimage.png (307.33 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14683&exact=N&fileName=image.png\nimage.png (307.33 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14683&exact=N&fileName=image.png\nimage.png (307.33 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=14683&exact=N&fileName=image.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 52989,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-17 14:18:45",
+      "text": "------------------------------------------------------\nАлександр Цаголов [сегодня в 11:06] #chat1076/52852\nКоллеги, давайте посмотрим эти материалы которые клод подготовил по итогам нашей встречи вчера. \nВОт основной файл Планирование и Учёт: [URL]https://docs.google.com/spreadsheets/d/1SlJCdGJe4s57kZ_K3QbRQjSTwlbIPKz6dNdKFggfLcU/edit?usp=sharing[/URL]\nа в приложенных файлах - регламент и инструкции.\n[USER=15]Инна Касьянчук[/USER] пожалуйста попробуй завести заказы. Насколько удобно/неудобно (или непривычно). Напиши что поменять. [РГ-ТУ-01_Регламент_товарного_учёта_и_планирования_ред2_16.11.2026 — копия.docx]  [Инструкции_по_ролям_Планирование_и_учёт_ред3_16.11.2026 — копия.docx]  [Нормы_расхода_на_SKU_v1_16.11.2026 — копия.xlsx] \n------------------------------------------------------\n[USER=12][/USER] закрепил [CONTEXT=chat1076/52852]сообщение[/CONTEXT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41697,
+          "name": "CLASS",
+          "value": "bx-messenger-content-item-system",
+          "json": null
+        },
+        {
+          "id": 41698,
+          "name": "BETA",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53040,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-17 15:18:22",
+      "text": "Вот теперь все ссылки по этому проекту:\n1) основной файл Планирование и Учёт https://docs.google.com/spreadsheets/d/1SlJCdGJe4s57kZ_K3QbRQjSTwlbIPKz6dNdKFggfLcU/edit?usp=drive_link\n2) инструкции: https://docs.google.com/document/d/1Ms27rhJr--lrGYV7I99LlHZIaqqIwGq_/edit?usp=drive_link&ouid=107620220072411632711&rtpof=true&sd=true\n3) Регламент товарного учета: https://docs.google.com/document/d/19cQrKITOH-YuLTTXGwRCxyjwTJriW_dZ/edit?usp=drive_link&ouid=107620220072411632711&rtpof=true&sd=true",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41737,
+          "name": "IS_PINNED",
+          "value": "Y",
+          "json": null
+        },
+        {
+          "id": 41740,
+          "name": "IS_EDITED",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 53041,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-17 15:18:29",
+      "text": "------------------------------------------------------\nАлександр Цаголов [сегодня в 15:18] #chat1076/53040\nВот теперь все ссылки по этому проекту:\nосновной файл Планирование и Учёт [URL]https://docs.google.com/spreadsheets/d/1SlJCdGJe4s57kZ_K3QbRQjSTwlbIPKz6dNdKFggfLcU/edit?usp=drive_link[/URL]\nинструкции: [URL]https://docs.google.com/document/d/1Ms27rhJr--lrGYV7I99LlHZIaqqIwGq_/edit?usp=drive_link&ouid=107620220072411632711&rtpof=true&sd=true[/URL]\nРегламент товарного учета: [URL]https://docs.google.com/document/d/19cQrKITOH-YuLTTXGwRCxyjwTJriW_dZ/edit?usp=drive_link&ouid=107620220072411632711&rtpof=true&sd=true[/URL]\n------------------------------------------------------\n[USER=12][/USER] закрепил [CONTEXT=chat1076/53040]сообщение[/CONTEXT]",
+      "attachments": [],
+      "params": [
+        {
+          "id": 41738,
+          "name": "CLASS",
+          "value": "bx-messenger-content-item-system",
+          "json": null
+        },
+        {
+          "id": 41739,
+          "name": "BETA",
+          "value": "Y",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54589,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-20 18:01:24",
+      "text": "Александр! если есть возможность сделайте пожалуйста обновление по дате и по поставщику... у меня нет доступа .. там заказы по Самокату и Пятерочке легли не по дате...",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54632,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-20 18:56:52",
+      "text": "Я сделал - посмотри, но у тебя должны быть права на скрипты (кнопка планирование)",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54634,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-20 18:58:19",
+      "text": "Спасибо.. посмотрю попозже чучуть.. я не дома… а прав у меня правда нет.. сделаю скин и сброшу…",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54681,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-20 20:06:54",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15175,
+          "physicalFileId": 21855,
+          "referenceType": "DISK_OBJECT",
+          "name": "2026-11-20_20-04-27.png",
+          "storedName": "0pazziyvcvit5csre8y8su0215x7iddm.png",
+          "subdir": "disk/e4c",
+          "path": "files/attachments/disk/e4c/0pazziyvcvit5csre8y8su0215x7iddm.png",
+          "size": 207907,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 42960,
+          "name": "FILE_ID",
+          "value": "15175",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "2026-11-20_20-04-27.png (203.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15175&exact=N&fileName=2026-11-20_20-04-27.png\n2026-11-20_20-04-27.png (203.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15175&exact=N&fileName=2026-11-20_20-04-27.png\n2026-11-20_20-04-27.png (203.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15175&exact=N&fileName=2026-11-20_20-04-27.png\n2026-11-20_20-04-27.png (203.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15175&exact=N&fileName=2026-11-20_20-04-27.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54682,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-20 20:07:00",
+      "text": "",
+      "attachments": [
+        {
+          "fileId": 15176,
+          "physicalFileId": 21856,
+          "referenceType": "DISK_OBJECT",
+          "name": "2026-11-20_20-04-39.png",
+          "storedName": "bwf97h5o5g44lb893pcnrbbuilycj73t.png",
+          "subdir": "disk/7bd",
+          "path": "files/attachments/disk/7bd/bwf97h5o5g44lb893pcnrbbuilycj73t.png",
+          "size": 180252,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 42961,
+          "name": "FILE_ID",
+          "value": "15176",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "2026-11-20_20-04-39.png (176.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15176&exact=N&fileName=2026-11-20_20-04-39.png\n2026-11-20_20-04-39.png (176.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15176&exact=N&fileName=2026-11-20_20-04-39.png\n2026-11-20_20-04-39.png (176.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15176&exact=N&fileName=2026-11-20_20-04-39.png\n2026-11-20_20-04-39.png (176.03 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15176&exact=N&fileName=2026-11-20_20-04-39.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54804,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-21 12:44:49",
+      "text": "нажми доп настройки и там разреши",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54806,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-21 13:04:21",
+      "text": "а ггде найти Доп настройки?",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54807,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-21 13:07:39",
+      "text": "ну вот же",
+      "attachments": [
+        {
+          "fileId": 15264,
+          "physicalFileId": 21993,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "8pvu4myxj1mf751cei692ygv20yffmab.png",
+          "subdir": "disk/87e",
+          "path": "files/attachments/disk/87e/8pvu4myxj1mf751cei692ygv20yffmab.png",
+          "size": 125894,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 43075,
+          "name": "FILE_ID",
+          "value": "15264",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "ну вот же\nimage (1).png (122.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15264&exact=N&fileName=image%20%281%29.png\nimage (1).png (122.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15264&exact=N&fileName=image%20%281%29.png\nimage (1).png (122.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15264&exact=N&fileName=image%20%281%29.png\nimage (1).png (122.94 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15264&exact=N&fileName=image%20%281%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54809,
+      "authorId": 15,
+      "author": "Инна Касьянчук",
+      "date": "2026-11-21 13:08:25",
+      "text": "я боюсь что-то лишнее нажать.. я в понедельник буду в офисе, вместе с Вами сделаем)",
+      "attachments": [],
+      "params": [
+        {
+          "id": 43076,
+          "name": "DATE_TEXT",
+          "value": "понедельник",
+          "json": null
+        },
+        {
+          "id": 43077,
+          "name": "DATE_TS",
+          "value": "1795449600",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 54884,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-21 17:27:59",
+      "text": "хорошо",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55076,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-22 18:32:21",
+      "text": "[USER=15]Инна Касьянчук[/USER] \nдобавили переключатель с НДС",
+      "attachments": [
+        {
+          "fileId": 15314,
+          "physicalFileId": 22084,
+          "referenceType": "DISK_OBJECT",
+          "name": "image.png",
+          "storedName": "vcbq0j8fkeofy1nl5uxq3g05ga3td0iq.png",
+          "subdir": "disk/e3f",
+          "path": "files/attachments/disk/e3f/vcbq0j8fkeofy1nl5uxq3g05ga3td0iq.png",
+          "size": 87510,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "params": [
+        {
+          "id": 43265,
+          "name": "FILE_ID",
+          "value": "15314",
+          "json": null
+        }
+      ],
+      "bitrix": {
+        "MESSAGE_OUT": "добавили переключатель с НДС\nimage (2).png (85.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15314&exact=N&fileName=image%20%282%29.png\nimage (2).png (85.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15314&exact=N&fileName=image%20%282%29.png\nimage (2).png (85.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15314&exact=N&fileName=image%20%282%29.png\nimage (2).png (85.46 КБ)\nСкачать файл: https://crm.bonumfood.ru/bitrix/services/main/ajax.php?action=disk.api.file.download&SITE_ID=s1&humanRE=1&fileId=15314&exact=N&fileName=image%20%282%29.png",
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55090,
+      "authorId": 12,
+      "author": "Александр Цаголов",
+      "date": "2026-11-22 19:58:52",
+      "text": "[USER=15]Инна Касьянчук[/USER] \nПодсказка от Клода по дате УПД\nЕсли для Перекрёстка СПб, Воронежа и Краснодара УПД всегда идёт на дату доставки, впишите «доставка» в колонку R этих строк на листе «График». Тогда дата будет ставиться сама, и Инне не придётся менять её вручную.",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    },
+    {
+      "id": 55484,
+      "authorId": 0,
+      "author": "Система",
+      "date": "2026-11-23 16:18:48",
+      "text": "Вера Батиева вступила в проект",
+      "attachments": [],
+      "params": [],
+      "bitrix": {
+        "MESSAGE_OUT": null,
+        "EMAIL_TEMPLATE": null,
+        "NOTIFY_TYPE": 0,
+        "NOTIFY_MODULE": "im",
+        "NOTIFY_EVENT": "group",
+        "NOTIFY_TAG": null,
+        "NOTIFY_SUB_TAG": null,
+        "NOTIFY_TITLE": null,
+        "NOTIFY_BUTTONS": null,
+        "NOTIFY_READ": "Y",
+        "IMPORT_ID": null
+      }
+    }
+  ]
+}
