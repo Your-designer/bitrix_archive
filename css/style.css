@@ -1868,3 +1868,10 @@ a.attachment:hover {
         transition: none;
     }
 }
+
+
+
+#password,
+input[type="password"] {
+    font-size: 16px;
+}
