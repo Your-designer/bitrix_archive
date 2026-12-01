@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+body.auth-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #080b0e;
+    color: #e8edf2;
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#archiveAuth {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+    background:
+        radial-gradient(ellipse at 50% 35%, rgba(52, 75, 91, 0.18), transparent 55%),
+        #080b0e;
+}
+
+#archiveAuth .auth-card {
+    width: 100%;
+    max-width: 390px;
+    padding: 42px 36px 34px;
+    box-sizing: border-box;
+    text-align: center;
+    background: #11171d;
+    border: 1px solid #26323c;
+    border-radius: 12px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+#archiveAuth .auth-icon {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a7bac8;
+    background: #1b2832;
+    border: 1px solid #30414e;
+    border-radius: 14px;
+}
+
+#archiveAuth .auth-brand {
+    margin-bottom: 10px;
+    color: #8295a3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+#archiveAuth h1 {
+    margin: 0 0 10px;
+    color: #edf2f5;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+#archiveAuth .auth-description {
+    margin: 0 0 28px;
+    color: #84919b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#archiveAuth .auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#archiveAuth .auth-input {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    color: #edf2f5;
+    background: #0b1014;
+    border: 1px solid #303d47;
+    border-radius: 6px;
+    outline: none;
+    font: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+#archiveAuth .auth-input::placeholder {
+    color: #64727d;
+}
+
+#archiveAuth .auth-input:focus {
+    border-color: #718b9d;
+}
+
+#archiveAuth .auth-button {
+    height: 48px;
+    color: #f4f7f9;
+    background: #344957;
+    border: 1px solid #405968;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#archiveAuth .auth-button:hover {
+    background: #405968;
+}
+
+#archiveAuth .auth-error {
+    min-height: 18px;
+    margin: 0;
+    color: #e28d8d;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+#archiveAuth .auth-footer {
+    margin-top: 30px;
+    color: #53616b;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.app.auth-locked {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+    #archiveAuth .auth-card {
+        padding: 36px 24px 28px;
+    }
+}
